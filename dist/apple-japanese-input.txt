@@ -5,9 +5,11 @@
 あいあむえきさいてっど,"I Am Excited",普通名詞
 あいあんおーちゃーど,"Iron Orchard",普通名詞
 あいあんとぶらっふぃんぐ,"I Ain't Bluffing",普通名詞
+あいあんほーす,"Iron Horse",普通名詞
 あいうぃっしゅあいうぃん,"I Wish I Win",普通名詞
 あいうぉんとりべんじ,"I Want Revenge",普通名詞
 あいうぉんとりゔぇんじ,"I Want Revenge",普通名詞
+あいおぶざすかい,"Eye of the Sky",普通名詞
 あいおぶざたいがー,Eyeofthetiger,普通名詞
 あいこんぷろじぇくと,"Icon Project",普通名詞
 あいすくりーむゆーすくりーむ,Iscreamuscream,普通名詞
@@ -21,9 +23,11 @@
 あいどるふらいやー,"Idle Flyer",普通名詞
 あいばんほう,Ivanhowe,普通名詞
 あいばー,Ivar,普通名詞
+あいびあんな,Ivyanna,普通名詞
 あいびくとりー,Ivictory,普通名詞
 あいびりーぶいんゆー,"I Believe in You",普通名詞
 あいびりーゔいんゆー,"I Believe in You",普通名詞
+あいぼりーずあいりっしゅ,"Ivory's Irish",普通名詞
 あいまどりーまー,"I'm A Dreamer",普通名詞
 あいむあちゃたーぼっくす,"I'm a Chatterbox",普通名詞
 あいむさんだーすとらっく,"I'm Thunderstruck",普通名詞
@@ -32,7 +36,9 @@
 あいらんどさんず,"Island Sands",普通名詞
 あいらんどさんど,"Island Sand",普通名詞
 あいらんどふぁっしょん,"Island Fashion",普通名詞
+あいらんどもーん,"Island Morn",普通名詞
 あいらゔじすしてぃ,Ilovethiscity,普通名詞
+あいりっしゅすもーく,"Irish Smoke",普通名詞
 あいりっしゅだーりんぐ,"Irish Darling",普通名詞
 あいりっしゅちゃんす,"Irish Chance",普通名詞
 あいりっしゅふりんぐ,"Irish Fling",普通名詞
@@ -44,7 +50,9 @@
 あいんしゅたいん,Einstein,普通名詞
 あいゔぁんほう,Ivanhowe,普通名詞
 あいゔぁー,Ivar,普通名詞
+あいゔぃあんな,Ivyanna,普通名詞
 あいゔぃくとりー,Ivictory,普通名詞
+あいゔぉりーずあいりっしゅ,"Ivory's Irish",普通名詞
 あうえぼ,"A Huevo",普通名詞
 あうえゔぉ,"A Huevo",普通名詞
 あうざーん,Awzaan,普通名詞
@@ -55,6 +63,8 @@
 あうとふぉーあすぴん,"Out for a Spin",普通名詞
 あうとわーく,Outwork,普通名詞
 あえりあな,Aeliana,普通名詞
+あえろとれむ,"Aero Trem",普通名詞
+あえろとれん,"Aero Trem",普通名詞
 あかてなんご,Acatenango,普通名詞
 あかーりど,Aqaarid,普通名詞
 あきーどもふぃーど,"Akeed Mofeed",普通名詞
@@ -74,16 +84,21 @@
 あけーすおぶゆー,"A Case Of You",普通名詞
 あげいん,Again,普通名詞
 あこま,Acoma,普通名詞
+あこんぷらいす,Accomplice,普通名詞
+あさーてぃぶらす,"Assertive Lass",普通名詞
 あさーてぃぶらっど,"Assertive Lad",普通名詞
+あさーてぃゔらす,"Assertive Lass",普通名詞
 あさーてぃゔらっど,"Assertive Lad",普通名詞
 あざむーる,Azamour,普通名詞
 あししえんぷれ,"Asi Siempre",普通名詞
 あしすてんと,Assistent,普通名詞
 あしゃど,Ashado,普通名詞
+あしゃる,Ashal,普通名詞
 あしゅからに,Ashkalani,普通名詞
 あしゅかるうぇい,"Ashkal Way",普通名詞
 あじな,Ajina,普通名詞
 あじまんぷりんせす,"Ajman Princess",普通名詞
+あじゃんくーる,Agincourt,普通名詞
 あすく,Ask,普通名詞
 あすくざむーん,"Ask The Moon",普通名詞
 あすくふぉーざむーん,"Ask For The Moon",普通名詞
@@ -101,11 +116,14 @@
 あずいんでぃけーてっど,"As Indicated",普通名詞
 あずかでりあ,Azkadellia,普通名詞
 あずたいむごーずばい,"As Time Goes By",普通名詞
+あせっさー,Assessor,普通名詞
 あせんど,Ascend,普通名詞
 あぜり,Azeri,普通名詞
 あたっちおぶるびー,"A Touch Of Ruby",普通名詞
 あだいやー,Adayar,普通名詞
+あだむ,Adam,普通名詞
 あだも,Adhamo,普通名詞
+あっずーろ,Azzurro,普通名詞
 あってぃか,Attica,普通名詞
 あっぷうぃずざばーず,"Up With the Birds",普通名詞
 あっぷせっとひむ,Upsetthym,普通名詞
@@ -119,12 +137,14 @@
 あでぃくてぃゔはびっと,"Addictive Habit",普通名詞
 あでいぶ,Addeybb,普通名詞
 あでゅー,Adieu,普通名詞
+あでれーど,Adelaide,普通名詞
 あとみっくふぉーす,"Atomic Force",普通名詞
 あとらくしょん,Attraction,普通名詞
 あとらんて,Atlante,普通名詞
 あとらんてぃっくじゅえる,"Atlantic Jewel",普通名詞
 あとりしょん,Attrition,普通名詞
 あとー,Ato,普通名詞
+あとーる,Atoll,普通名詞
 あとーん,Atone,普通名詞
 あどあるた,"Ad Alta",普通名詞
 あどばたいず,Advertise,普通名詞
@@ -141,6 +161,8 @@
 あなかうんてっどふぉー,"Unaccounted For",普通名詞
 あなざーうぃる,"Another Wil",普通名詞
 あなざーぷろふぇっと,"Another Prophet",普通名詞
+あなざーれびゅー,"Another Review",普通名詞
+あなざーれゔゅー,"Another Review",普通名詞
 あなちーば,Anacheeva,普通名詞
 あなちーゔぁ,Anacheeva,普通名詞
 あなばあ,Anabaa,普通名詞
@@ -155,6 +177,7 @@
 あにせっと,Anisette,普通名詞
 あにぜっと,Anisette,普通名詞
 あにまるきんぐだむ,"Animal Kingdom",普通名詞
+あにゅあるりゆにおん,"Annual Reunion",普通名詞
 あにーず,Anees,普通名詞
 あにーぱわー,"Annie Power",普通名詞
 あのこなー,Annoconnor,普通名詞
@@ -195,8 +218,10 @@
 あぶにーるせるたん,"Avenir Certain",普通名詞
 あぷてぃちゅーど,Aptitude,普通名詞
 あぷろーちざべんち,"Approach the Bench",普通名詞
+あべどん,Avedon,普通名詞
 あべるたすまん,"Abel Tasman",普通名詞
 あべんじ,Avenge,普通名詞
+あぺるく,Apercu,普通名詞
 あほぬーら,Ahonoora,普通名詞
 あぽかりぷてぃっく,Apocalyptic,普通名詞
 あまじっくまん,"A Magicman",普通名詞
@@ -234,6 +259,7 @@
 あもーれい,"A Mo Reay",普通名詞
 あやざーく,"Haya Zark",普通名詞
 あらいん,Align,普通名詞
+あらくりてぃー,Alacrity,普通名詞
 あらごーん,Aragorn,普通名詞
 あらじ,Arazi,普通名詞
 あらばまえくすぷれす,"Alabama Express",普通名詞
@@ -252,14 +278,18 @@
 あらーふぁ,Araafa,普通名詞
 ありえーじ,Ariege,普通名詞
 ありげーたーぶらっど,"Alligator Blood",普通名詞
+ありしゃん,Alishan,普通名詞
 ありすすぷりんぐす,"Alice Springs",普通名詞
 ありすてぃあ,Aristia,普通名詞
+ありすとーとる,Aristotle,普通名詞
 ありぞなぶれいず,"Arizona Blaze",普通名詞
 ありでぃーど,Alydeed,普通名詞
+ありとるきっす,"A Little Kiss",普通名詞
 ありろいやる,Ali-Royal,普通名詞
 ありんぎ,Alinghi,普通名詞
 ありーぜー,Alizee,普通名詞
 ありーな,Arena,普通名詞
+あるあくばる,"Al Akbar",普通名詞
 あるうけあ,"Al Wukair",普通名詞
 あるかざー,Alcazar,普通名詞
 あるかじーむ,"Al Kazeem",普通名詞
@@ -267,9 +297,12 @@
 あるかでぃあくいーん,"Arcadia Queen",普通名詞
 あるかんぐ,Arcangues,普通名詞
 あるかんじぇろ,Arcangelo,普通名詞
+あるかんど,Alcando,普通名詞
 あるかーの,Arcano,普通名詞
 あるこぽっぷ,Alcopop,普通名詞
+あるこーぶ,Alcove,普通名詞
 あるこーるふりー,"Alcohol Free",普通名詞
+あるこーゔ,Alcove,普通名詞
 あるごす,Argos,普通名詞
 あるざお,Alzao,普通名詞
 あるしぇまり,"Al Shemali",普通名詞
@@ -278,6 +311,7 @@
 あるずぎゃる,"Al's Gal",普通名詞
 あるそん,Alson,普通名詞
 あるたの,Altano,普通名詞
+あるたん,Artan,普通名詞
 あるてぃえり,Altieri,普通名詞
 あるてぃおーる,Altior,普通名詞
 あるてぃか,Althiqa,普通名詞
@@ -300,15 +334,18 @@
 あるばーとざぐれーと,"Albert The Great",普通名詞
 あるばーとざふぁっと,"Albert The Fat",普通名詞
 あるぱいんすたー,"Alpine Star",普通名詞
+あるひじゃず,Alhijaz,普通名詞
 あるびぐな,Albigna,普通名詞
 あるぴにすた,Alpinista,普通名詞
 あるふ,Alf,普通名詞
+あるふぁ,Alfa,普通名詞
 あるふぁ,Alpha,普通名詞
 あるふぁけんたうり,"Alpha Centauri",普通名詞
 あるふぁせんとーり,"Alpha Centauri",普通名詞
 あるふぁでるふぃに,"Alpha Delphini",普通名詞
 あるふぁべっときっせす,"Alphabet Kisses",普通名詞
 あるふぁべっとすーぷ,"Alphabet Soup",普通名詞
+あるふぁりーく,Alfareeq,普通名詞
 あるふすん,"Al Husn",普通名詞
 あるふだいば,"Al Hudaiba",普通名詞
 あるふれっどのーべる,"Alfred Nobel",普通名詞
@@ -350,26 +387,37 @@
 あれくさんどろーゔぁ,Alexandrova,普通名詞
 あれぐれった,Allegretta,普通名詞
 あれぐれっと,Allegretto,普通名詞
+あれぐろ,Allegro,普通名詞
 あれずすえず,"Allez Suez",普通名詞
 あれずわんだー,"Allez Wonder",普通名詞
 あれっくすざぐれーと,"Alex the Great",普通名詞
 あれんかー,Alenquer,普通名詞
 あろいしあ,Aloisia,普通名詞
+あろう,Allow,普通名詞
 あろういーぐる,"Arrow Eagle",普通名詞
 あろげーと,Arrogate,普通名詞
 あろは,Aloha,普通名詞
 あろはうえすと,"Aloha West",普通名詞
 あろーいーぐる,"Arrow Eagle",普通名詞
+あわいじぷしゃんれーん,"Our Egyptian Raine",普通名詞
 あわいるどらいど,"A Wild Ride",普通名詞
 あわっど,Awad,普通名詞
+あわとりすたらいと,"Our Tristalight",普通名詞
+あわにゅーりくるーと,"Our New Recruit",普通名詞
+あわぽんぺい,"Our Pompeii",普通名詞
+あわゆにこーん,"Our Unicorn",普通名詞
 あわーあいばんほー,"Our Ivanhowe",普通名詞
 あわーあいゔぁんほー,"Our Ivanhowe",普通名詞
+あわーにゅーりくるーと,"Our New Recruit",普通名詞
+あわーぽんぺい,"Our Pompeii",普通名詞
 あんあーすりー,Unearthly,普通名詞
+あんいこーるど,Unequalled,普通名詞
 あんかるびる,Incarville,普通名詞
 あんかるゔぃる,Incarville,普通名詞
 あんがら,Angara,普通名詞
 あんくえすちょなぶる,Unquestionable,普通名詞
 あんくるもー,"Uncle Mo",普通名詞
+あんぐすと,Angst,普通名詞
 あんこもんじぇーむず,"Uncommon James",普通名詞
 あんさーらいぶりー,"Answer Lively",普通名詞
 あんさーらいゔりー,"Answer Lively",普通名詞
@@ -378,6 +426,8 @@
 あんしえんとうぃずだむ,"Ancient Wisdom",普通名詞
 あんじぇられにー,"Angela Renee",普通名詞
 あんじゅがぶりえる,"Ange Gabriel",普通名詞
+あんすぽーくんわーど,"Unspoken Word",普通名詞
+あんせむず,Anthems,普通名詞
 あんそにーばんだいく,"Anthony Van Dyck",普通名詞
 あんそにーゔぁんだいく,"Anthony Van Dyck",普通名詞
 あんたっぱぶる,Untapable,普通名詞
@@ -393,6 +443,7 @@
 あんてろ,Intello,普通名詞
 あんですこー,"Un De Sceaux",普通名詞
 あんですてぃん,Andestine,普通名詞
+あんでゅおん,"Anh Duong",普通名詞
 あんでゅー,Undue,普通名詞
 あんとのえ,Antonoe,普通名詞
 あんとのー,Antonoe,普通名詞
@@ -424,12 +475,14 @@
 あんぶらいどるどこまんど,"Unbridled Command",普通名詞
 あんぶらいどるどふぉーえばー,"Unbridled Forever",普通名詞
 あんぶらいどるどふぉーえゔぁー,"Unbridled Forever",普通名詞
+あんぶらいどるどべる,"Unbridled Belle",普通名詞
 あんぶらいどるどもー,"Unbridled Mo",普通名詞
 あんぼい,Envoy,普通名詞
 あんまーと,Anmaat,普通名詞
 あんらいばるどべる,"Unrivaled Belle",普通名詞
 あんらいゔぁるどべる,"Unrivaled Belle",普通名詞
 あんりまてぃす,"Henri Matisse",普通名詞
+あんわーるどりー,Unworldly,普通名詞
 あんゔぉい,Envoy,普通名詞
 あゔぁいあんす,Aviance,普通名詞
 あゔぁんさーど,Avanzado,普通名詞
@@ -437,13 +490,16 @@
 あゔぁんちゅーる,Aventure,普通名詞
 あゔぁんてーじ,Avantage,普通名詞
 あゔぃりおす,Avilius,普通名詞
+あゔぇどん,Avedon,普通名詞
 あゔぇるまるどぅく,Awelmarduk,普通名詞
 あゔぇんじ,Avenge,普通名詞
 あゔにーるせるたん,"Avenir Certain",普通名詞
+あーかでぃ,Arkady,普通名詞
 あーくてぃっくおうる,"Arctic Owl",普通名詞
 あーくてぃっくこすもす,"Arctic Cosmos",普通名詞
 あーくてぃっくせんと,"Arctic Scent",普通名詞
 あーくてぃっくたーん,"Arctic Tern",普通名詞
+あーくりーがる,"Ark Regal",普通名詞
 あーくろう,Arklow,普通名詞
 あーけいでぃあくいーん,"Arcadia Queen",普通名詞
 あーけいでぃあんはいつ,"Arcadian Heights",普通名詞
@@ -493,6 +549,8 @@
 いおた,Iota,普通名詞
 いおたぱ,Iotapa,普通名詞
 いきーとす,Iquitos,普通名詞
+いくすぷろーしぶれっど,"Explosive Red",普通名詞
+いくすぷろーしゔれっど,"Explosive Red",普通名詞
 いくたまる,Iktamal,普通名詞
 いぐざじぇれーたー,Exaggerator,普通名詞
 いぐじっととぅのーうぇあ,"Exit to Nowhere",普通名詞
@@ -513,6 +571,7 @@
 いっつおーるぐりーくとぅみー,Itsallgreektome,普通名詞
 いっつさむほわっと,"It's Somewhat",普通名詞
 いっつとりっきー,"It's Tricky",普通名詞
+いっつまいしん,"It's My Sin",普通名詞
 いっつまいらっきーでい,Itsmyluckyday,普通名詞
 いってぃずうぇる,"It Tiz Well",普通名詞
 いっとはずとぅーびーゆー,"It Has To Be You",普通名詞
@@ -521,6 +580,9 @@
 いとう,Ito,普通名詞
 いなふらりー,Inaflury,普通名詞
 いにしぇりん,Inisherin,普通名詞
+いのせんときんぐ,"Innocent King",普通名詞
+いぴとんび,"Ipi Tombe",普通名詞
+いぴとんべ,"Ipi Tombe",普通名詞
 いふらーじ,Iffraaj,普通名詞
 いふるっくすくっどきる,Iflooxcouldkill,普通名詞
 いぶにんぐあたいあ,"Evening Attire",普通名詞
@@ -530,6 +592,7 @@
 いべろ,Ibero,普通名詞
 いまじにんぐ,Imagining,普通名詞
 いまじん,Imagine,普通名詞
+いまななばー,Imananabaa,普通名詞
 いまーしぶ,Immersive,普通名詞
 いまーしゔ,Immersive,普通名詞
 いもーたるばーす,"Immortal Verse",普通名詞
@@ -556,6 +619,8 @@
 いるーしゔしてぃ,"Elusive City",普通名詞
 いれいと,Elate,普通名詞
 いれじん,Iresine,普通名詞
+いれぶんじず,Elevenses,普通名詞
+いれゔんじず,Elevenses,普通名詞
 いんあわーたいむ,"In Our Time",普通名詞
 いんいたりあん,"In Italian",普通名詞
 いんえくせす,"In Excess",普通名詞
@@ -563,10 +628,12 @@
 いんくるーどべてぃ,"Include Betty",普通名詞
 いんくるーどみーあうと,"Include Me Out",普通名詞
 いんぐらんずれじぇんど,"England's Legend",普通名詞
+いんぐりっしゅ,English,普通名詞
 いんぐりっしゅちゃねる,"English Channel",普通名詞
 いんぐりっしゅちゃんねる,"English Channel",普通名詞
 いんぐりっしゅまん,Englishman,普通名詞
 いんこまんど,"In Command",普通名詞
+いんさいと,Insight,普通名詞
 いんさいどいんふぉめーしょん,"Inside Information",普通名詞
 いんさめーしょん,"In Summation",普通名詞
 いんざうぃんぐす,"In the Wings",普通名詞
@@ -581,10 +648,12 @@
 いんじょいめんと,"In Joyment",普通名詞
 いんすうーぷ,"In Swoop",普通名詞
 いんすたいる,"In Style",普通名詞
+いんすたんとせれぶりてぃ,"Instant Celebrity",普通名詞
 いんすてぃるどりがーど,"Instilled Regard",普通名詞
 いんすぱいらる,Inspiral,普通名詞
 いんすぴれーしょなるがーる,"Inspirational Girl",普通名詞
 いんすぴれーしょん,Inspiration,普通名詞
+いんすーしあんと,Insouciant,普通名詞
 いんせんてぃばいず,Incentivise,普通名詞
 いんせんてぃゔぁいず,Incentivise,普通名詞
 いんたんがるー,Intangaroo,普通名詞
@@ -598,6 +667,7 @@
 いんだすとりあるぱいおにあ,"Industrial Pioneer",普通名詞
 いんてぐらる,Integral,普通名詞
 いんてるぷれて,Interprete,普通名詞
+いんてれくちゅある,Intelectual,普通名詞
 いんてろじゃんと,Intellogent,普通名詞
 いんてんすふぉーかす,"Intense Focus",普通名詞
 いんでぃあ,India,普通名詞
@@ -612,6 +682,7 @@
 いんでぃあんへいゔん,"Indian Haven",普通名詞
 いんでぃあんりっじ,"Indian Ridge",普通名詞
 いんでぃあんろっじ,"Indian Lodge",普通名詞
+いんでぃか,Indica,普通名詞
 いんでぃじぇなす,Indigenous,普通名詞
 いんでぃふぁいぶはんどれっど,"Indy Five Hundred",普通名詞
 いんでぃふぁいゔはんどれっど,"Indy Five Hundred",普通名詞
@@ -628,6 +699,7 @@
 いんびんしぶるすぴりっと,"Invincible Spirit",普通名詞
 いんびんしぶるせーじ,"Invincible Sage",普通名詞
 いんびんしべら,Invincibella,普通名詞
+いんびんちべっら,Invincibella,普通名詞
 いんふぁれんす,Inference,普通名詞
 いんふぃるとらだ,Infiltrada,普通名詞
 いんふぉーむどでぃしじょん,"Informed Decision",普通名詞
@@ -636,6 +708,7 @@
 いんべすと,Invest,普通名詞
 いんべーだー,Invader,普通名詞
 いんぺらとりす,Imperatriz,普通名詞
+いんぺりあるえんぺらー,"Imperial Emperor",普通名詞
 いんぺりあるこまんだー,"Imperial Commander",普通名詞
 いんぺりあるじぇすちゃー,"Imperial Gesture",普通名詞
 いんぺりあるだんさー,"Imperial Dancer",普通名詞
@@ -653,10 +726,12 @@
 いんゔぃんしぶるすぴりっと,"Invincible Spirit",普通名詞
 いんゔぃんしぶるせーじ,"Invincible Sage",普通名詞
 いんゔぃんしべら,Invincibella,普通名詞
+いんゔぃんちべっら,Invincibella,普通名詞
 いんゔぇすと,Invest,普通名詞
 いんゔぇーだー,Invader,普通名詞
 いゔにんぐあたいあ,"Evening Attire",普通名詞
 いゔにんぐじゅえる,"Evening Jewel",普通名詞
+いーぐるあい,"Eagle Eye",普通名詞
 いーぐるうぇい,"Eagle Way",普通名詞
 いーぐるふぉーるず,"Eagle Falls",普通名詞
 いーぐるまうんてん,"Eagle Mountain",普通名詞
@@ -664,7 +739,9 @@
 いーじーごあ,"Easy Goer",普通名詞
 いーじーずじぇんとるまん,"E Z's Gentleman",普通名詞
 いーじーなう,"Easy Now",普通名詞
+いーすたんあんせむ,"Eastern Anthem",普通名詞
 いーすたんえこー,"Eastern Echo",普通名詞
+いーすたんくらしっく,"Eastern Classic",普通名詞
 いーすとあべにゅー,"East Avenue",普通名詞
 いーすとあゔぇにゅー,"East Avenue",普通名詞
 いーすとおぶざむーん,"East of the Moon",普通名詞
@@ -675,14 +752,17 @@
 いーぶんそー,"Even So",普通名詞
 いーゔんそー,"Even So",普通名詞
 うぃきっどうぃすぱー,"Wicked Whisper",普通名詞
+うぃきっどすたいる,"Wicked Style",普通名詞
 うぃきっどすとろんぐ,"Wicked Strong",普通名詞
 うぃきっどりーぱーふぇくと,"Wickedly Perfect",普通名詞
 うぃぐもあ,Wigmore,普通名詞
 うぃぐもあほーる,"Wigmore Hall",普通名詞
 うぃじゃぼーど,"Ouija Board",普通名詞
+うぃすくと,Whisked,普通名詞
 うぃずあうとあふぁいと,"Without A Fight",普通名詞
 うぃずあうとぱろーる,"Without Parole",普通名詞
 うぃずきっど,"Wizz Kid",普通名詞
+うぃずみー,"With Me",普通名詞
 うぃずゆー,"With You",普通名詞
 うぃっくろーぶれーぶ,"Wicklow Brave",普通名詞
 うぃっくろーぶれーゔ,"Wicklow Brave",普通名詞
@@ -695,12 +775,15 @@
 うぃらびーおーさむ,"Willa B Awesome",普通名詞
 うぃりーかざるす,"Willie Cazals",普通名詞
 うぃりーこんかー,Willyconker,普通名詞
+うぃりーすみす,"Willy Smith",普通名詞
 うぃりーどぅいっと,Willydoit,普通名詞
 うぃりーびーみん,"Willy Beamin",普通名詞
 うぃるこ,Wilko,普通名詞
 うぃるずうぇい,"Will's Way",普通名詞
+うぃるだねすそんぐ,"Wilderness Song",普通名詞
 うぃるていくちゃーじ,"Will Take Charge",普通名詞
 うぃろうぃー,Willowy,普通名詞
+うぃろびー,Willoughby,普通名詞
 うぃんうぃんうぃん,"Win Win Win",普通名詞
 うぃんくす,Winx,普通名詞
 うぃんぐすおぶいーぐるず,"Wings Of Eagles",普通名詞
@@ -718,12 +801,15 @@
 うぃーあー,"We Are",普通名詞
 うぃーきゃんせいいっとなう,"We Can Say It Now",普通名詞
 うぃーくえんどさぷらいず,"Weekend Surprise",普通名詞
+うぃーくえんどでぃらいと,"Weekend Delight",普通名詞
 うぃーくえんどはすらー,"Weekend Hussler",普通名詞
 うぃーぷのーもあ,"Weep No More",普通名詞
 うぃーみすあーてぃ,"We Miss Artie",普通名詞
 うぃーみすふらんきー,Weemissfrankie,普通名詞
 うぃーむずばいと,"Wemyss Bight",普通名詞
 ういずあんてぃしぺいしょん,"With Anticipation",普通名詞
+ういにんぐうぇーぶ,"Winning Wave",普通名詞
+ういにんぐうぇーゔ,"Winning Wave",普通名詞
 ういんぐすおぶいーぐるす,"Wings Of Eagles",普通名詞
 ういんどいんはーへあ,"Wind in Her Hair",普通名詞
 ういんどいんはーへあー,"Wind in Her Hair",普通名詞
@@ -733,6 +819,7 @@
 うぇいおぶらいと,"Way of Light",普通名詞
 うぇいくふぉれすと,"Wake Forest",普通名詞
 うぇいずあんどみーんず,"Ways and Means",普通名詞
+うぇいとあせく,"Wait A Sec",普通名詞
 うぇいとあほわいる,"Wait A While",普通名詞
 うぇいとぅぱりす,"Way To Paris",普通名詞
 うぇいべるあべにゅー,"Wavell Avenue",普通名詞
@@ -750,6 +837,8 @@
 うぇでぃんぐとーすと,"Wedding Toast",普通名詞
 うぇりんとん,Wellington,普通名詞
 うぇるあーむど,"Well Armed",普通名詞
+うぇるかむないと,"Welcome Knight",普通名詞
+うぇるきんげとりくす,Vercingetorix,普通名詞
 うぇるたいむど,"Well Timed",普通名詞
 うぇるちょーずん,"Well Chosen",普通名詞
 うぇるめいど,"Well Made",普通名詞
@@ -758,10 +847,12 @@
 うぇーゔぁりんぐ,Wavering,普通名詞
 うえすたんありすとくらっと,"Western Aristocrat",普通名詞
 うえすたんうぃんたー,"Western Winter",普通名詞
+うえすたんれっど,"Western Red",普通名詞
 うえすとうぃるぱわー,"West Will Power",普通名詞
 うえすとおーばー,Westover,普通名詞
 うえすとおーゔぁー,Westover,普通名詞
 うえすとこーすと,"West Coast",普通名詞
+うえすとばいうえすと,"West By West",普通名詞
 うえとーる,Huetor,普通名詞
 うぉっちみー,"Watch Me",普通名詞
 うぉっちみーろっく,"Watch Me Rock",普通名詞
@@ -776,6 +867,7 @@
 うぉーうーゔん,Warwoven,普通名詞
 うぉーえんぶれむ,"War Emblem",普通名詞
 うぉーおぶうぃる,"War of Will",普通名詞
+うぉーくおぶすたーず,"Walk Of Stars",普通名詞
 うぉーこまんど,"War Command",普通名詞
 うぉーさん,Warrsan,普通名詞
 うぉーちゃんと,"War Chant",普通名詞
@@ -802,6 +894,7 @@
 うらのば,Ulanova,普通名詞
 うらのゔぁ,Ulanova,普通名詞
 うるとら,Ultra,普通名詞
+うるとらぶれんど,"Ultra Blend",普通名詞
 うるふはうんど,Wolfhound,普通名詞
 うんがろ,Ungaro,普通名詞
 うーごふぉすころ,"Ugo Foscolo",普通名詞
@@ -814,6 +907,7 @@
 えあうぇーぶ,Airwave,普通名詞
 えあうぇーゔ,Airwave,普通名詞
 えあえくすぷれす,"Air Express",普通名詞
+えあしあとる,"Air Seattle",普通名詞
 えあふぉーすぶるー,"Air Force Blue",普通名詞
 えあろすみす,Aerosmith,普通名詞
 えあろぞる,Aerosol,普通名詞
@@ -849,9 +943,13 @@
 えくすちぇんじれーと,"Exchange Rate",普通名詞
 えくすてんしょん,Xtension,普通名詞
 えくすとらばがんと,Xtravagant,普通名詞
+えくすとらばがんときっど,"Extravagant Kid",普通名詞
 えくすとらひーと,"Xtra Heat",普通名詞
 えくすとらぶりゅっと,"Extra Brut",普通名詞
+えくすとらべいがんときっど,"Extravagant Kid",普通名詞
 えくすとらゔぁがんと,Xtravagant,普通名詞
+えくすとらゔぁがんときっど,"Extravagant Kid",普通名詞
+えくすとらゔぇいがんときっど,"Extravagant Kid",普通名詞
 えくすとりーむ,Ekstreme,普通名詞
 えくすとりーむちょいす,"Extreme Choice",普通名詞
 えくすぷれすとれいん,"Express Train",普通名詞
@@ -914,8 +1012,10 @@
 えぜりや,Ezeliya,普通名詞
 えそてりーく,Esoterique,普通名詞
 えぞてりっく,Esoterique,普通名詞
+えたにてぃーすたー,"Eternity Star",普通名詞
 えだびや,Edabiya,普通名詞
 えちおぴあ,Ethiopia,普通名詞
+えっくすわいじぇっと,"X Y Jet",普通名詞
 えっぐたると,"Egg Tart",普通名詞
 えっぐどろっぷ,"Egg Drop",普通名詞
 えっせんしゃるくおりてぃ,"Essential Quality",普通名詞
@@ -926,6 +1026,7 @@
 えでゅけーてっどりすく,"Educated Risk",普通名詞
 えとわーる,Etoile,普通名詞
 えとわーるもんたんと,"Etoile Montante",普通名詞
+えど,Ed,普通名詞
 えにぎぶんさたでー,"Any Given Saturday",普通名詞
 えにぎゔんさたでー,"Any Given Saturday",普通名詞
 えにーぎぶんさたでー,"Any Given Saturday",普通名詞
@@ -957,9 +1058,11 @@
 えむけーふぁんしー,Mkfancy,普通名詞
 えむしー,Emcee,普通名詞
 えむわんらいふる,"M One Rifle",普通名詞
+えめらるど,Emerald,普通名詞
 えめらるどどりーむ,"Emerald Dream",普通名詞
 えもりえんと,Emollient,普通名詞
 えりあーぬ,Aeliana,普通名詞
+えりおすけるくす,"Helios Quercus",普通名詞
 えりこーさむ,Ellicorsam,普通名詞
 えりしお,Helissio,普通名詞
 えりぷてぃーく,Elliptique,普通名詞
@@ -980,6 +1083,7 @@
 えるだーえるだろゔ,"Eldar Eldarov",普通名詞
 えるでぃーる,"El Deal",普通名詞
 えるでなり,Erdenali,普通名詞
+えるでりすたん,Erdelistan,普通名詞
 えるとるめんた,"El Tormenta",普通名詞
 えるどなり,Erdenali,普通名詞
 えるどらど,"El Dorado",普通名詞
@@ -1006,7 +1110,10 @@
 えるゔぇんせどーる,"El Vencedor",普通名詞
 えるゔすとろーむ,Elvstroem,普通名詞
 えれがんとふぁっしょん,"Elegant Fashion",普通名詞
+えれくとりく,Electrique,普通名詞
+えれくとりっく,Electrique,普通名詞
 えれくとろきゅーしょにすと,Electrocutionist,普通名詞
+えれくとろにっく,Electronic,普通名詞
 えれくとろにっくゆにこーん,"Electronic Unicorn",普通名詞
 えれべいしょん,Elevation,普通名詞
 えれほん,Erewhon,普通名詞
@@ -1035,6 +1142,7 @@
 えんぱいあめーかー,"Empire Maker",普通名詞
 えんふぁてぃく,Emphatic,普通名詞
 えんふぁてぃっく,Emphatic,普通名詞
+えんぶれむろーど,"Emblem Road",普通名詞
 えんぷれすじょせふぃん,"Empress Josephine",普通名詞
 えんべりっしゅ,Embellish,普通名詞
 えんべりっしゅざれーす,"Embellish the Lace",普通名詞
@@ -1071,6 +1179,7 @@
 おくたごなる,Octagonal,普通名詞
 おくたーぶ,Octave,普通名詞
 おくたーゔ,Octave,普通名詞
+おこなー,O'Connor,普通名詞
 おすかーしんどらー,"Oscar Schindler",普通名詞
 おすかーぱふぉーまんす,"Oscar Performance",普通名詞
 おずもしす,Ozzmosis,普通名詞
@@ -1085,9 +1194,11 @@
 おなーこーど,"Honor Code",普通名詞
 おなーばうんど,"Honor Bound",普通名詞
 おなーべいぶ,"Honor Babe",普通名詞
+おなーらっぷ,"Honor Lap",普通名詞
 おねすと,Onesto,普通名詞
 おねすとれでぃ,"Honest Lady",普通名詞
 おはいお,Ohio,普通名詞
+おばたえ,Obataye,普通名詞
 おぴにおん,Opinion,普通名詞
 おふぃさー,Officer,普通名詞
 おふざとらっくす,"Off the Tracks",普通名詞
@@ -1101,27 +1212,33 @@
 おぶびあすりー,Obviously,普通名詞
 おぶりがとりー,Obligatory,普通名詞
 おぶゔぃあすりー,Obviously,普通名詞
+おぷれっさー,Oppressor,普通名詞
 おぺらしんがー,"Opera Singer",普通名詞
 おぺらはうす,"Opera House",普通名詞
+おぺらばっろ,"Opera Ballo",普通名詞
 おほーぷうぃんず,"Ohope Wins",普通名詞
 おまはびーち,"Omaha Beach",普通名詞
 おまりりん,Omarilyn,普通名詞
+おむどろわ,"Homme de Loi",普通名詞
 おらいりー,O'Reilly,普通名詞
 おらとりお,Oratorio,普通名詞
 おりえんたるえくすぷれす,"Oriental Express",普通名詞
 おりえんていと,Orientate,普通名詞
 おりおーる,Aureole,普通名詞
+おりばーとぅいすと,"Oliver Twist",普通名詞
 おりんぴあど,Olympiad,普通名詞
 おりんぴあーど,Olympiad,普通名詞
 おりんぴお,Olympio,普通名詞
 おりんぴっくえくすぷれす,"Olympic Express",普通名詞
 おりんぴっくぐろーりー,"Olympic Glory",普通名詞
+おりゔぁーとぅいすと,"Oliver Twist",普通名詞
 おりーずきゃんでぃ,"Ollie's Candy",普通名詞
 おるかーく,"Ole Kirk",普通名詞
 おるだんさー,"Ole Dancer",普通名詞
 おるてんしあ,Ortensia,普通名詞
 おるめど,Olmedo,普通名詞
 おれかーく,"Ole Kirk",普通名詞
+おれくさんどら,Oleksandra,普通名詞
 おれごんぱわー,"Oregon Power",普通名詞
 おれんじかうんてぃ,"Orange County",普通名詞
 おんえあ,"On Air",普通名詞
@@ -1129,6 +1246,7 @@
 おんざろっくす,"On The Rocks",普通名詞
 おんふぁいあべいびー,"On Fire Baby",普通名詞
 おんぶずまん,Ombudsman,普通名詞
+おんりーあれいでぃー,"Only A Lady",普通名詞
 おんりーろわいやる,"Only Royale",普通名詞
 おーぎゅすとろだん,"Auguste Rodin",普通名詞
 おーけすとらる,Orchestral,普通名詞
@@ -1154,6 +1272,7 @@
 おーたむぼーい,"Autumn Boy",普通名詞
 おーだーおぶおーすとらりあ,"Order of Australia",普通名詞
 おーだーおぶせんとじょーじ,"Order Of St George",普通名詞
+おーてんしあ,Ortensia,普通名詞
 おーでぃえんす,Audience,普通名詞
 おーでぃぶる,Audible,普通名詞
 おーどうぇい,Ordway,普通名詞
@@ -1172,36 +1291,52 @@
 おーるあとしー,"All At Sea",普通名詞
 おーるあめりかん,"All American",普通名詞
 おーるあわーもぶ,"All Our Mob",普通名詞
+おーるいんふぁん,"All in Fun",普通名詞
 おーるうぇいずあくらしっく,"Always a Classic",普通名詞
 おーるうぇいずあらんなー,"Always a Runner",普通名詞
+おーるうぇいずあるーふ,"Always Aloof",普通名詞
 おーるうぇいずあれいんぼう,"Always A Rainbow",普通名詞
+おーるうぇいずあーねすと,"Always Earnest",普通名詞
 おーるうぇいずどりーみんぐ,"Always Dreaming",普通名詞
 おーるうぇいずろいやる,"Always Loyal",普通名詞
 おーるさいれんと,"All Silent",普通名詞
+おーるざぐっど,"All The Good",普通名詞
 おーるすりるすとぅー,"All Thrills Too",普通名詞
 おーるずまん,Oarsman,普通名詞
+おーるたーどいみっじ,"Altered Image",普通名詞
+おーるでんたいむず,"Olden Times",普通名詞
 おーるとぅーはーど,"All Too Hard",普通名詞
 おーるどこむれーど,"Old Comrade",普通名詞
+おーるどにっく,"Old Nick",普通名詞
 おーるどぱーしゃん,"Old Persian",普通名詞
 おーるどふぁっしょん,"Old Fashion",普通名詞
+おーるどぺるしあん,"Old Persian",普通名詞
+おーるどまにー,"Old Money",普通名詞
+おーるどろーる,"Old Role",普通名詞
 おーるばにりゆにおん,"Albany Reunion",普通名詞
+おーるまいどりーむす,"All My Dreams",普通名詞
 おーゔぁー,Over,普通名詞
 おーゔぁーあならいず,Overanalyze,普通名詞
 おーゔぁーぱす,Overpass,普通名詞
 おーゔぁーりーち,Overreach,普通名詞
+かいいんらいじんぐ,"Ka Ying Rising",普通名詞
 かいたの,Caitano,普通名詞
 かいとさーふ,Kitesurf,普通名詞
 かいんどおぶぶるー,"Kind of Blue",普通名詞
 かいんらいじんぐ,"Ka Ying Rising",普通名詞
 かうぃ,Kawi,普通名詞
 かうとすたー,"Kauto Star",普通名詞
+かうんたすいん,"Countus In",普通名詞
 かうんてぃたいろん,"County Tyrone",普通名詞
 かうんてぃんぐすたーず,"Counting Stars",普通名詞
 かうんてすだいあな,"Countess Diana",普通名詞
 かうんとあげいん,"Count Again",普通名詞
+かうんとしーばす,"Count Chivas",普通名詞
+かうんとしーゔぁす,"Count Chivas",普通名詞
 かうんとでゅぼわ,"Count Dubois",普通名詞
 かえさる,Caesour,普通名詞
 かえすーる,Caesour,普通名詞
+かくたすじゃっく,"Cactus Jack",普通名詞
 かこいーしーず,Cacoethes,普通名詞
 かさくりーど,"Casa Creed",普通名詞
 かさめんと,Casamento,普通名詞
@@ -1221,28 +1356,37 @@
 かすばぶりす,"Kasbah Bliss",普通名詞
 かたらんおーぷにんぐ,"Catalan Opening",普通名詞
 かたりすと,Catalyst,普通名詞
+かっとあっぷらふ,"Cut Up Rough",普通名詞
 かっとざけーき,"Cut The Cake",普通名詞
 かっとらすべい,"Cutlass Bay",普通名詞
+かっぽーに,Capponi,普通名詞
 かてぃんか,Catinca,普通名詞
 かてぃんまりっさ,Kathynmarissa,普通名詞
 かとりっくぼーい,"Catholic Boy",普通名詞
+かどるす,Cuddles,普通名詞
 かのっくちぇいす,"Cannock Chase",普通名詞
 かはる,Kahal,普通名詞
+かばっりえり,Cavallieri,普通名詞
 かばりえり,Cavalieri,普通名詞
 かばるす,Caballus,普通名詞
 かばーじょでまーる,"Caballo De Mar",普通名詞
 かばーとらぶ,"Covert Love",普通名詞
 かばーとらゔ,"Covert Love",普通名詞
 かばーよでまーる,"Caballo De Mar",普通名詞
+かびーるかーん,Kabirkhan,普通名詞
 かふぃら,Qafila,普通名詞
 かふぇらて,"Caffe Latte",普通名詞
+かぷてぃんぐりー,Khaptingly,普通名詞
 かぷらてんぷとれす,"Capla Temptress",普通名詞
 かぷり,Capri,普通名詞
+かぷりしゃすらす,"Capricious Lass",普通名詞
 かぷりっちょーさ,Capricciosa,普通名詞
 かぽばすとーね,"Capo Bastone",普通名詞
 かぽーてぃ,Capote,普通名詞
 かぽーてべる,"Capote Belle",普通名詞
+かまらすとれーと,"Kumara Straight",普通名詞
 かまりら,Camarilla,普通名詞
+かまれな,Camarena,普通名詞
 かまんちぶれいぶ,"Comanche Brave",普通名詞
 かまんちぶれいゔ,"Comanche Brave",普通名詞
 かみんするー,"Comin' Through",普通名詞
@@ -1250,6 +1394,7 @@
 かむじん,Kamsin,普通名詞
 かむだんしんぐ,"Come Dancing",普通名詞
 かむぷれいうぃずみー,"Come Play with Me",普通名詞
+かむらっど,Comrade,普通名詞
 かめこ,Kameko,普通名詞
 かやーじ,Kahyasi,普通名詞
 からこんてぃ,Karakontie,普通名詞
@@ -1289,6 +1434,7 @@
 かるろたみっくす,Carlotamix,普通名詞
 かるろびばり,"Karlovy Vary",普通名詞
 かるろびゔぁり,"Karlovy Vary",普通名詞
+かるろふ,Karloff,普通名詞
 かるろゔぃばり,"Karlovy Vary",普通名詞
 かるろゔぃゔぁり,"Karlovy Vary",普通名詞
 かるゔぃーん,Calveen,普通名詞
@@ -1300,15 +1446,19 @@
 かれんしーすわっぷ,"Currency Swap",普通名詞
 かろ,Caro,普通名詞
 かんでらり,Candelari,普通名詞
+かんとりーぐらまー,"Country Grammer",普通名詞
 かんとりーすたー,"Country Star",普通名詞
 かんとりーはうす,"Country House",普通名詞
 かんどぅらり,Candelari,普通名詞
+かんぱにゃるで,Campagnarde,普通名詞
+かんぱにゃーど,Campagnarde,普通名詞
 かんぱねっれ,Campanelle,普通名詞
 かんぱのろじすと,Campanologist,普通名詞
 かんびーな,Cambina,普通名詞
 かんぴおねっさ,Campionessa,普通名詞
 かんぴおーねいたりあ,"Campione D'Italia",普通名詞
 かんぴおーねでぃたりあ,"Campione D'Italia",普通名詞
+かゔぁっりえり,Cavallieri,普通名詞
 かゔぁりえり,Cavalieri,普通名詞
 かゔぁーとらぶ,"Covert Love",普通名詞
 かゔぁーとらゔ,"Covert Love",普通名詞
@@ -1317,6 +1467,7 @@
 かーくりーず,Kirklees,普通名詞
 かーそりーぐらんす,"Cursory Glance",普通名詞
 かーそんしてぃ,"Carson City",普通名詞
+かーそんずきゃっしゅ,"Carson's Cash",普通名詞
 かーそんずらん,"Carson's Run",普通名詞
 かーそんほろう,"Carson Hollow",普通名詞
 かーでむ,Khaadem,普通名詞
@@ -1327,10 +1478,13 @@
 かーねるりあむ,"Colonel Liam",普通名詞
 かーびー,Curvy,普通名詞
 かーぷたん,Kaaptan,普通名詞
+かーぷてぃぶえでぃしょん,"Kaaptive Edition",普通名詞
+かーぷてぃゔえでぃしょん,"Kaaptive Edition",普通名詞
 かーぺでぃえむ,"Carpe Diem",普通名詞
 かーまいんれいく,"Carmine Lake",普通名詞
 かーまでっく,Kermadec,普通名詞
 かーまらす,"Kahma Lass",普通名詞
+かーむはーばー,"Calm Harbour",普通名詞
 かーららふぁえら,"Cara Rafaela",普通名詞
 かーりあん,Caerleon,普通名詞
 かーりな,Caerlina,普通名詞
@@ -1368,6 +1522,7 @@
 がりれおくろーむ,"Galileo Chrome",普通名詞
 がりれおごーるど,"Galileo Gold",普通名詞
 がるふ,Guelph,普通名詞
+がるふぽーと,Gulfport,普通名詞
 がろぱんでしゃん,"Galopin Des Champs",普通名詞
 がんさるーと,"Gun Salute",普通名詞
 がんぱいろっと,"Gun Pilot",普通名詞
@@ -1396,8 +1551,10 @@
 きどなっぷど,Kidnapped,普通名詞
 きなーど,Kinnaird,普通名詞
 きはーの,Quijano,普通名詞
+きぶつ,Kibbutz,普通名詞
 きぷりおす,Kyprios,普通名詞
 きまり,Kimari,普通名詞
+きむえいんじぇる,"Kim Angel",普通名詞
 きもち,Kimochi,普通名詞
 きゃさんまりっさ,Kathynmarissa,普通名詞
 きゃしーんまりっさ,Kathynmarissa,普通名詞
@@ -1407,6 +1564,7 @@
 きゃっしゃーずどりーむ,"Cashier's Dream",普通名詞
 きゃっしゅいんくるーでっど,"Cash Included",普通名詞
 きゃっしゅらん,"Cash Run",普通名詞
+きゃっするたうん,Castletown,普通名詞
 きゃっするでーる,Castledale,普通名詞
 きゃっするれでぃ,"Castle Lady",普通名詞
 きゃっちあぐりむす,"Catch a Glimpse",普通名詞
@@ -1414,11 +1572,14 @@
 きゃっちあずきゃっちきゃん,Catchascatchcan,普通名詞
 きゃっちー,Catchy,普通名詞
 きゃっつくれいどる,"Cat's Cradle",普通名詞
+きゃっつふぁん,"Cats Fun",普通名詞
 きゃっとしーふ,"Cat Thief",普通名詞
 きゃっとばーど,Catbird,普通名詞
 きゃっとむーぶす,"Cat Moves",普通名詞
 きゃっとむーゔす,"Cat Moves",普通名詞
 きゃっぷふぇら,"Cap Ferrat",普通名詞
+きゃっぺざーの,Capezzano,普通名詞
+きゃっぺっざーの,Capezzano,普通名詞
 きゃにーらす,"Canny Lass",普通名詞
 きゃにーらっど,"Canny Lad",普通名詞
 きゃのっくちぇいす,"Cannock Chase",普通名詞
@@ -1427,15 +1588,23 @@
 きゃぴたるげいん,"Capital Gain",普通名詞
 きゃぷちゃーどばいらぶ,"Captured by Love",普通名詞
 きゃぷちゃーどばいらゔ,"Captured by Love",普通名詞
+きゃぷてぃぶみす,"Captive Miss",普通名詞
+きゃぷてぃべいと,Captivate,普通名詞
 きゃぷてぃぼん,Captivant,普通名詞
+きゃぷてぃゔぇいと,Captivate,普通名詞
 きゃぷてぃゔぉん,Captivant,普通名詞
+きゃぷてぃゔみす,"Captive Miss",普通名詞
 きゃぷてんある,"Captain Al",普通名詞
 きゃぷてんきゃんでぃまんきゃん,"Capt. Candyman Can",普通名詞
+きゃぷてんくっく,"Captain Cook",普通名詞
+きゃぷてんこーと,"Captain Court",普通名詞
 きゃぷてんすくわいあ,"Captain Squire",普通名詞
 きゃぷてんすてぃーぶ,"Captain Steve",普通名詞
 きゃぷてんすてぃーゔ,"Captain Steve",普通名詞
 きゃぷてんそなどーる,"Captain Sonador",普通名詞
 きゃぷてんぼじっと,"Captain Bodgit",普通名詞
+きゃぷてんむーんらいと,"Captain Moonlight",普通名詞
+きゃぺっつぁーの,Capezzano,普通名詞
 きゃぼにあ,Cavonnier,普通名詞
 きゃぼーてぃんぐ,Cavorting,普通名詞
 きゃめろっと,Camelot,普通名詞
@@ -1444,6 +1613,7 @@
 きゃりえっじとれいる,"Carriage Trail",普通名詞
 きゃりーおんきゅーてぃー,"Carry On Cutie",普通名詞
 きゃりーおんけいてぃ,"Carry On Katie",普通名詞
+きゃんでぃぐれん,"Candy Glen",普通名詞
 きゃんでぃすとらいぷす,"Candy Stripes",普通名詞
 きゃんでぃらいど,"Candy Ride",普通名詞
 きゃんでぃーど,Candied,普通名詞
@@ -1467,11 +1637,14 @@
 きらーと,Qirat,普通名詞
 きりずくらうん,"Kiri's Clown",普通名詞
 きるうぃん,Kilwin,普通名詞
+きるもあきー,"Kilmore Quay",普通名詞
 きんぐおぶきんぐす,"King of Kings",普通名詞
 きんぐおぶごすふぉーど,"King Of Gosford",普通名詞
 きんぐおぶざひーぷ,"King of the Heap",普通名詞
 きんぐおぶすてぃーる,"King Of Steel",普通名詞
 きんぐおぶちぇんじ,"King of Change",普通名詞
+きんぐおーじー,"King Aussie",普通名詞
+きんぐかいてる,"King Keitel",普通名詞
 きんぐころらど,"King Colorado",普通名詞
 きんぐごーるど,"King Gold",普通名詞
 きんぐしゃるるまーにゅ,"King Charlemagne",普通名詞
@@ -1481,6 +1654,7 @@
 きんぐすげーとねいてぃゔ,"Kingsgate Native",普通名詞
 きんぐすしあたー,"King's Theatre",普通名詞
 きんぐすとんひる,"Kingston Hill",普通名詞
+きんぐすとんべい,"Kingston Bay",普通名詞
 きんぐすとんるーる,"Kingston Rule",普通名詞
 きんぐすどらま,"King's Drama",普通名詞
 きんぐすばーんず,Kingsbarns,普通名詞
@@ -1495,14 +1669,18 @@
 きんぐだんさー,"King Dancer",普通名詞
 きんぐでいびっど,"King David",普通名詞
 きんぐでいゔぃっど,"King David",普通名詞
+きんぐまろーでぃんぐ,"King Marauding",普通名詞
 きんぐまん,Kingman,普通名詞
 きんぐまんぼ,Kingmambo,普通名詞
+きんぐむふぁさ,"King Mufhasa",普通名詞
+きんじて,Kinjite,普通名詞
 きんせーるきんぐ,"Kinsale King",普通名詞
 きんだくろす,Kindacross,普通名詞
 きんろす,Kinross,普通名詞
 きーこんてんだー,"Key Contender",普通名詞
 きーちぇんじ,"Key Change",普通名詞
 きーにんすきー,Keeninsky,普通名詞
+きーぱくるーじん,"Keepa Cruisin",普通名詞
 きーぱー,Keeper,普通名詞
 きーぱーおぶざすたーず,"Keeper Ofthe Stars",普通名詞
 きーぱーひる,"Keeper Hill",普通名詞
@@ -1510,9 +1688,11 @@
 きーぷざぴーす,"Keep The Peace",普通名詞
 きーんあいす,"Keen Ice",普通名詞
 きーんうぃなー,"Keen Winner",普通名詞
+きーんはんたー,"Keen Hunter",普通名詞
 ぎああっぷ,"Gear Up",普通名詞
 ぎがきっく,"Giga Kick",普通名詞
 ぎにょーる,Guignol,普通名詞
+ぎにーず,Guineas,普通名詞
 ぎふとぼっくす,"Gift Box",普通名詞
 ぎべりんず,Ghibellines,普通名詞
 ぎみーあなざー,"Gimme a Nother",普通名詞
@@ -1525,11 +1705,18 @@
 ぎゃろぱんでしゃん,"Galopin Des Champs",普通名詞
 ぎるでぃどたいむ,"Gilded Time",普通名詞
 ぎるでっどたいむ,"Gilded Time",普通名詞
+ぎるでっどべのむ,"Gilded Venom",普通名詞
+ぎるでっどゔぇのむ,"Gilded Venom",普通名詞
 ぎるとえっじがーる,"Gilt Edge Girl",普通名詞
 くあどらてらる,Quadrilateral,普通名詞
 くぃーんずたうん,Queenstown,普通名詞
+くいっくかさぶらんか,"Quick Casablanca",普通名詞
+くいっくしるばーしんでぃ,"Quicksilver Cindy",普通名詞
+くいっくしるゔぁーしんでぃ,"Quicksilver Cindy",普通名詞
 くいっくしんかー,"Quick Thinker",普通名詞
+くいっくすたー,"Quick Star",普通名詞
 くいっくそーん,Quickthorn,普通名詞
+くいっくふりっく,"Quick Flick",普通名詞
 くいっくみすちーふ,"Quick Mischief",普通名詞
 くいふ,Quiff,普通名詞
 くいんてっさ,Quintessa,普通名詞
@@ -1556,11 +1743,14 @@
 くけらーちゃ,Kukeracha,普通名詞
 くし,Kusi,普通名詞
 くしゃだし,Kushadasi,普通名詞
+くだす,Cudas,普通名詞
 くつぶ,Kutub,普通名詞
 くどふぉりー,"Coup de Folie",普通名詞
+くまらすとれーと,"Kumara Straight",普通名詞
 くらいあんどきゃっちみー,"Cry And Catch Me",普通名詞
 くらいてりおん,Criterion,普通名詞
 くらいみんぐすたー,"Climbing Star",普通名詞
+くらいんぐげーむ,"Crying Game",普通名詞
 くらうでぃずないと,"Cloudy's Knight",普通名詞
 くらうでぃどはうす,"Crowded House",普通名詞
 くらうでぃんぐす,Cloudings,普通名詞
@@ -1575,6 +1765,7 @@
 くらしっくぱーく,"Classic Park",普通名詞
 くらっかーじゃっくきんぐ,"Crackerjack King",普通名詞
 くらっくすまん,Cracksman,普通名詞
+くらっしゅ,Crush,普通名詞
 くらっしーすまーと,"Classy 'n Smart",普通名詞
 くらっしーみらーじゅ,"Classy Mirage",普通名詞
 くらっしーんすまーと,"Classy 'n Smart",普通名詞
@@ -1595,11 +1786,14 @@
 くりすえす,"Kris S.",普通名詞
 くりすきん,"Kris Kin",普通名詞
 くりすたるおーしゃん,"Crystal Ocean",普通名詞
+くりすたるぱれす,"Crystal Palace",普通名詞
 くりすたるみゅーじっく,"Crystal Music",普通名詞
 くりすたるりりー,"Crystal Lily",普通名詞
+くりすてぃきゃっと,Christiecat,普通名詞
 くりすとふ,Kristov,普通名詞
 くりすとゔ,Kristov,普通名詞
 くりすぷ,Crisp,普通名詞
+くりすますきっど,"Christmas Kid",普通名詞
 くりすますでい,"Christmas Day",普通名詞
 くりすますでー,"Christmas Day",普通名詞
 くりせりあむ,Chriselliam,普通名詞
@@ -1609,6 +1803,7 @@
 くりむぞんぱれす,"Crimson Palace",普通名詞
 くりむと,Klimt,普通名詞
 くりんぷりん,Crimplene,普通名詞
+くりーきんぐぼーど,"Creaking Board",普通名詞
 くりーんすいーぷ,"Clean Sweep",普通名詞
 くるせいど,Crusade,普通名詞
 くるーでんくりーく,"Cluden Creek",普通名詞
@@ -1622,12 +1817,14 @@
 くろしお,Kuroshio,普通名詞
 くろすおぶすたーず,"Cloth Of Stars",普通名詞
 くろすかうんたー,"Cross Counter",普通名詞
+くろすそーず,"Cross Swords",普通名詞
 くろすとらふぃっく,"Cross Traffic",普通名詞
 くろせってぃ,Crocetti,普通名詞
 くろちぇってぃ,Crocetti,普通名詞
 くろどびる,Clodovil,普通名詞
 くろどら,Clodora,普通名詞
 くろどゔぃる,Clodovil,普通名詞
+くろろふぃる,Chlorophyll,普通名詞
 くろーずあっぷ,"Close Up",普通名詞
 くろーずはっちず,"Close Hatches",普通名詞
 くろーる,Crawl,普通名詞
@@ -1647,6 +1844,7 @@
 くーるあざびーる,"Cool Aza Beel",普通名詞
 くーるあーちー,"Cool Archie",普通名詞
 くーるさんば,Coeursamba,普通名詞
+ぐあだるーぺ,Guadalupe,普通名詞
 ぐあらな,Guarana,普通名詞
 ぐしゅたーど,Gstaad,普通名詞
 ぐすたーど,Gstaad,普通名詞
@@ -1657,6 +1855,7 @@
 ぐっどないとおりーぶ,"Goodnight Olive",普通名詞
 ぐっどないとおりーゔ,"Goodnight Olive",普通名詞
 ぐっどばば,"Good Ba Ba",普通名詞
+ぐっどふぇいす,"Good Faith",普通名詞
 ぐっどぷろじぇくと,"Good Project",普通名詞
 ぐっどまじっく,"Good Magic",普通名詞
 ぐっどりっく,Goodricke,普通名詞
@@ -1665,9 +1864,17 @@
 ぐらうと,Grout,普通名詞
 ぐらしあす,Glacius,普通名詞
 ぐらすすりっぱーず,"Glass Slippers",普通名詞
+ぐらすとんべりー,Glastonbury,普通名詞
 ぐらすはーもにうむ,"Glass Harmonium",普通名詞
+ぐらちおーぞ,Gracioso,普通名詞
+ぐらでぃあとぅーらす,Gladiatorus,普通名詞
+ぐらでぃあとーらす,Gladiatorus,普通名詞
+ぐらでぃあとーるす,Gladiatorus,普通名詞
+ぐらびえーる,Gravieres,普通名詞
 ぐらまーぷす,"Glamour Puss",普通名詞
+ぐらゆーる,Glaieul,普通名詞
 ぐらんあーみー,"Grand Armee",普通名詞
+ぐらんでしぇぞー,"Grand Echezeaux",普通名詞
 ぐらんでら,Grandera,普通名詞
 ぐらんと,Grunt,普通名詞
 ぐらんどあーち,"Grand Arch",普通名詞
@@ -1681,6 +1888,7 @@
 ぐらんどふろてぃら,"Grand Flotilla",普通名詞
 ぐらんどまーしゃる,"Grand Marshal",普通名詞
 ぐらんどろっじ,"Grand Lodge",普通名詞
+ぐらゔぃえーる,Gravieres,普通名詞
 ぐりあんて,Griante,普通名詞
 ぐりったーうーまん,"Glitter Woman",普通名詞
 ぐりふ,Griff,普通名詞
@@ -1708,6 +1916,7 @@
 ぐれいそぶりん,"Grey Sovereign",普通名詞
 ぐれいそゔりん,"Grey Sovereign",普通名詞
 ぐれいだー,Graydar,普通名詞
+ぐれいとこまんど,"Great Command",普通名詞
 ぐれいとねふゅー,"Great Nephew",普通名詞
 ぐれいとふる,Grateful,普通名詞
 ぐれいりらす,"Grey Lilas",普通名詞
@@ -1720,12 +1929,14 @@
 ぐれーすあどらー,"Grace Adler",普通名詞
 ぐれーすふるがーる,"Graceful Girl",普通名詞
 ぐれーすほーる,"Grace Hall",普通名詞
+ぐれーとこまんど,"Great Command",普通名詞
 ぐれーとしょっと,"Great Shot",普通名詞
 ぐれーとなびげーたー,"Great Navigator",普通名詞
 ぐれーとなゔぃげーたー,"Great Navigator",普通名詞
 ぐれーとねふゅー,"Great Nephew",普通名詞
 ぐれーとのるまんど,"Great Normand",普通名詞
 ぐれーとはんたー,"Great Hunter",普通名詞
+ぐれーとぱーむ,"Great Palm",普通名詞
 ぐれーとへぶんず,"Great Heavens",普通名詞
 ぐれーとへゔんず,"Great Heavens",普通名詞
 ぐれーぷつりーろーど,"Grape Tree Road",普通名詞
@@ -1734,7 +1945,9 @@
 ぐろりあすでいず,"Glorious Days",普通名詞
 ぐろりあすふぉーえばー,"Glorious Forever",普通名詞
 ぐろりあすふぉーえゔぁー,"Glorious Forever",普通名詞
+ぐろりあぢかんぺおん,"Gloria de Campeao",普通名詞
 ぐろりあでかんぺあお,"Gloria de Campeao",普通名詞
+ぐろりあでかんぺおん,"Gloria de Campeao",普通名詞
 ぐろろしあ,Glorosia,普通名詞
 ぐろーばるきゃんぺーん,"Global Campaign",普通名詞
 ぐろーばるぐらまー,"Global Glamour",普通名詞
@@ -1742,6 +1955,8 @@
 ぐろーばるはんたー,"Global Hunter",普通名詞
 ぐろーぶ,Globe,普通名詞
 ぐろーりあすそんぐ,"Glorious Song",普通名詞
+ぐろーりーおぶだんさー,"Glory of Dancer",普通名詞
+ぐろーりーおゔだんさー,"Glory of Dancer",普通名詞
 ぐろーりーでいず,"Glory Days",普通名詞
 ぐーふぉ,Gufo,普通名詞
 けあれすじゅえる,"Careless Jewel",普通名詞
@@ -1761,6 +1976,8 @@
 けめんたり,Kementari,普通名詞
 けら,Kela,普通名詞
 けりな,Kelina,普通名詞
+けりーずらんでぃんぐ,"Kelly's Landing",普通名詞
+けるあっく,Kerouac,普通名詞
 けるてぃっくすうぃんぐ,"Celtic Swing",普通名詞
 けるてぃっくめろでぃ,"Celtic Melody",普通名詞
 けるとす,Keltos,普通名詞
@@ -1772,10 +1989,12 @@
 けんだるじゃん,Kendargent,普通名詞
 けんどーる,Kendor,普通名詞
 けんべいん,Kenvain,普通名詞
+けんべる,Kenbelle,普通名詞
 けんめあ,Kenmare,普通名詞
 けんゔぇいん,Kenvain,普通名詞
 けーじぇーずあぴーる,"K.J.'s Appeal",普通名詞
 けーにひしゅとぅーる,Konigsstuhl,普通名詞
+けーにひすてぃーがー,Konigstiger,普通名詞
 けーぶるべい,"Cable Bay",普通名詞
 けーぶろっく,"Cave Rock",普通名詞
 けーぷおぶぐっどほーぷ,"Cape Of Good Hope",普通名詞
@@ -1856,6 +2075,7 @@
 こるしあべろーちぇ,"Corsia Veloce",普通名詞
 こるしあゔぇろーちぇ,"Corsia Veloce",普通名詞
 こるすたー,Colstar,普通名詞
+こるなど,Kornado,普通名詞
 これかみの,"Corre Caminos",普通名詞
 これくしょん,Collection,普通名詞
 これくてっど,Collected,普通名詞
@@ -1866,6 +2086,7 @@
 ころにあるあっふぇあー,"Colonial Affair",普通名詞
 ころにあるころにー,"Colonial Colony",普通名詞
 ころねっと,Coronet,普通名詞
+ころねーしょんでい,"Coronation Day",普通名詞
 こんがりー,Congaree,普通名詞
 こんくりーとろーず,"Concrete Rose",普通名詞
 こんさーとほーる,"Concert Hall",普通名詞
@@ -1883,6 +2104,7 @@
 こんそりでーたー,Consolidator,普通名詞
 こんてぃにゅあす,Continuous,普通名詞
 こんてぃにゅあすりー,Continuously,普通名詞
+こんてぃねんと,Continent,普通名詞
 こんてすてぃっど,Contested,普通名詞
 こんてすてっど,Contested,普通名詞
 こんてぱるてぃろ,"Con Te Partiro",普通名詞
@@ -1905,6 +2127,7 @@
 こんぺてぃてぃぶえっじ,"Competitive Edge",普通名詞
 こんぺてぃてぃゔえっじ,"Competitive Edge",普通名詞
 こんぽじゃー,Composure,普通名詞
+こんまとぅざとっぷ,"Comma to the Top",普通名詞
 こんゔぁーじ,Converge,普通名詞
 こんゔぇやー,Conveyor,普通名詞
 こゔぁりか,Kovalica,普通名詞
@@ -1926,6 +2149,7 @@
 こーにっしゅ,Corniche,普通名詞
 こーひーくりーく,"Coffee Clique",普通名詞
 こーぽれーとれぽーと,"Corporate Report",普通名詞
+こーらーわん,"Caller One",普通名詞
 こーるさいんまぶ,"Callsign Mav",普通名詞
 こーるさいんまゔ,"Callsign Mav",普通名詞
 こーるざうぃんど,"Call The Wind",普通名詞
@@ -1952,6 +2176,7 @@
 ごーいんぐとぅべがす,"Going to Vegas",普通名詞
 ごーいんぐとぅゔぇがす,"Going to Vegas",普通名詞
 ごーいんでぃごー,"Go Indy Go",普通名詞
+ごーじゃす,Gorgeous,普通名詞
 ごーすとざっぱー,Ghostzapper,普通名詞
 ごーでぴゅてぃ,"Go Deputy",普通名詞
 ごーどんろーどばいろん,"Gordon Lord Byron",普通名詞
@@ -1962,11 +2187,14 @@
 ごーもー,Gomo,普通名詞
 ごーらん,Golan,普通名詞
 ごーるおりえんてっど,"Goal Oriented",普通名詞
+ごーるだみっくす,Goldamix,普通名詞
 ごーるでんあっぷるず,"Golden Apples",普通名詞
 ごーるでんあとらくしょん,"Golden Attraction",普通名詞
+ごーるでんぐれんすたる,"Golden Glenstal",普通名詞
 ごーるでんしっくすてぃ,"Golden Sixty",普通名詞
 ごーるでんすねいく,"Golden Snake",普通名詞
 ごーるでんせんつ,Goldencents,普通名詞
+ごーるでんそーど,"Golden Sword",普通名詞
 ごーるでんちけっと,"Golden Ticket",普通名詞
 ごーるでんてんぽ,"Golden Tempo",普通名詞
 ごーるでんとりーと,"Golden Treat",普通名詞
@@ -1984,25 +2212,31 @@
 ごーるどえーす,"Gold Ace",普通名詞
 ごーるどぐる,"Gold Guru",普通名詞
 ごーるどすぷらっしゅ,"Gold Splash",普通名詞
+ごーるどとらんぷ,"Gold Trump",普通名詞
 ごーるどとりっぷ,"Gold Trip",普通名詞
+ごーるどとれいる,"Gold Trail",普通名詞
 ごーるどふぁん,Gold-Fun,普通名詞
 ごーるどふぃーばー,"Gold Fever",普通名詞
 ごーるどふぃーゔぁー,"Gold Fever",普通名詞
 ごーるどふぇにっくす,"Gold Phoenix",普通名詞
+ごーるどまーく,Goldmark,普通名詞
 ごーるどらっしゅぐる,"Goldrush Guru",普通名詞
 ごーるどりーむ,Goldream,普通名詞
 ごーろけっとらいど,"Geaux Rocket Ride",普通名詞
 ごーんうぇすと,"Gone West",普通名詞
 ごーんうえすと,"Gone West",普通名詞
 さいえだてぃ,Sayyedati,普通名詞
+さいくすとん,Sikeston,普通名詞
 さいすみっくびゅーてぃ,"Seismic Beauty",普通名詞
 さいずみっくびゅーてぃ,"Seismic Beauty",普通名詞
 さいずみっくびゅーてぃー,"Seismic Beauty",普通名詞
 さいとうぃなー,"Sight Winner",普通名詞
 さいとしーく,Sightseek,普通名詞
 さいどぐらんす,"Side Glance",普通名詞
+さいどすとん,Sydeston,普通名詞
 さいばーない,Cyberknife,普通名詞
 さいばーないふ,Cyberknife,普通名詞
+さいびりあんさまー,"Siberian Summer",普通名詞
 さいふぇあ,"Cy Fair",普通名詞
 さいふぉにっく,Siphonic,普通名詞
 さいふぉん,Siphon,普通名詞
@@ -2012,12 +2246,14 @@
 さいれんとうぃっとねす,"Silent Witness",普通名詞
 さいれんとさいず,"Silent Sighs",普通名詞
 さいれんとせでぃしょん,"Silent Sedition",普通名詞
+さいれんとぽえっと,"Silent Poet",普通名詞
 さいれんるあー,"Siren Lure",普通名詞
 さいんずおぶぶれっしんぐ,"Signs of Blessing",普通名詞
 さうじくらうん,"Saudi Crown",普通名詞
 さうすおーしゃん,"South Ocean",普通名詞
 さうすぽーとたいくーん,"Southport Tycoon",普通名詞
 さうんどあくしょん,"Sound Action",普通名詞
+さうんどおぶふりーだむ,"Sound of Freedom",普通名詞
 さうんどじあらーむ,"Sound The Alarm",普通名詞
 さうんどぷりんと,"Sound Print",普通名詞
 さうんどぷろぽじしょん,"Sound Proposition",普通名詞
@@ -2039,11 +2275,13 @@
 さざんろーど,"Southern Lord",普通名詞
 さじぇすてぃぶぼーい,"Suggestive Boy",普通名詞
 さじぇすてぃゔぼーい,"Suggestive Boy",普通名詞
+さじはー,Sajjhaa,普通名詞
 さじー,Sajir,普通名詞
 さじーる,Sajir,普通名詞
 さする,Sasuru,普通名詞
 さだっど,Saddadd,普通名詞
 さっしーいめーじ,"Sassy Image",普通名詞
+さっじゃー,Sajjhaa,普通名詞
 さっち,Thatch,普通名詞
 さっちんぐ,Thatching,普通名詞
 さでっくす,Saddex,普通名詞
@@ -2060,34 +2298,44 @@
 さばぐりー,Savaglee,普通名詞
 さばてぃあーの,Savatiano,普通名詞
 さばとえくせる,Savatoxl,普通名詞
+さばなさくせす,"Savannah Success",普通名詞
 さばびーる,Savabeel,普通名詞
 さばりあ,Savaria,普通名詞
+さばんなさくせす,"Savannah Success",普通名詞
 さびーくー,"Savvy Coup",普通名詞
+さぴお,Sapio,普通名詞
 さふろんうぉるでん,"Saffron Walden",普通名詞
 さふろんびーち,"Saffron Beach",普通名詞
 さぶさなどーる,Subsanador,普通名詞
 さぶじぇくてぃびすと,Subjectivist,普通名詞
 さぶじぇくてぃゔぃすと,Subjectivist,普通名詞
+さぶぜろ,Subzero,普通名詞
 さぷらいずさぷらいず,"Surprize Surprize",普通名詞
 さぷれざ,Sahpresa,普通名詞
 さぼーでぃねーしょん,Subordination,普通名詞
+さぼーるあとりうんふぉ,"Sabor a Triunfo",普通名詞
 さまだうと,Samadoubt,普通名詞
 さまれでぃ,Samaready,普通名詞
 さまんがん,Samangan,普通名詞
+さまんさみす,"Samantha Miss",普通名詞
 さまーころにー,"Summer Colony",普通名詞
 さまーすこーる,"Summer Squall",普通名詞
 さまーすたーれっと,"Summer Starlet",普通名詞
 さまーそわれ,"Summer Soiree",普通名詞
 さまーばーど,"Summer Bird",普通名詞
 さまーぱっせーじ,"Summer Passage",普通名詞
+さまーぼう,"Summer Beau",普通名詞
 さまーりー,Summerly,普通名詞
 さみたー,Samitar,普通名詞
+さむいんてぃえめ,"Some In Tieme",普通名詞
 さむざっぷ,"Thumbs Up",普通名詞
 さむしんぐろいやる,Somethingroyal,普通名詞
 さむずあっぷ,"Thumbs Up",普通名詞
 さむずしすたー,"Sam's Sister",普通名詞
 さもなー,Summoner,普通名詞
 さもんど,Summoned,普通名詞
+さらとがかうんてぃ,"Saratoga County",普通名詞
+さらとがかうんてぃー,"Saratoga County",普通名詞
 さらとがすぷりんぐす,"Saratoga Springs",普通名詞
 さらとがでゅー,"Saratoga Dew",普通名詞
 さらば,Sarava,普通名詞
@@ -2101,10 +2349,14 @@
 さるさびる,Salsabil,普通名詞
 さるす,Salse,普通名詞
 さるとりーそんぐ,"Sultry Song",普通名詞
+さるーとざそるじゃー,"Salute The Soldier",普通名詞
 さるーとすあみーごす,"Salutos Amigos",普通名詞
+されら,Sarrera,普通名詞
 さろみな,Salomina,普通名詞
+さわっでぃー,Sawatdee,普通名詞
 さんうぇい,Sunway,普通名詞
 さんがっでぃす,"Sun Goddess",普通名詞
+さんくらしーく,"Sun Classique",普通名詞
 さんぐすたー,Sangster,普通名詞
 さんぐらもあ,Sanglamore,普通名詞
 さんごっです,"Sun Goddess",普通名詞
@@ -2113,6 +2365,7 @@
 さんしゃっく,Sunshack,普通名詞
 さんしりあん,"Saint Cyrien",普通名詞
 さんじゅえりー,"Sun Jewellery",普通名詞
+さんすとらっち,Sunstrach,普通名詞
 さんすぱんぐるど,Sunspangled,普通名詞
 さんずおぶまり,"Sands of Mali",普通名詞
 さんせっとぐろう,"Sunset Glow",普通名詞
@@ -2144,11 +2397,14 @@
 さんらいん,Sunline,普通名詞
 さんりばー,Sunriver,普通名詞
 さんりゔぁー,Sunriver,普通名詞
+さんるいす,"San Luis",普通名詞
 さゔぁぐりー,Savaglee,普通名詞
 さゔぁてぃあーの,Savatiano,普通名詞
 さゔぁとえくせる,Savatoxl,普通名詞
+さゔぁなさくせす,"Savannah Success",普通名詞
 さゔぁびーる,Savabeel,普通名詞
 さゔぁりあ,Savaria,普通名詞
+さゔぁんなさくせす,"Savannah Success",普通名詞
 さゔぃーくー,"Savvy Coup",普通名詞
 さーあいばー,"Sir Ivor",普通名詞
 さーあいゔぁー,"Sir Ivor",普通名詞
@@ -2164,11 +2420,15 @@
 さーしーん,Cercene,普通名詞
 さーじぇんとせしる,"Sergeant Cecil",普通名詞
 さーじきゃぱしてぃー,"Surge Capacity",普通名詞
+さーじはー,Sajjhaa,普通名詞
+さーじゃー,Sajjhaa,普通名詞
 さーじょんほーくうっど,"Sir John Hawkwood",普通名詞
 さーすりっく,"Sir Slick",普通名詞
 さーちふぉーあそんぐ,"Search For A Song",普通名詞
 さーちりざるつ,"Search Results",普通名詞
 さーてぃふぁい,Certify,普通名詞
+さーてぃーしっくすれっど,"Thirty Six Red",普通名詞
+さーてぃーするーず,"Thirty Slews",普通名詞
 さーでゅら,Sardula,普通名詞
 さーでりうす,"Sir Delius",普通名詞
 さーとりすとらむ,"Sir Tristram",普通名詞
@@ -2182,6 +2442,7 @@
 さーふさいど,Surfside,普通名詞
 さーべあー,"Sir Bear",普通名詞
 さーぺんたいん,Serpentine,普通名詞
+さーぼーふぉーと,"Sir Beaufort",普通名詞
 さーらん,Sahlan,普通名詞
 さーゔぁいぶど,Survived,普通名詞
 さーゔぁいゔど,Survived,普通名詞
@@ -2207,7 +2468,9 @@
 ざしーくれっとあどばーさりー,Thesecretadversary,普通名詞
 ざしーくれっとあどゔぁーさりー,Thesecretadversary,普通名詞
 ざじゅえる,"The Jewel",普通名詞
+ざずー,Zazou,普通名詞
 ざずー,Zazu,普通名詞
+ざぞう,Zazou,普通名詞
 ざちょーずんぶろん,"The Chosen Vron",普通名詞
 ざちょーずんわん,"The Chosen One",普通名詞
 ざちょーずんゔろん,"The Chosen Vron",普通名詞
@@ -2222,6 +2485,7 @@
 ざばーみねーたー,"The Verminator",普通名詞
 ざぱてお,Zapateo,普通名詞
 ざぱーてぃーすたんど,"The Party Stand",普通名詞
+ざぱーふぇくとぴんく,"The Perfect Pink",普通名詞
 ざびあんご,Sabiango,普通名詞
 ざびっぐびーすと,"The Big Beast",普通名詞
 ざびーと,Zabeat,普通名詞
@@ -2232,6 +2496,7 @@
 ざふぁくたー,"The Factor",普通名詞
 ざふぁんとむ,"The Phantom",普通名詞
 ざふぁんとむちゃんす,"The Phantom Chance",普通名詞
+ざふぃしお,Zafisio,普通名詞
 ざふぃーん,Zafeen,普通名詞
 ざふぇろー,"The Fellow",普通名詞
 ざふぉにっく,Zafonic,普通名詞
@@ -2245,7 +2510,10 @@
 ざへっくらー,"The Heckler",普通名詞
 ざぼすとにあん,"The Bostonian",普通名詞
 ざまいてぃらいおんず,"The Mighty Lions",普通名詞
+ざみちげーたー,"The Mitigator",普通名詞
 ざみっしょん,"The Mission",普通名詞
+ざみてぃげいたー,"The Mitigator",普通名詞
+ざみねいしょん,Zamination,普通名詞
 ざみんすとれる,"The Minstrel",普通名詞
 ざみんだー,Zamindar,普通名詞
 ざむーん,Samum,普通名詞
@@ -2259,12 +2527,15 @@
 ざらっく,Zarak,普通名詞
 ざらんばーがい,"The Lumber Guy",普通名詞
 ざりがな,Zarigana,普通名詞
+ざりた,Zarita,普通名詞
 ざるかば,Zarkava,普通名詞
 ざるかゔぁ,Zarkava,普通名詞
 ざるどじ,Zardozi,普通名詞
 ざれぶなんと,"The Revenant",普通名詞
 ざれゔなんと,"The Revenant",普通名詞
 ざわうしぐなる,"The Wow Signal",普通名詞
+ざんじばる,Zanzibar,普通名詞
+ざんばるど,Zambardo,普通名詞
 ざんべじさん,"Zambezi Sun",普通名詞
 ざゔぁいと,Zavite,普通名詞
 ざゔぁてり,Zavateri,普通名詞
@@ -2275,10 +2546,12 @@
 ざーる,Xaar,普通名詞
 しあとるすむーす,"Seattle Smooth",普通名詞
 しあとるするー,"Seattle Slew",普通名詞
+しあとるらいむ,"Seattle Rhyme",普通名詞
 しあーきんぐすとん,"Sheer Kingston",普通名詞
 しあーどらま,"Sheer Drama",普通名詞
 しぇありんぐ,Sharing,普通名詞
 しぇあーどあかうんと,"Shared Account",普通名詞
+しぇあーどいんたれすと,"Shared Interest",普通名詞
 しぇあーどびりーふ,"Shared Belief",普通名詞
 しぇいかれいか,"Sheikha Reika",普通名詞
 しぇいきんいっとあっぷ,"Shakin It Up",普通名詞
@@ -2286,6 +2559,7 @@
 しぇいくざいーどろーど,Sheikhzayedroad,普通名詞
 しぇいくざよーく,"Shake The Yoke",普通名詞
 しぇいくすぴあ,Shakespeare,普通名詞
+しぇいしぇい,"Shea Shea",普通名詞
 しぇいびあん,Shavian,普通名詞
 しぇいますあわーど,"Shamus Award",普通名詞
 しぇいむ,Shame,普通名詞
@@ -2296,9 +2570,11 @@
 しぇにーる,Chenille,普通名詞
 しぇぴえーる,"Chez Pierre",普通名詞
 しぇまか,Shemaka,普通名詞
+しぇるすくれいぷ,Shellscrape,普通名詞
 しぇるびーしっくすてぃしっくす,"Shelby Sixtysix",普通名詞
 しぇーる,Shale,普通名詞
 しえらすー,"Sierra Sue",普通名詞
+しえらまどれ,"Sierra Madre",普通名詞
 しえられおね,"Sierra Leone",普通名詞
 しえられおーね,"Sierra Leone",普通名詞
 しがー,Cigar,普通名詞
@@ -2318,6 +2594,7 @@
 しちずんぶる,"Citizen Bull",普通名詞
 しっくすてぃせかんず,"Sixty Seconds",普通名詞
 しっくすてぃーずあいこん,"Sixties Icon",普通名詞
+しっくすてぃーずそんぐ,"Sixties Song",普通名詞
 しっくすぱーふぇくしょんず,"Six Perfections",普通名詞
 しっぴかんはーばー,"Sippican Harbor",普通名詞
 してぃおぶとろい,"City Of Troy",普通名詞
@@ -2326,6 +2603,7 @@
 してぃすけーぷ,Cityscape,普通名詞
 してぃばんかー,"City Banker",普通名詞
 してぃばんど,"City Band",普通名詞
+してぃーすけいぷ,Cityscape,普通名詞
 してぃーばんかー,"City Banker",普通名詞
 しとろねいど,Citronnade,普通名詞
 しどにーずきゃんでぃ,"Sidney's Candy",普通名詞
@@ -2333,6 +2611,8 @@
 しばいあん,Sibayan,普通名詞
 しばやん,Sibayan,普通名詞
 しびるゆにおん,"Civil Union",普通名詞
+しぶにずふぁるこん,"Shibuni's Falcon",普通名詞
+しべりうす,Sibelius,普通名詞
 しむかみる,"Simca Mille",普通名詞
 しゃいだーりんぐ,"Shy Darling",普通名詞
 しゃいでる,Sheidel,普通名詞
@@ -2343,10 +2623,13 @@
 しゃきーる,Shakeel,普通名詞
 しゃきーる,Shaquille,普通名詞
 しゃだいーど,Shadayid,普通名詞
+しゃだばー,Shadhavar,普通名詞
+しゃだゔぁーる,Shadhavar,普通名詞
 しゃっくるふぉーど,Shackleford,普通名詞
 しゃでぃー,Shadea,普通名詞
 しゃとぅーしゅ,Shahtoush,普通名詞
 しゃとーくあ,Chautauqua,普通名詞
+しゃどうぇいず,Shadoways,普通名詞
 しゃどうおぶらいと,"Shadow of Light",普通名詞
 しゃどうきゃすと,"Shadow Cast",普通名詞
 しゃどうずいんざさん,"Shadows in the Sun",普通名詞
@@ -2390,11 +2673,13 @@
 しゃーうっどふぉれすと,"Sherwood Forest",普通名詞
 しゃーぷあすてか,"Sharp Azteca",普通名詞
 しゃーぷきゃっと,"Sharp Cat",普通名詞
+しゃーぷだんす,"Sharp Dance",普通名詞
 しゃーぷりさ,"Sharp Lisa",普通名詞
 しゃーぷんすまーと,"Sharp 'N' Smart",普通名詞
 しゃーぺんあっぷ,"Sharpen Up",普通名詞
 しゃーまんごーすと,"Shaman Ghost",普通名詞
 しゃーまんごーすと,"Sharman Ghost",普通名詞
+しゃーみあど,Shahmiad,普通名詞
 しゃーみっと,Shaamit,普通名詞
 しゃーもんと,Charmont,普通名詞
 しゃーらたん,Charlatan,普通名詞
@@ -2403,6 +2688,7 @@
 しゃーるずすぱいと,"Shirl's Speight",普通名詞
 しやらふぃな,Siyarafina,普通名詞
 しゅか,Shuka,普通名詞
+しゅがーしぇいく,"Sugar Shake",普通名詞
 しゅたいんれん,Steinlen,普通名詞
 しゅてるんけーにっひ,Sternkonig,普通名詞
 しゅばるぼらんと,"Cheval Volant",普通名詞
@@ -2413,6 +2699,7 @@
 しゅれっどざなー,"Shred the Gnar",普通名詞
 しゅれどざなー,"Shred the Gnar",普通名詞
 しゅわるつ,Schwarz,普通名詞
+しゅゔぁるつ,Schwarz,普通名詞
 しゅゔぁるぼらんと,"Cheval Volant",普通名詞
 しゅゔぁるゔぉらんと,"Cheval Volant",普通名詞
 しゅーてぃんぐとぅうぃん,"Shooting to Win",普通名詞
@@ -2420,9 +2707,11 @@
 しゅーとおふ,Shootoff,普通名詞
 しゆーに,Siyouni,普通名詞
 しゆーま,Siyouma,普通名詞
+しょうえら,Showella,普通名詞
 しょすばーぐ,Schossberg,普通名詞
 しょっきんぐ,Shocking,普通名詞
 しょっとおぶさんだー,"Shot Of Thunder",普通名詞
+しょっとがんがるち,"Shotgun Gulch",普通名詞
 しょろこふ,Sholokhov,普通名詞
 しょろこぶ,Sholokhov,普通名詞
 しょろこゔ,Sholokhov,普通名詞
@@ -2449,9 +2738,11 @@
 しるばーうぇーゔ,Silverwave,普通名詞
 しるばーえんでぃんぐ,"Silver Ending",普通名詞
 しるばーすてーと,"Silver State",普通名詞
+しるばーちゃりす,"Silver Chalice",普通名詞
 しるばーちゃーむ,"Silver Charm",普通名詞
 しるばーでぴゅてぃ,"Silver Deputy",普通名詞
 しるばーとれいん,"Silver Train",普通名詞
+しるばーねしあん,Silvernesian,普通名詞
 しるばーの,Silvano,普通名詞
 しるばーぱとりあーく,"Silver Patriarch",普通名詞
 しるばーふろすと,"Silver Frost",普通名詞
@@ -2459,13 +2750,16 @@
 しるばーまっくす,"Silver Max",普通名詞
 しるばーめいでん,"Silver Maiden",普通名詞
 しるばーわごん,"Silver Wagon",普通名詞
+しるみおーね,Sirmione,普通名詞
 しるゔぁーうぇーぶ,Silverwave,普通名詞
 しるゔぁーうぇーゔ,Silverwave,普通名詞
 しるゔぁーえんでぃんぐ,"Silver Ending",普通名詞
 しるゔぁーすてーと,"Silver State",普通名詞
+しるゔぁーちゃりす,"Silver Chalice",普通名詞
 しるゔぁーちゃーむ,"Silver Charm",普通名詞
 しるゔぁーでぴゅてぃ,"Silver Deputy",普通名詞
 しるゔぁーとれいん,"Silver Train",普通名詞
+しるゔぁーねしあん,Silvernesian,普通名詞
 しるゔぁーの,Silvano,普通名詞
 しるゔぁーぱとりあーく,"Silver Patriarch",普通名詞
 しるゔぁーふろすと,"Silver Frost",普通名詞
@@ -2489,6 +2783,8 @@
 しんぐるえんぱいあ,"Single Empire",普通名詞
 しんぐるげいず,"Single Gaze",普通名詞
 しんぐるたりー,Singletary,普通名詞
+しんじぐ,Shinzig,普通名詞
+しんせろ,Sincero,普通名詞
 しんぞ,Shinzo,普通名詞
 しんだー,Sinndar,普通名詞
 しんちれーしょん,Scintillation,普通名詞
@@ -2508,30 +2804,38 @@
 しーうぃるれいん,"She Will Reign",普通名詞
 しーえすしるく,"C.S. Silk",普通名詞
 しーおぶくらす,"Sea of Class",普通名詞
+しーかでっと,"Sea Cadet",普通名詞
 しーかりし,"Sea Calisi",普通名詞
 しーきんぐざごーるど,"Seeking the Gold",普通名詞
 しーきんぐざそうる,"Seeking the Soul",普通名詞
 しーくあげいん,"Seek Again",普通名詞
 しーくごーるど,"Seek Gold",普通名詞
 しーくれっとあじぇんだ,"Secret Agenda",普通名詞
+しーくれっとあどまいあ,"Secret Admirer",普通名詞
+しーくれっとあどみあー,"Secret Admirer",普通名詞
 しーくれっとおーす,"Secret Oath",普通名詞
 しーくれっとこんぱす,"Secret Compass",普通名詞
 しーくれっとさーくる,"Secret Circle",普通名詞
 しーくれっとすてーたす,"Secret Status",普通名詞
 しーくれっとすぱいす,"Secret Spice",普通名詞
+しーくれっとせいびんぐす,"Secret Savings",普通名詞
+しーくれっとせいゔぃんぐす,"Secret Savings",普通名詞
 しーさいどあとらくしょん,"Seaside Attraction",普通名詞
 しーさいれん,"Sea Siren",普通名詞
 しーざありばい,"Sheza Alibi",普通名詞
 しーざすたーず,"Sea The Stars",普通名詞
 しーざべるたー,"Sheeza Belter",普通名詞
 しーざむーん,"Sea The Moon",普通名詞
+しーざん,Seazun,普通名詞
 しーざー,Caesour,普通名詞
 しーしるくろーど,"Sea Silk Road",普通名詞
 しーしー,"Ce Ce",普通名詞
 しーすけい,Seascay,普通名詞
 しーずあじゅりー,"She's a Julie",普通名詞
 しーずあたいがー,"She's a Tiger",普通名詞
+しーずあでぃーらー,"She's A Dealer",普通名詞
 しーずえくすとりーむ,"She's Extreme",普通名詞
+しーずかんとりー,"She's Country",普通名詞
 しーずざぐれい,"Seize the Grey",普通名詞
 しーずざでい,"Seize The Day",普通名詞
 しーずんずぶるーむ,"Seasons Bloom",普通名詞
@@ -2543,10 +2847,12 @@
 しーにっくぴーく,"Scenic Peak",普通名詞
 しーにっくぶらすと,"Scenic Blast",普通名詞
 しーば,Shiva,普通名詞
+しーばーずりべんじ,"Shiva's Revenge",普通名詞
 しーひーろー,"Sea Hero",普通名詞
 しーびーわいるど,"She Be Wild",普通名詞
 しーふぃーるずぷりてぃ,"She Feels Pretty",普通名詞
 しーぶるっく,Seabrook,普通名詞
+しーみすと,Seamist,普通名詞
 しーゆーすーん,"See You Soon",普通名詞
 しーらろーざ,"Sea La Rosa",普通名詞
 しーりんぐくらっしゃー,"Ceiling Crusher",普通名詞
@@ -2556,10 +2862,13 @@
 しーんあべりー,"Sean Avery",普通名詞
 しーんあゔぇりー,"Sean Avery",普通名詞
 しーゔぁ,Shiva,普通名詞
+しーゔぁーずりゔぇんじ,"Shiva's Revenge",普通名詞
 じあべろっと,Giavellotto,普通名詞
 じあゔぇろっと,Giavellotto,普通名詞
 じぇいうぉーく,Jaywalk,普通名詞
 じぇいじぇいざじぇっとぷれーん,"J J the Jet Plane",普通名詞
+じぇいぴーずがすと,"J P's Gusto",普通名詞
+じぇいぺぐ,"Jay Peg",普通名詞
 じぇざべる,Jezabeel,普通名詞
 じぇしかいずばっく,"Jessica Is Back",普通名詞
 じぇしかびーる,Jessicabeel,普通名詞
@@ -2587,6 +2896,7 @@
 じするばーど,"Thistle Bird",普通名詞
 じたーのえるなんど,"Gitano Hernando",普通名詞
 じっぴんぐ,Zipping,普通名詞
+じっぷじっぷあれい,"Zip Zip Aray",普通名詞
 じぷしーごっです,"Gypsy Goddess",普通名詞
 じぷしーずうぉーにんぐ,"Gypsy's Warning",普通名詞
 じぺっさ,Zipessa,普通名詞
@@ -2611,18 +2921,26 @@
 じゃすたたっど,"Justa Tad",普通名詞
 じゃすてぃふぁい,Justify,普通名詞
 じゃすてぃんふぃりっぷ,"Justin Phillip",普通名詞
+じゃすとあだんさー,"Just A Dancer",普通名詞
+じゃすとあぷりんたー,"Just A Printer",普通名詞
 じゃすとえふわいあい,"Just F Y I",普通名詞
+じゃすとこーるみーさー,"Just Call Me Sir",普通名詞
 じゃすとざじゃっじ,"Just The Judge",普通名詞
+じゃすととみー,"Just Tommy",普通名詞
 じゃすとふぁいん,"Just Fine",普通名詞
 じゃすとわんたいむ,"Just One Time",普通名詞
 じゃっかるべりー,Jakkalberry,普通名詞
 じゃっきーずうぉりあー,"Jackie's Warrior",普通名詞
+じゃっきーわっきー,"Jackie Wackie",普通名詞
 じゃっくくりすとふぁー,"Jack Christopher",普通名詞
+じゃっくすおあべたー,"Jacks Or Better",普通名詞
 じゃっくほぶす,"Jack Hobbs",普通名詞
 じゃっくみるとん,"Jack Milton",普通名詞
 じゃねっと,Janet,普通名詞
 じゃばずうぉー,"Java's War",普通名詞
 じゃぱん,Japan,普通名詞
+じゃぶりん,Javelin,普通名詞
+じゃぷりも,"Ya Primo",普通名詞
 じゃぽにすむ,Japonisme,普通名詞
 じゃめか,Jameka,普通名詞
 じゃらっど,Jallad,普通名詞
@@ -2632,11 +2950,14 @@
 じゃんなろーず,"Jannah Rose",普通名詞
 じゃんばらや,Jambalaya,普通名詞
 じゃゔぁずうぉー,"Java's War",普通名詞
+じゃゔりん,Javelin,普通名詞
 じゃーじーがーる,"Jersey Girl",普通名詞
 じゃーじーたうん,"Jersey Town",普通名詞
 じゃーなりずむ,Journalism,普通名詞
 じゃーにー,Journey,普通名詞
+じゃーふぃ,Jaarffi,普通名詞
 じゃーまにー,Germany,普通名詞
+じゅありーずあうと,"Jurys Out",普通名詞
 じゅえるぷりんせす,"Jewel Princess",普通名詞
 じゅこば,Zhukova,普通名詞
 じゅこゔぁ,Zhukova,普通名詞
@@ -2645,6 +2966,7 @@
 じゅでぃざびゅーてぃー,"Judy the Beauty",普通名詞
 じゅべにあ,Juvenia,普通名詞
 じゅまいえる,Jemayel,普通名詞
+じゅりあす,Julius,普通名詞
 じゅりあーに,Guiliani,普通名詞
 じゅりえっとふぉっくすとろっと,"Juliet Foxtrot",普通名詞
 じゅりんすきーぷりんす,"Julinsky Prince",普通名詞
@@ -2671,7 +2993,9 @@
 じょはなうぉるしゅ,"Johanna Walsh",普通名詞
 じょはー,Johar,普通名詞
 じょばな,Giovana,普通名詞
+じょびある,Jovial,普通名詞
 じょりふぁ,Jolypha,普通名詞
+じょりーおーるどまっく,"Jolly Old Mac",普通名詞
 じょりーすたー,Joliestar,普通名詞
 じょりーずへいろー,"Jolie's Halo",普通名詞
 じょわいゆだんすーる,"Joyeux Danseur",普通名詞
@@ -2679,6 +3003,7 @@
 じょんすのー,"Jon Snow",普通名詞
 じょんずこーる,"John's Call",普通名詞
 じょゔぁな,Giovana,普通名詞
+じょゔぃある,Jovial,普通名詞
 じょーいふらんこ,"Joey Franco",普通名詞
 じょーかーずわいるど,"Jokers Wild",普通名詞
 じょーきんぐ,Joking,普通名詞
@@ -2713,7 +3038,9 @@
 すいすよーでらー,"Swiss Yodeler",普通名詞
 すいっち,Switch,普通名詞
 すいっつぁらんど,Switzerland,普通名詞
+すいーくれい,Sewickley,普通名詞
 すいーとあずてか,"Sweet Azteca",普通名詞
+すうぃっく,Swick,普通名詞
 すうぃふとてんぱー,"Swift Temper",普通名詞
 すうぃーとあいであ,"Sweet Idea",普通名詞
 すうぃーとおれんじ,"Sweet Orange",普通名詞
@@ -2751,17 +3078,20 @@
 すかろ,Scalo,普通名詞
 すかんじなびあ,Scandinavia,普通名詞
 すかんじなゔぃあ,Scandinavia,普通名詞
+すかーれっとびすく,"Scarlet Bisque",普通名詞
 すかーれっとれでぃ,"Scarlett Lady",普通名詞
 すきあぱれっり,Schiaparelli,普通名詞
 すきったーすきゃったー,"Skitter Scatter",普通名詞
 すきっぴーろんぐすとっきんぐ,Skippylongstocking,普通名詞
 すきっぷあうぇい,"Skip Away",普通名詞
+すきっらーち,Schillaci,普通名詞
 すきみんぐ,Skimming,普通名詞
 すきゃっとだでぃ,"Scat Daddy",普通名詞
 すきゃぱれり,Schiaparelli,普通名詞
 すきゃん,Scan,普通名詞
 すきゅら,Scylla,普通名詞
 すきゅーうぃふ,"Skew Wiff",普通名詞
+すきらっち,Schillaci,普通名詞
 すきるど,Skilled,普通名詞
 すきーぱらだいす,"Ski Paradise",普通名詞
 すくうぃーく,Squeak,普通名詞
@@ -2780,10 +3110,13 @@
 すたいんれん,Steinlen,普通名詞
 すたせりた,Stacelita,普通名詞
 すたでぃおぶまん,"Study Of Man",普通名詞
+すたりんぐ,Staring,普通名詞
 すたりーん,Starine,普通名詞
 すたんどとぅげいん,"Stand to Gain",普通名詞
 すたーうぃっとねす,"Star Witness",普通名詞
 すたーおぶこじーん,"Star of Cozzene",普通名詞
+すたーおぶごーるど,"Star Of Gold",普通名詞
+すたーおぶざれるむ,"Star Of The Realm",普通名詞
 すたーおぶせびる,"Star Of Seville",普通名詞
 すたーおぶせゔぃる,"Star Of Seville",普通名詞
 すたーおーばーざべい,"Star Over the Bay",普通名詞
@@ -2798,6 +3131,7 @@
 すたーしっぷとらっふるず,"Starship Truffles",普通名詞
 すたーしらーず,"Star Shiraz",普通名詞
 すたーすたんだーど,"Star Standard",普通名詞
+すたーすとらっく,Starstruck,普通名詞
 すたーすぱんぐるどばなー,Starspangledbanner,普通名詞
 すたーたっく,Startac,普通名詞
 すたーたんてす,Startantes,普通名詞
@@ -2805,35 +3139,47 @@
 すたーだんさー,"Star Dancer",普通名詞
 すたーとわんだりんぐ,"Start Wondering",普通名詞
 すたーどれでぃあん,"Star de Lady Ann",普通名詞
+すたーはーべすと,"Star Harvest",普通名詞
+すたーはーゔぇすと,"Star Harvest",普通名詞
 すたーぱれーど,"Star Parade",普通名詞
 すたーびりんぐ,"Star Billing",普通名詞
 すたーぼろー,Starborough,普通名詞
 すたーまん,Starman,普通名詞
 すたーらすと,Starlust,普通名詞
 すたーらー,Starrer,普通名詞
+すたーりんぐ,Staring,普通名詞
+すたーりんぐしてぃ,"Sterling City",普通名詞
+すたーりんぐしてぃー,"Sterling City",普通名詞
 すたーりんぐたうん,"Sterling Town",普通名詞
 すだーか,Sudurka,普通名詞
+すちーまーだっく,"Steamer Duck",普通名詞
 すつーか,Stuka,普通名詞
 すてぃれっとぼーい,"Stilleto Boy",普通名詞
 すてぃれとぼーい,"Stilleto Boy",普通名詞
 すてぃーびーわんだーぼーい,"Stevie Wonderboy",普通名詞
 すてぃーぶんごっといーぶん,"Stephen Got Even",普通名詞
 すてぃーぶんごっといーゔん,"Stephen Got Even",普通名詞
+すてぃーまーだっく,"Steamer Duck",普通名詞
 すてぃーゔぃーわんだーぼーい,"Stevie Wonderboy",普通名詞
 すていいんさいど,"Stay Inside",普通名詞
 すていうぃずみー,"Stay With Me",普通名詞
 すていさーすてぃ,"Stay Thirsty",普通名詞
+すていたす,Status,普通名詞
+すていちゅーん,"Stay Tune",普通名詞
+すていとしてぃー,"State City",普通名詞
 すていとまん,"State Man",普通名詞
 すてっぷすいんたいむ,"Steps in Time",普通名詞
 すてふぁにーずきとぅん,"Stephanie's Kitten",普通名詞
 すてふぃまぐねてぃか,"Stefi Magnetica",普通名詞
 すてゅーでんとかうんしる,"Student Council",普通名詞
+すてらかでんて,"Stella Cadente",普通名詞
 すてらまどりっど,"Stella Madrid",普通名詞
 すてらーうぃんど,"Stellar Wind",普通名詞
 すてらーういんど,"Stellar Wind",普通名詞
 すてらーじぇーん,"Stellar Jayne",普通名詞
 すてーじくらふと,Stagecraft,普通名詞
 すてーとおぶれすと,"State Of Rest",普通名詞
+すてーとしてぃ,"State City",普通名詞
 すてーとたーじ,"State Taj",普通名詞
 すてーとまん,"State Man",普通名詞
 すてーとりーびくたー,"Stately Victor",普通名詞
@@ -2845,11 +3191,15 @@
 すとらいくざごーるど,"Strike the Gold",普通名詞
 すとらいくすまーとりー,"Strike Smartly",普通名詞
 すとらいさんど,Streisand,普通名詞
+すとらうすぶるっく,Straussbrook,普通名詞
 すとらくたー,Structor,普通名詞
 すとらたむ,Stratum,普通名詞
 すとらたむすたー,"Stratum Star",普通名詞
 すとらっぴんぐぐるーむ,"Strapping Groom",普通名詞
+すとらてじっく,Strategic,普通名詞
 すとらてじっくちょいす,"Strategic Choice",普通名詞
+すとらてじっくまにゅーばー,"Strategic Maneuver",普通名詞
+すとらてじっくまにゅーゔぁー,"Strategic Maneuver",普通名詞
 すとらでぃばりうす,Stradivarius,普通名詞
 すとらでぃゔぁりうす,Stradivarius,普通名詞
 すとらびんすきー,Stravinsky,普通名詞
@@ -2864,6 +3214,7 @@
 すとりーとひーろー,"Street Hero",普通名詞
 すとりーとふぁんしー,"Street Fancy",普通名詞
 すとりーとぼす,"Street Boss",普通名詞
+すとりーとらふぃあん,"Street Ruffian",普通名詞
 すとりーま,Streama,普通名詞
 すとりーみんぐ,Streaming,普通名詞
 すとれいさんど,Streisand,普通名詞
@@ -2875,6 +3226,7 @@
 すとろんぐまんでーと,"Strong Mandate",普通名詞
 すとろーりんぐあろんぐ,"Strolling Along",普通名詞
 すとろーる,Stroll,普通名詞
+すとーにーべい,"Stony Bay",普通名詞
 すとーみんぐほーむ,"Storming Home",普通名詞
 すとーみーぐろーぶ,"Stormy Grove",普通名詞
 すとーみーぐろーゔ,"Stormy Grove",普通名詞
@@ -2891,6 +3243,7 @@
 すとーむきゃっと,"Storm Cat",普通名詞
 すとーむざこーと,"Storm the Court",普通名詞
 すとーむそんぐ,"Storm Song",普通名詞
+すとーむたわー,"Storm Tower",普通名詞
 すとーむとるーぱー,"Storm Trooper",普通名詞
 すとーむばーど,"Storm Bird",普通名詞
 すとーむふらっぐふらいんぐ,"Storm Flag Flying",普通名詞
@@ -2899,6 +3252,7 @@
 すないぱーずびゅれっと,"Sniper's Bullet",普通名詞
 すなじーたび,Snazzytavi,普通名詞
 すなじーたゔぃ,Snazzytavi,普通名詞
+すなっぷ,Snap,普通名詞
 すなっぷだんさー,Snapdancer,普通名詞
 すなーじ,Snurge,普通名詞
 すにっつぁーらんど,Snitzerland,普通名詞
@@ -2913,6 +3267,7 @@
 すぱいしーまてぃーに,"Spicy Martini",普通名詞
 すぱいしーまーてぃに,"Spicy Martini",普通名詞
 すぱいすどぱーふぇくしょん,"Spiced Perfection",普通名詞
+すぱどぅーん,Spadoun,普通名詞
 すぱにっしゅくいん,"Spanish Queen",普通名詞
 すぱにっしゅふぁーん,"Spanish Fern",普通名詞
 すぱにっしゅみっくす,"Spanish Mix",普通名詞
@@ -2924,11 +3279,13 @@
 すぱーくりんぐぷれんてぃ,"Sparkling Plenty",普通名詞
 すぴにんぐくいーん,"Spinning Queen",普通名詞
 すぴにんぐひる,"Spinning Hill",普通名詞
+すぴにんぐらうんど,"Spinning Round",普通名詞
 すぴにんぐわーるど,"Spinning World",普通名詞
 すぴりっとおぶせんとるいす,"Spirit Of St Louis",普通名詞
 すぴりっとおぶぶーむ,"Spirit of Boom",普通名詞
 すぴりっとわん,"Spirit One",普通名詞
 すぴるうぇい,Spillway,普通名詞
+すぴんあらうんど,"Spin Around",普通名詞
 すぴーかーずこーなー,"Speaker's Corner",普通名詞
 すぴーきんぐおぶうぃっち,"Speaking of Which",普通名詞
 すぴーきんぐおぶふぃっち,"Speaking of Which",普通名詞
@@ -2941,15 +3298,18 @@
 すふぇのふぁいた,Sphenophyta,普通名詞
 すぷらいと,Spright,普通名詞
 すぷらっしゅばっく,"Splash Back",普通名詞
+すぷりっとじえいつ,Splittheeights,普通名詞
 すぷりんぐあっとらすと,"Spring At Last",普通名詞
 すぷりんぐいんじえあー,"Spring in the Air",普通名詞
 すぷりんぐくおりてぃ,"Spring Quality",普通名詞
 すぷりんたーさくれ,"Sprinter Sacre",普通名詞
+すぷりんとばい,"Sprint By",普通名詞
 すぷれましー,Supremacy,普通名詞
 すぷれんでぃっどぶれんでっど,"Splendid Blended",普通名詞
 すぷれんどら,Splendora,普通名詞
 すぺいつたうん,Speightstown,普通名詞
 すぺいん,Spain,普通名詞
+すぺくたきゅらーたいど,"Spectacular Tide",普通名詞
 すぺくとらむ,Spectrum,普通名詞
 すぺしおーさ,Speciosa,普通名詞
 すぺしゃる,Special,普通名詞
@@ -2957,14 +3317,17 @@
 すぺしゃるでゅーてぃー,"Special Duty",普通名詞
 すぺしゃるでーん,"Special Dane",普通名詞
 すぺしゃるはーもにー,"Special Harmony",普通名詞
+すぺしゃるふぁいたー,"Special Fighter",普通名詞
 すぺしゃるりんぐ,"Special Ring",普通名詞
 すぺるこれどら,"Super Corredora",普通名詞
 すぺんだれら,Spendarella,普通名詞
 すぺーすぶるーす,"Space Blues",普通名詞
 すぼてぃか,Subotica,普通名詞
 すぽーくんふぁー,"Spoken Fur",普通名詞
+すぽーつ,Sports,普通名詞
 すぽーてぃんぐちゃんす,"Sporting Chance",普通名詞
 すまいりんぐたいがー,"Smiling Tiger",普通名詞
+すまいりんぐらいく,"Smiling Like",普通名詞
 すまぐらー,Smuggler,普通名詞
 すまっしんぐぱんぷきん,"Smashing Pumpkin",普通名詞
 すまてぃ,Sumati,普通名詞
@@ -2979,6 +3342,8 @@
 すもーくぐらっけん,"Smoke Glacken",普通名詞
 すもーるまいんず,"Small Minds",普通名詞
 すらいごべい,"Sligo Bay",普通名詞
+すらいしゃす,Slicious,普通名詞
+すらいとちゃんす,"Slight Chance",普通名詞
 すらいとりーでんじゃらす,"Slightly Dangerous",普通名詞
 すらぼにっく,Slavonic,普通名詞
 すらまに,Sulamani,普通名詞
@@ -2989,6 +3354,7 @@
 すりーくしゃーし,"Sleek Chassis",普通名詞
 すりーばれーず,"Three Valleys",普通名詞
 すりーぴーたいむ,Sleepytime,普通名詞
+すりーぷいーじー,"Sleep Easy",普通名詞
 すりーりんぐ,"Three Ring",普通名詞
 すりーゔぁれーず,"Three Valleys",普通名詞
 するたにあ,Sultanina,普通名詞
@@ -2999,25 +3365,32 @@
 すわっがーじゃっく,"Swagger Jack",普通名詞
 すわっぷふりっぱるー,"Swap Fliparoo",普通名詞
 すーけら,Sookera,普通名詞
+すーざ,Sousa,普通名詞
+すーだん,Sudan,普通名詞
 すーとら,Sutra,普通名詞
 すーねーしょん,"Sioux Nation",普通名詞
+すーぱーあばうんど,"Super Abound",普通名詞
 すーぱーいんぽーず,"Super Impose",普通名詞
 すーぱーいーじー,"Super Easy",普通名詞
 すーぱーえれがんと,"Super Elegant",普通名詞
 すーぱーきっど,"Super Kid",普通名詞
 すーぱーくえるかす,"Super Quercus",普通名詞
+すーぱーくれすと,"Super Crest",普通名詞
 すーぱーくーる,"Super Cool",普通名詞
 すーぱーこれどら,"Super Corredora",普通名詞
 すーぱーこれどーら,"Super Corredora",普通名詞
 すーぱーさてん,"Super Satin",普通名詞
 すーぱーさにーしんぐ,"Super Sunny Sing",普通名詞
 すーぱーじぇむ,"Supah Gem",普通名詞
+すーぱーすたっふ,"Super Staff",普通名詞
 すーぱーすとっく,"Super Stock",普通名詞
 すーぱーすとーむ,Superstorm,普通名詞
 すーぱーせいばー,"Super Saver",普通名詞
 すーぱーせいゔぁー,"Super Saver",普通名詞
 すーぱーせす,"Super Seth",普通名詞
 すーぱーふぃっと,"Super Fit",普通名詞
+すーぱーめい,"Super May",普通名詞
+すーぺるたっさ,"Super Tassa",普通名詞
 ずべずだ,Zvezda,普通名詞
 ずるむー,Surumu,普通名詞
 ずゔぇずだ,Zvezda,普通名詞
@@ -3036,6 +3409,7 @@
 せいすみっくびゅーてぃー,"Seismic Beauty",普通名詞
 せいすもす,Seismos,普通名詞
 せいのーもあ,"Say No More",普通名詞
+せいびーよんぶろんく,"Savy Yong Blonk",普通名詞
 せいふりーけぷと,"Safely Kept",普通名詞
 せいぶざらすとだんす,Savethelastdance,普通名詞
 せいんとせしる,"Saint Cecile",普通名詞
@@ -3043,6 +3417,7 @@
 せいんとりあむ,"Saint Liam",普通名詞
 せいんとりー,Saintly,普通名詞
 せいんとりーだんさー,"Saintly Dancer",普通名詞
+せいゔぃーよんぶろんく,"Savy Yong Blonk",普通名詞
 せいゔざらすとだんす,Savethelastdance,普通名詞
 せおるうるふ,Ceolwulf,普通名詞
 せかんどえんぱいあ,"Second Empire",普通名詞
@@ -3065,6 +3440,9 @@
 せでーとりー,Sedately,普通名詞
 せにゅあ,Senure,普通名詞
 せにょりーたぼにーた,"Senorita Bonita",普通名詞
+せにょーるとーます,"Senor Tomas",普通名詞
+せにょーるばすかどーる,"Senor Buscador",普通名詞
+せねたー,Senator,普通名詞
 せねっくす,Senex,普通名詞
 せぱるす,Sepals,普通名詞
 せぱれーしょんおぶぱわーず,Separationofpowers,普通名詞
@@ -3077,8 +3455,10 @@
 せぷてぃます,Septimus,普通名詞
 せぷてんばーらん,"September Run",普通名詞
 せぽい,Sepoy,普通名詞
+せらげーる,"C'est La Guerre",普通名詞
 せらぴすと,Therapist,普通名詞
 せられいく,"Serra Lake",普通名詞
+せらーぺ,Serape,普通名詞
 せりえんほるで,Serienholde,普通名詞
 せりの,Selino,普通名詞
 せるかーく,Selkirk,普通名詞
@@ -3098,6 +3478,7 @@
 せれんげてぃえんぷれす,"Serengeti Empress",普通名詞
 せんが,Senga,普通名詞
 せんすおぶおけーじょん,"Sense Of Occasion",普通名詞
+せんすおぶすたいる,"Sense of Style",普通名詞
 せんたーくれすと,"Centre Crest",普通名詞
 せんたーこーと,"Centre Court",普通名詞
 せんだわーる,Sendawar,普通名詞
@@ -3106,6 +3487,7 @@
 せんとくれめんすべる,"St. Clemens Belle",普通名詞
 せんとこべっと,"St. Covet",普通名詞
 せんとこゔぇっと,"St. Covet",普通名詞
+せんとじゅーど,"St. Jude",普通名詞
 せんとじょばいと,"St Jovite",普通名詞
 せんとじょゔぁいと,"St Jovite",普通名詞
 せんとにこらすあびー,"St Nicholas Abbey",普通名詞
@@ -3127,6 +3509,7 @@
 せーぶざらすとだんす,Savethelastdance,普通名詞
 せーらーずばれんたいん,"Sailor's Valentine",普通名詞
 せーらーずゔぁれんたいん,"Sailor's Valentine",普通名詞
+せーるおぶせんちゅりー,"Sale Of Century",普通名詞
 せーゔざらすとだんす,Savethelastdance,普通名詞
 ぜあごーずはーばーど,"There Goes Harvard",普通名詞
 ぜあごーずはーゔぁーど,"There Goes Harvard",普通名詞
@@ -3139,6 +3522,7 @@
 ぜんせーしょなる,Zensational,普通名詞
 ぜんだ,Zenda,普通名詞
 ぜんだん,Zandon,普通名詞
+ぜんでん,Zenden,普通名詞
 そありんぐそふとりー,"Soaring Softly",普通名詞
 そありんぐふりー,"Soaring Free",普通名詞
 そいからんぼろ,"Soy Carambolo",普通名詞
@@ -3151,6 +3535,7 @@
 そじー,Sosie,普通名詞
 そっくすねーしょん,"Socks Nation",普通名詞
 そっとさす,Sottsass,普通名詞
+そにっくえくすぷれす,"Sonic Express",普通名詞
 そにーぼーいりすとん,Sonnyboyliston,普通名詞
 そびえとそんぐ,"Soviet Song",普通名詞
 そびえとらいん,"Soviet Line",普通名詞
@@ -3189,7 +3574,9 @@
 そーずえこー,"Thor's Echo",普通名詞
 そーてぃれじゅ,Sortilege,普通名詞
 そーてるぬ,Sauterne,普通名詞
+そーとあうと,"Sought Out",普通名詞
 そーとぷろせす,"Thought Process",普通名詞
+そーど,Sword,普通名詞
 そーどおぶおすまん,"Sword Of Osman",普通名詞
 そーどおぶすてーと,"Sword Of State",普通名詞
 そーはっぴー,"So Happy",普通名詞
@@ -3198,17 +3585,21 @@
 そーふぁくちゅある,"So Factual",普通名詞
 そーべつ,Sobetsu,普通名詞
 そーぺーどあんな,"Thorpedo Anna",普通名詞
+そーほーすくえあ,"Soho Square",普通名詞
 そーまれず,Saumarez,普通名詞
 そーめにーうぇいず,"So Many Ways",普通名詞
 そーゆーしんく,"So You Think",普通名詞
+そーらーさーくる,"Solar Circle",普通名詞
 そーらーすぷれんだー,"Solar Splendor",普通名詞
 そーるぱわー,"Sole Power",普通名詞
 そーんそんぐ,"Thorn Song",普通名詞
 そーんぱーく,"Thorn Park",普通名詞
+そーんふぃーるど,Thornfield,普通名詞
 ぞふぁにー,Zoffany,普通名詞
 ぞふてぃぐ,Zoftig,普通名詞
 ぞまらだ,Zomaradah,普通名詞
 ぞら,Zola,普通名詞
+ぞろ,Z'Oro,普通名詞
 ぞんたーく,Sonntag,普通名詞
 ぞんだ,Zonda,普通名詞
 ぞーいんぷれっしぶ,"Zo Impressive",普通名詞
@@ -3227,13 +3618,16 @@
 たいとるろーる,"Title Role",普通名詞
 たいば,Taiba,普通名詞
 たいぱん,Taipan,普通名詞
+たいふーんぜっど,"Typhoon Zed",普通名詞
 たいふーんとれーしー,"Typhoon Tracy",普通名詞
 たいぶらっく,"Tie Black",普通名詞
 たいむあんどもーしょん,"Time and Motion",普通名詞
 たいむきーぱー,"Time Keeper",普通名詞
+たいむすたー,"Time Star",普通名詞
 たいむてすと,"Time Test",普通名詞
 たいむぴーす,Timepiece,普通名詞
 たいむふぉーさんだるず,"Time For Sandals",普通名詞
+たいむりーうぉーにんぐ,"Timely Warning",普通名詞
 たいむわーぷ,"Time Warp",普通名詞
 たうきーる,Tawkeel,普通名詞
 たうふぁんずめろでぃ,"Taufan's Melody",普通名詞
@@ -3246,6 +3640,7 @@
 たし,Tashi,普通名詞
 たすかんいぶにんぐ,"Tuscan Evening",普通名詞
 たすかんいゔにんぐ,"Tuscan Evening",普通名詞
+たず,Tuz,普通名詞
 たっくどぅぼわすとろん,"Tac de Boistron",普通名詞
 たっちおぶざぶるーす,"Touch of the Blues",普通名詞
 たっちごーるど,"Touch Gold",普通名詞
@@ -3263,6 +3658,7 @@
 たぴっつふらい,Tapitsfly,普通名詞
 たぴっと,Tapit,普通名詞
 たぴっととらいす,"Tapit Trice",普通名詞
+たぴるど,Tapildo,普通名詞
 たふてぃずしす,"Tough Tiz's Sis",普通名詞
 たぺすとりー,Tapestry,普通名詞
 たまゆず,Tamayuz,普通名詞
@@ -3283,6 +3679,7 @@
 たるこ,Talco,普通名詞
 たるなわ,Tarnawa,普通名詞
 たれんと,Talent,普通名詞
+たれんとどいぐあす,"Talento Do Iguassu",普通名詞
 たんじぇりんとぅりーず,"Tangerine Trees",普通名詞
 たんてぃえーむ,Tantieme,普通名詞
 たんとろーず,"Tante Rose",普通名詞
@@ -3290,12 +3687,16 @@
 たゔぃすとっく,Tavistock,普通名詞
 たーくぱさー,"Turk Passer",普通名詞
 たーじの,Tarzino,普通名詞
+たーたんたいつ,"Tartan Tights",普通名詞
 たーとるあいらんど,"Turtle Island",普通名詞
 たーとるぼうる,"Turtle Bowl",普通名詞
 たーびゅれんとでぃせんと,"Turbulent Descent",普通名詞
+たーふこにっぐ,Turfkonig,普通名詞
 たーふどんな,Turfdonna,普通名詞
 たーふふぉんていん,Turffontein,普通名詞
+たーふろーず,Turfrose,普通名詞
 たーぼこんぷれっさー,"Turbo Compressor",普通名詞
+たーまがんと,Termagant,普通名詞
 たーりんぐぁ,Terlingua,普通名詞
 たーりんぐあ,Terlingua,普通名詞
 たーろう,Tarlow,普通名詞
@@ -3334,8 +3735,12 @@
 だっちあーと,"Dutch Art",普通名詞
 だでぃーずりるだーりん,"Daddys Lil Darling",普通名詞
 だでぃーずるびー,Daddysruby,普通名詞
+だなしんが,Danasinga,普通名詞
+だならに,Danarani,普通名詞
 だにまーてぃん,"Danni Martine",普通名詞
+だねんどり,Danendri,普通名詞
 だびるしむ,Dabirsim,普通名詞
+だふぉでぃる,Daffodil,普通名詞
 だぶりん,Dublin,普通名詞
 だぶるうぇっじ,"Double Wedge",普通名詞
 だぶるとらぶる,"Double Trouble",普通名詞
@@ -3346,6 +3751,7 @@
 だらざり,Darazari,普通名詞
 だりあ,Dahlia,普通名詞
 だりあずどりーまー,"Dahlia's Dreamer",普通名詞
+だりあな,Dariana,普通名詞
 だりあば,Daryaba,普通名詞
 だりあぽー,Daliapour,普通名詞
 だりあん,Dariyan,普通名詞
@@ -3379,6 +3785,7 @@
 だんしんぐふぉーえゔぁー,"Dancing Forever",普通名詞
 だんしんぐらぐす,"Dancing Rags",普通名詞
 だんしんぐれいん,"Dancing Rain",普通名詞
+だんしんぐろーど,"Dancing Lord",普通名詞
 だんじぐ,Danzig,普通名詞
 だんすうぃずふぇいと,"Dance With Fate",普通名詞
 だんすかーど,"Dance Card",普通名詞
@@ -3397,15 +3804,18 @@
 だんでぃまん,"Dandy Man",普通名詞
 だんでぃーる,"It's A Dundeel",普通名詞
 だんばーろーど,"Dunbar Road",普通名詞
+だんやー,Danyah,普通名詞
 だんらー,Danelagh,普通名詞
 だんりー,Danleigh,普通名詞
 だーくえんじぇる,"Dark Angel",普通名詞
+だーくさふろん,"Dark Saffron",普通名詞
 だーくですとろいやー,"Dark Destroyer",普通名詞
 だーくどりーむ,"Dark Dream",普通名詞
 だーくねすふぉーるず,"Darkness Falls",普通名詞
 だーくむーんだんさー,"Dark Moondancer",普通名詞
 だーしぶらーま,"Darci Brahma",普通名詞
 だーすとん,Durston,普通名詞
+だーちゃ,Daacha,普通名詞
 だーはー,Daaher,普通名詞
 だーばんさんだー,"Durban Thunder",普通名詞
 だーぶりっじ,Durbridge,普通名詞
@@ -3414,16 +3824,20 @@
 ちぇおるうるふ,Ceolwulf,普通名詞
 ちぇすたーはうす,"Chester House",普通名詞
 ちぇっくざれーべる,"Check the Label",普通名詞
+ちぇびおっと,Cheviot,普通名詞
 ちぇりーみっくす,"Cherry Mix",普通名詞
 ちぇるしーふらわー,"Chelsey Flower",普通名詞
+ちぇるしーろーず,"Chelsea Rose",普通名詞
 ちぇろきーらん,"Cherokee Run",普通名詞
 ちぇろきーろーず,"Cherokee Rose",普通名詞
 ちぇんじんぐおぶざがーど,Changingoftheguard,普通名詞
+ちぇゔぃおっと,Cheviot,普通名詞
 ちぇーんおぶらいとにんぐ,"Chain of Lightning",普通名詞
 ちきーた,Chicquita,普通名詞
 ちぜりんぐ,Chiselling,普通名詞
 ちたうんれいでぃ,"Chi Town Lady",普通名詞
 ちちかすてなんご,Chichicastenango,普通名詞
+ちぽらーた,Chipolata,普通名詞
 ちまでとりおんふ,"Cima De Triomphe",普通名詞
 ちゃいにーずほわいと,"Chinese White",普通名詞
 ちゃいむずおぶふりーだむ,"Chimes of Freedom",普通名詞
@@ -3451,6 +3865,7 @@
 ちょいすぶろ,"Choice Bro",普通名詞
 ちょこれーとじぇらーと,"Chocolate Gelato",普通名詞
 ちょっくあいす,"Choc Ice",普通名詞
+ちょーとる,Chortle,普通名詞
 ちりふらぐ,"Chili Flag",普通名詞
 ちりふらっぐ,"Chili Flag",普通名詞
 ちるっき,Chilukki,普通名詞
@@ -3458,6 +3873,7 @@
 ちんちょん,Chinchon,普通名詞
 ちーきーちょいす,"Cheeky Choice",普通名詞
 ちーふおんちょ,"Chief Honcho",普通名詞
+ちーふこんてんだー,"Chief Contender",普通名詞
 ちーふずくらうん,"Chief's Crown",普通名詞
 ちーふどぅべあーず,"Chief De Beers",普通名詞
 ちーふべあはーと,"Chief Bearhart",普通名詞
@@ -3468,10 +3884,14 @@
 つーりすと,Tourist,普通名詞
 てあお,Teao,普通名詞
 てあかうしゃーく,"Te Akau Shark",普通名詞
+てあかうにっく,"Te Akau Nick",普通名詞
 てぃあご,Tiago,普通名詞
+てぃあーす,Tierce,普通名詞
+てぃえるせ,Tierce,普通名詞
 てぃおーな,Teona,普通名詞
 てぃぎーうぃぎー,"Tiggy Wiggy",普通名詞
 てぃすじゅりえっと,"Tis Juliet",普通名詞
+てぃすらん,Tisserand,普通名詞
 てぃずうぇい,Tizway,普通名詞
 てぃずざろう,"Tiz the Law",普通名詞
 てぃずざろー,"Tiz the Law",普通名詞
@@ -3483,6 +3903,7 @@
 てぃっかーてーぷ,"Ticker Tape",普通名詞
 てぃっち,Titch,普通名詞
 てぃっとふぉーたーと,"Tit For Taat",普通名詞
+てぃっぷとろにっく,Tiptronic,普通名詞
 てぃなーずうぇい,"Tinners Way",普通名詞
 てぃばち,Tivaci,普通名詞
 てぃぴかりーあいりっしゅ,"Tipically Irish",普通名詞
@@ -3521,19 +3942,24 @@
 てきさすれっど,"Texas Red",普通名詞
 てくにしゃん,Technician,普通名詞
 てくのろじー,Technology,普通名詞
+てじあの,Teggiano,普通名詞
 てすたふぁいあぶる,Testafiable,普通名詞
 てすたろっさ,"Testa Rossa",普通名詞
 てすとすこあ,"Test Score",普通名詞
 てせお,Theseo,普通名詞
+てたーせ,Tetaze,普通名詞
 てっどのふぃー,"Ted Noffey",普通名詞
 てっぱる,Teppal,普通名詞
 てでぃーずぷろみす,"Teddy's Promise",普通名詞
+てなー,Tenor,普通名詞
 てねしーすたっど,"Tennessee Stud",普通名詞
 てねぶりずむ,Tenebrism,普通名詞
 てぴん,Tepin,普通名詞
 てみだ,Temida,普通名詞
 てゅずら,Tuzla,普通名詞
 てゅねす,Tunnes,普通名詞
+てゅるじょん,Turgeon,普通名詞
+てゅるふけーにっひ,Turfkonig,普通名詞
 てらなば,Teranaba,普通名詞
 てらびすた,Terravista,普通名詞
 てらゔぃすた,Terravista,普通名詞
@@ -3541,10 +3967,12 @@
 てりもん,Terimon,普通名詞
 てりんぐ,Telling,普通名詞
 てるあけりー,"Tell a Kelly",普通名詞
+てるあている,"Tell A Tale",普通名詞
 てるあてる,"Terre a Terre",普通名詞
 てるける,"Tel Quel",普通名詞
 てるてゅりあん,Tertullian,普通名詞
 てれあてれ,"Terre à Terre",普通名詞
+てれすと,Telesto,普通名詞
 てんすき,Tenski,普通名詞
 てんそぶりんず,"Ten Sovereigns",普通名詞
 てんそゔりんず,"Ten Sovereigns",普通名詞
@@ -3552,12 +3980,15 @@
 てんびー,Tenby,普通名詞
 てんぷてっど,Tempted,普通名詞
 てんぷるおぶぶーむ,"Temple of Boom",普通名詞
+てんぺすともーん,"Tempest Morn",普通名詞
 てんぺら,Tempera,普通名詞
 てんぼぶとにー,"Ten Bob Tony",普通名詞
+てんぽらーる,Temporal,普通名詞
 てんま,Tenma,普通名詞
 てんもすとうぉんてっど,"Ten Most Wanted",普通名詞
 てーおーえるびす,"T O Elvis",普通名詞
 てーおーえるゔぃす,"T O Elvis",普通名詞
+てーるあてーる,"Terre a Terre",普通名詞
 でああんどごー,"Dare and Go",普通名詞
 であでびる,Daredevil,普通名詞
 であでゔぃる,Daredevil,普通名詞
@@ -3565,8 +3996,10 @@
 でぃあでーむ,Diademe,普通名詞
 でぃあとらいぶ,Diatribe,普通名詞
 でぃあどくたー,"Dear Doctor",普通名詞
+でぃあぶろがーる,"Diablo Girl",普通名詞
 でぃあまんた,Diamanta,普通名詞
 でぃあれすととりっくすき,"Dearest Trickski",普通名詞
+でぃえご,Diego,普通名詞
 でぃえごべらすけす,"Diego Velazquez",普通名詞
 でぃえごゔぇらすけす,"Diego Velazquez",普通名詞
 でぃおにーじあ,Dionisia,普通名詞
@@ -3678,6 +4111,7 @@
 でせんばーどろー,"December Draw",普通名詞
 でたーみにすてぃっく,Deterministic,普通名詞
 でっくどあうと,"Decked Out",普通名詞
+ででぃけいしょん,Dedication,普通名詞
 でないなれっじ,"Deny Knowledge",普通名詞
 でにすずじょい,"Denise's Joy",普通名詞
 でにっしゅ,Danish,普通名詞
@@ -3692,6 +4126,7 @@
 でびるひずでゅー,"Devil His Due",普通名詞
 でびるむーん,"Devil Moon",普通名詞
 でびるめいけあ,"Devil May Care",普通名詞
+でびるりばーぴーく,"Devil River Peek",普通名詞
 でぴゅてぃこまんだー,"Deputy Commander",普通名詞
 でぴゅてぃみにすたー,"Deputy Minister",普通名詞
 でふぁいあー,Defier,普通名詞
@@ -3725,6 +4160,7 @@
 でゔぃるひずでゅー,"Devil His Due",普通名詞
 でゔぃるむーん,"Devil Moon",普通名詞
 でゔぃるめいけあ,"Devil May Care",普通名詞
+でゔぃるりゔぁーぴーく,"Devil River Peek",普通名詞
 でーたりんく,"Data Link",普通名詞
 でーんういん,Danewin,普通名詞
 でーんじゅりあ,"Dane Julia",普通名詞
@@ -3740,13 +4176,17 @@
 とぅしゃるまん,"Tout Charmant",普通名詞
 とぅすーる,"Tout Seul",普通名詞
 とぅそーど,Toussaud,普通名詞
+とぅらるあ,Turallure,普通名詞
+とぅるふけーにひ,Turfkonig,普通名詞
 とぅるーいなふ,"True Enough",普通名詞
 とぅるーしゃん,Trueshan,普通名詞
+とぅるーじゅえるず,"True Jewels",普通名詞
 とぅるーてぃんばー,"True Timber",普通名詞
 とぅるーらぶ,"True Love",普通名詞
 とぅるーらゔ,"True Love",普通名詞
 とぅるーりーぐれーと,"Truly Great",普通名詞
 とぅーあるたざの,"Two Altazano",普通名詞
+とぅーいりしっと,"Two Illicit",普通名詞
 とぅーえみーず,"Two Emmys",普通名詞
 とぅーそー,Toussaud,普通名詞
 とぅーそーど,Toussaud,普通名詞
@@ -3772,6 +4212,7 @@
 とむきとぅん,"Tom Kitten",普通名詞
 とむずでた,"Tom's d'Etat",普通名詞
 とむずとりびゅーと,"Tom's Tribute",普通名詞
+とらいとぅうぉっち,"Tri to Watch",普通名詞
 とらいばりすと,Tribalist,普通名詞
 とらいまいべすと,"Try My Best",普通名詞
 とらうんすと,Trounced,普通名詞
@@ -3781,10 +4222,17 @@
 とらでぃしょなりー,Traditionally,普通名詞
 とらぴーずあーてぃすと,"Trapeze Artist",普通名詞
 とらぶるしゅーてぃんぐ,Troubleshooting,普通名詞
+とらべりんぐらいと,"Travelling Light",普通名詞
 とらぺーずあーてぃすと,"Trapeze Artist",普通名詞
 とらんくいりてぃれいく,"Tranquility Lake",普通名詞
 とらんすあとらんてぃっく,Transatlantic,普通名詞
+とらゔぇりんぐらいと,"Travelling Light",普通名詞
 とりかり,Trikari,普通名詞
+とりすけい,Triscay,普通名詞
+とりすたらぶ,Tristalove,普通名詞
+とりすたらゔ,Tristalove,普通名詞
+とりすたー,Tryster,普通名詞
+とりすもんど,Torrismondo,普通名詞
 とりっくすおぶざとれーど,"Trix Of The Trade",普通名詞
 とりっぴ,Trippi,普通名詞
 とりっぷとぅぱりす,"Trip To Paris",普通名詞
@@ -3794,6 +4242,7 @@
 とりびゅーつ,Tributes,普通名詞
 とりぶばん,Tribhuvan,普通名詞
 とりぶゔぁん,Tribhuvan,普通名詞
+とりぷるおなー,"Triple Honour",普通名詞
 とりぷるたいむ,"Triple Time",普通名詞
 とりぽり,Tripoli,普通名詞
 とりりおん,Trillion,普通名詞
@@ -3823,7 +4272,9 @@
 とわいらいとえくりぷす,"Twilight Eclipse",普通名詞
 とわいらいとそん,"Twilight Son",普通名詞
 とわいらいとぺいめんと,"Twilight Payment",普通名詞
+とわふぃーじ,Twafeaj,普通名詞
 とわーりんぐきゃんでぃ,"Twirling Candy",普通名詞
+とんば,Tomba,普通名詞
 とーきーと,Tawqeet,普通名詞
 とーくおぶにゅーよーく,"Talk Of New York",普通名詞
 とーせんすたーだむ,"Tosen Stardom",普通名詞
@@ -3831,6 +4282,7 @@
 とーたるぎゃらりー,"Total Gallery",普通名詞
 とーなりすと,Tonalist,普通名詞
 とーねーどあらーと,"Tornado Alert",普通名詞
+とーるぽぴー,"Tall Poppy",普通名詞
 とーれんしゃる,Torrential,普通名詞
 どぅあいす,Duais,普通名詞
 どぅいっとうぃずすたいる,"Do It With Style",普通名詞
@@ -3840,8 +4292,10 @@
 どぅーなでん,Dunaden,普通名詞
 どぅーばん,Douvan,普通名詞
 どぅーゔぁん,Douvan,普通名詞
+どうとーるすれーにょ,"Doutor Sureño",普通名詞
 どうろばれー,"Douro Valley",普通名詞
 どうろゔぁれー,"Douro Valley",普通名詞
+どくたーぐれいす,"Dr. Grace",普通名詞
 どくたーしーべる,"Dr. Schivel",普通名詞
 どくたーしーゔぇる,"Dr. Schivel",普通名詞
 どくたーじっく,"Dr. Zic",普通名詞
@@ -3854,6 +4308,7 @@
 どくたーふぉんぐ,"Dr Fong",普通名詞
 どくたーるーと,"Dr. Root",普通名詞
 どごーるれーん,"De Gaulle Lane",普通名詞
+どしど,"Do Si Do",普通名詞
 どっくらんず,Docklands,普通名詞
 どっじ,Dodge,普通名詞
 どっつぃー,Dotsy,普通名詞
@@ -3864,6 +4319,7 @@
 どなるどそん,Donaldson,普通名詞
 どなゔぃおら,"Donna Viola",普通名詞
 どなゔぃおら,"Donna Viola (GB)",普通名詞
+どにごーるみすと,"Donegal Mist",普通名詞
 どにゃー,Donjah,普通名詞
 どばいえすかぺーど,"Dubai Escapade",普通名詞
 どばいおなー,"Dubai Honour",普通名詞
@@ -3879,10 +4335,13 @@
 どみなんと,Dominant,普通名詞
 どみにおん,Dominion,普通名詞
 どみにかん,Dominican,普通名詞
+どみの,Domino,普通名詞
 どむとぅしゅーと,"Dom To Shoot",普通名詞
 どめすてぃっくすぺんでぃんぐ,"Domestic Spending",普通名詞
 どめすてぃっくぷろだくと,"Domestic Product",普通名詞
 どゆーん,Doyoun,普通名詞
+どらいぶじょい,"Drive Joy",普通名詞
+どらいゔじょい,"Drive Joy",普通名詞
 どらきゅら,Dracula,普通名詞
 どらくろわ,Delacroix,普通名詞
 どらべっら,Dorabella,普通名詞
@@ -3904,6 +4363,7 @@
 どりーむおぶさまー,"Dream of Summer",普通名詞
 どりーむおぶどりーむず,"Dream of Dreams",普通名詞
 どりーむがろあ,"Dreams Gallore",普通名詞
+どりーむきゃっする,"Dream Castle",普通名詞
 どりーむすぷりーむ,"Dream Supreme",普通名詞
 どりーむだんしんぐ,"Dream Dancing",普通名詞
 どりーむつりー,"Dream Tree",普通名詞
@@ -3911,8 +4371,10 @@
 どりーむらっしゅ,"Dream Rush",普通名詞
 どりーむろーぱー,Dreamloper,普通名詞
 どるとむんと,Dortmund,普通名詞
+どるにや,Dolniya,普通名詞
 どるふぃんすとりーと,"Dolphin Street",普通名詞
 どれいんざくろっく,"Drain the Clock",普通名詞
+どれすさーくる,"Dress Circle",普通名詞
 どれすとぅすりる,"Dress to Thrill",普通名詞
 どれふぉん,Drefong,普通名詞
 どろっせるまいやー,Drosselmeyer,普通名詞
@@ -3926,6 +4388,7 @@
 どんふぁんとらいあんふぁんと,"Donjuan Triumphant",普通名詞
 どーすべいだー,"Dorth Vader",普通名詞
 どーすゔぇいだー,"Dorth Vader",普通名詞
+どーせっとだうんず,"Dorset Downs",普通名詞
 どーのっく,Dornoch,普通名詞
 どーびる,Deauville,普通名詞
 どーみえ,Daumier,普通名詞
@@ -3934,6 +4397,7 @@
 どーんあぷろーち,"Dawn Approach",普通名詞
 どーんおぶうぉー,"Dawn of War",普通名詞
 どーゔぃる,Deauville,普通名詞
+ないあら,Nayarra,普通名詞
 ないきすと,Nyquist,普通名詞
 ないさー,Nicer,普通名詞
 ないそす,Nysos,普通名詞
@@ -3944,9 +4408,12 @@
 ないつぶりっじ,Knightsbridge,普通名詞
 ないとおぶさんだー,"Night Of Thunder",普通名詞
 ないとしふと,"Night Shift",普通名詞
+ないとすたいる,"Night Style",普通名詞
 ないとふらわー,Nightflower,普通名詞
 ないとまじっく,"Night Magic",普通名詞
+ないとらいん,Nightlign,普通名詞
 ないとろじぇん,Nitrogen,普通名詞
+ないふぼっくす,Knifebox,普通名詞
 ないんきーず,"Nine Keys",普通名詞
 なおだまいす,"Nao da Mais",普通名詞
 なかとみ,Nakatomi,普通名詞
@@ -3972,14 +4439,20 @@
 なっしゅゔぃる,Nashville,普通名詞
 なっしんぐあいらいくもあ,Nothingilikemore,普通名詞
 なっしんぐとぅるーず,"Nothing to Lose",普通名詞
+なっしんらいかでいん,"Nothin' Leica Dane",普通名詞
+なでぃあ,Nadia,普通名詞
 なでぃーむ,Nadeem,普通名詞
 なにーずすうぃーぷ,"Nany's Sweep",普通名詞
 なにーな,Nannina,普通名詞
+なばろん,Navarone,普通名詞
 なふーど,Nahoodh,普通名詞
 なぽれおんそろ,"Napoleon Solo",普通名詞
 なみっど,Namid,普通名詞
+なやら,Nayarra,普通名詞
 なんちょ,Nancho,普通名詞
+なんばーず,Numbers,普通名詞
 なんばーどあかうんと,"Numbered Account",普通名詞
+なゔぁろん,Navarone,普通名詞
 なーくーす,Naaqoos,普通名詞
 なーれいん,Nahrain,普通名詞
 にあてぃこ,Neatico,普通名詞
@@ -3992,8 +4465,10 @@
 にこれった,Nicoletta,普通名詞
 にこれに,Nicoreni,普通名詞
 にころっと,Nicolotte,普通名詞
+にこーるふぁーりー,"Nicole Pharly",普通名詞
 にじんすきー,Nijinsky,普通名詞
 にっくすごー,"Knicks Go",普通名詞
+にっくすじょい,"Nick's Joy",普通名詞
 にっくねーむ,Nickname,普通名詞
 にっこーに,Nicconi,普通名詞
 にまりー,Nimalee,普通名詞
@@ -4005,6 +4480,7 @@
 にゅーすぺーぱーおぶれこーど,Newspaperofrecord,普通名詞
 にゅーせんちゅりー,"New Century",普通名詞
 にゅーべい,"New Bay",普通名詞
+にゅーぽーと,Newport,普通名詞
 にゅーまねーはにー,"New Money Honey",普通名詞
 にゅーめらすたいむず,"Numerous Times",普通名詞
 にんふぇあ,Nymphea,普通名詞
@@ -4018,45 +4494,55 @@
 ねあるこ,Nearco,普通名詞
 ねいえふ,Nayef,普通名詞
 ねいちゃーすとりっぷ,"Nature Strip",普通名詞
+ねいてぃぶあぷろーち,"Native Approach",普通名詞
 ねいてぃぶだんさー,"Native Dancer",普通名詞
 ねいてぃぶとれいる,"Native Trail",普通名詞
 ねいてぃぶりばー,"Native River",普通名詞
 ねいてぃぶりゔぁー,"Native River",普通名詞
+ねいてぃゔあぷろーち,"Native Approach",普通名詞
 ねいてぃゔだんさー,"Native Dancer",普通名詞
 ねいてぃゔとれいる,"Native Trail",普通名詞
 ねいてぃゔりばー,"Native River",普通名詞
 ねいてぃゔりゔぁー,"Native River",普通名詞
 ねいばるくらうん,"Naval Crown",普通名詞
+ねいびーしーる,"Navy Seal",普通名詞
 ねいゔぁるくらうん,"Naval Crown",普通名詞
+ねいゔぃーしーる,"Navy Seal",普通名詞
 ねきた,Nechita,普通名詞
 ねくすとくえすちょん,"Next Question",普通名詞
 ねくすとしぇあーず,"Next Shares",普通名詞
 ねくすとじーな,"Next Gina",普通名詞
 ねくすとでざーと,"Next Desert",普通名詞
+ねぐりじぇ,Negligee,普通名詞
 ねすと,Nest,普通名詞
 ねずわー,Nezwaah,普通名詞
 ねだうぃ,Nedawi,普通名詞
 ねっくれす,Necklace,普通名詞
 ねとわいえ,Nettoyer,普通名詞
 ねばだびーち,"Nevada Beach",普通名詞
+ねばーあんだーちゃーじ,"Never Undercharge",普通名詞
 ねばーおんさんでー,"Never On Sunday",普通名詞
 ねばーせいだい,"Never Say Die",普通名詞
 ねばーそーぶれいぶ,"Never So Brave",普通名詞
 ねばーそーぶれいゔ,"Never So Brave",普通名詞
 ねばーそーぶれーぶ,"Never So Brave",普通名詞
 ねばーそーぶれーゔ,"Never So Brave",普通名詞
+ねばーびーんきすど,"Never Been Kissed",普通名詞
 ねばーべんど,"Never Bend",普通名詞
 ねばーりとりーと,"Never Retreat",普通名詞
 ねぶらすかとるねーど,"Nebraska Tornado",普通名詞
 ねぽてぃずむ,Nepotism,普通名詞
 ねれいど,Nereid,普通名詞
+ねろり,Neroli,普通名詞
 ねゔぁだびーち,"Nevada Beach",普通名詞
+ねゔぁーあんだーちゃーじ,"Never Undercharge",普通名詞
 ねゔぁーおんさんでー,"Never On Sunday",普通名詞
 ねゔぁーせいだい,"Never Say Die",普通名詞
 ねゔぁーそーぶれいぶ,"Never So Brave",普通名詞
 ねゔぁーそーぶれいゔ,"Never So Brave",普通名詞
 ねゔぁーそーぶれーぶ,"Never So Brave",普通名詞
 ねゔぁーそーぶれーゔ,"Never So Brave",普通名詞
+ねゔぁーびーんきすど,"Never Been Kissed",普通名詞
 ねゔぁーべんど,"Never Bend",普通名詞
 ねゔぁーりとりーと,"Never Retreat",普通名詞
 ねーしょんずぷらいど,"Nations Pride",普通名詞
@@ -4070,11 +4556,13 @@
 のっとなうけいと,Notnowcato,普通名詞
 のっとふぉーせーる,"Not For Sale",普通名詞
 のとわーる,Notoire,普通名詞
+ののにと,Nononito,普通名詞
 のばすたー,"Nova Star",普通名詞
 のべりすと,Novellist,普通名詞
 のべーる,Noverre,普通名詞
 のむでゅじゅー,"Nom Du Jeu",普通名詞
 のるじーた,Norzita,普通名詞
+のれっじ,Knowledge,普通名詞
 のんさっちべい,"Nonsuch Bay",普通名詞
 のんざ,Nonza,普通名詞
 のゔぁすたー,"Nova Star",普通名詞
@@ -4090,6 +4578,7 @@
 のーざんだんさー,"Northern Dancer",普通名詞
 のーざんどれいく,"Northern Drake",普通名詞
 のーざんみーてぃあ,"Northern Meteor",普通名詞
+のーすあめりか,"North America",普通名詞
 のーすうっどぷるーむ,"Northwood Plume",普通名詞
 のーすぴーくあれくさんだー,"No Speak Alexander",普通名詞
 のーすふぃーるず,Northfields,普通名詞
@@ -4102,13 +4591,17 @@
 のーはーふめじゃーず,"No Half Measures",普通名詞
 のーぱろる,"No Parole",普通名詞
 のーびずらいくしょーびず,"Nobiz Like Shobiz",普通名詞
+のーぶるあんどないす,"Noble and Nice",普通名詞
 のーぶるずぷろみす,"Noble's Promise",普通名詞
 のーぶるばーど,"Noble Bird",普通名詞
 のーぶるぱーる,"Noble Pearl",普通名詞
 のーぶるみっしょん,"Noble Mission",普通名詞
+のーべんばーすのう,"November Snow",普通名詞
 のーぼーるず,Nobals,普通名詞
 のーまたーびわっと,"No Matter What",普通名詞
 のーみーんしてぃ,"No Mean City",普通名詞
+のーわいんのーそんぐ,"No Wine No Song",普通名詞
+のーゔぇんばーすのう,"November Snow",普通名詞
 はいいーるど,"High Yield",普通名詞
 はいうぇいまん,Highwayman,普通名詞
 はいえすとおなー,"Highest Honor",普通名詞
@@ -4123,6 +4616,8 @@
 はいふぃーるどぷりんせす,"Highfield Princess",普通名詞
 はいふらい,"High Fly",普通名詞
 はいぺりおん,Hyperion,普通名詞
+はいぽせてぃかる,Hypothetical,普通名詞
+はいぽちょ,"Hi Pocho",普通名詞
 はいみっしゅはい,"Haimish Hy",普通名詞
 はいやーぱわー,"Higher Power",普通名詞
 はいらいず,High-Rise,普通名詞
@@ -4134,6 +4629,7 @@
 はいる,Hayil,普通名詞
 はうすばすたー,Housebuster,普通名詞
 はうすぱーてぃ,"House Party",普通名詞
+はうすぷらうど,Houseproud,普通名詞
 はうらき,Hauraki,普通名詞
 はさはろ,Hasahalo,普通名詞
 はしり,Hasili,普通名詞
@@ -4147,6 +4643,7 @@
 はっぴーがい,"Happy Guy",普通名詞
 はっぴーくらっぱー,"Happy Clapper",普通名詞
 はっぴーせいばー,"Happy Saver",普通名詞
+はっぴーせいりんぐ,"Happy Sailing",普通名詞
 はっぴーせいゔぁー,"Happy Saver",普通名詞
 はっぴーせーばー,"Happy Saver",普通名詞
 はっぴーせーゔぁー,"Happy Saver",普通名詞
@@ -4167,6 +4664,7 @@
 はびたっと,Habitat,普通名詞
 はびび,Habibi,普通名詞
 はびぶてぃ,Habibti,普通名詞
+はぴねす,Happiness,普通名詞
 はふなー,Haffner,普通名詞
 はぶゆーごーんあうぇい,Haveyougoneaway,普通名詞
 はます,Hamas,普通名詞
@@ -4178,6 +4676,7 @@
 はりうっどどりーむ,"Hollywood Dream",普通名詞
 はりうっどわいるどきゃっと,"Hollywood Wildcat",普通名詞
 はりけーんきゃっと,"Hurricane Cat",普通名詞
+はりけーんすかい,"Hurricane Sky",普通名詞
 はりけーんふらい,"Hurricane Fly",普通名詞
 はりけーんらん,"Hurricane Run",普通名詞
 はりけーんれーん,"Hurricane Lane",普通名詞
@@ -4186,6 +4685,7 @@
 はるずほーぷ,"Hal's Hope",普通名詞
 はろうどくらうん,"Hallowed Crown",普通名詞
 はろー,Hello,普通名詞
+はろーしあとる,"Hello Seattle",普通名詞
 はろーぷりてぃ,"Hello Pretty",普通名詞
 はろーゆーむざいん,"Hello Youmzain",普通名詞
 はわーどうぉろうぃっつ,"Howard Wolowitz",普通名詞
@@ -4207,10 +4707,12 @@
 はーすまいる,"Her Smile",普通名詞
 はーつおぶふぁいあ,"Hearts of Fire",普通名詞
 はーですとこあ,"Hardest Core",普通名詞
+はーとおぶだーくねす,"Heart of Darkness",普通名詞
 はーとおぶどりーむす,"Heart of Dreams",普通名詞
 はーととぅはーと,"Heart to Heart",普通名詞
 はーとねる,Hartnell,普通名詞
 はーとるまーとる,"Hurtle Myrtle",普通名詞
+はーとるーらー,"Heart Ruler",普通名詞
 はーどえーしーず,"Hard Aces",普通名詞
 はーどすぱん,"Hard Spun",普通名詞
 はーどとぅげっと,"Hard To Get",普通名詞
@@ -4243,13 +4745,20 @@
 ばいおれんす,Violence,普通名詞
 ばいかうんと,Viscount,普通名詞
 ばいかー,Vicar,普通名詞
+ばいきんぐるーらー,"Viking Ruler",普通名詞
 ばいざすぽーつ,"Buy the Sport",普通名詞
+ばいざふぁーむ,"Buy the Firm",普通名詞
 ばいざむーん,"By the Moon",普通名詞
 ばいすりーじぇんと,"Vice Regent",普通名詞
 ばいたりてぃー,Vitality,普通名詞
 ばいたるきんぐ,"Vital King",普通名詞
 ばいぶらんとさん,"Vibrant Sun",普通名詞
 ばいらま,Byrama,普通名詞
+ばいらみー,"Baila Me",普通名詞
+ばいらりんでべねしあ,"Bailarin de Venecia",普通名詞
+ばいらりんでべねちあ,"Bailarin de Venecia",普通名詞
+ばいらりんでゔぇねしあ,"Bailarin de Venecia",普通名詞
+ばいらりんでゔぇねちあ,"Bailarin de Venecia",普通名詞
 ばいわーど,Byword,普通名詞
 ばいんやーどへぶん,"Vineyard Haven",普通名詞
 ばいんやーどへゔん,"Vineyard Haven",普通名詞
@@ -4257,6 +4766,7 @@
 ばうあんどでくれあ,"Vow and Declare",普通名詞
 ばうえこー,"Bow Echo",普通名詞
 ばうんでぃんぐ,Bounding,普通名詞
+ばうんどれす,Boundless,普通名詞
 ばえざ,Baeza,普通名詞
 ばけあ,Vacare,普通名詞
 ばご,Bago,普通名詞
@@ -4278,6 +4788,7 @@
 ばちあー,Bachir,普通名詞
 ばちぇらーでゅーく,"Bachelor Duke",普通名詞
 ばっかるー,Buckaroo,普通名詞
+ばっかーる,Buckhar,普通名詞
 ばっくしーとりずむ,"Backseat Rhythm",普通名詞
 ばっくすぼーい,"Buck's Boy",普通名詞
 ばっくぱさー,Buckpasser,普通名詞
@@ -4304,8 +4815,10 @@
 ばらぬーる,Valanour,普通名詞
 ばらんしーん,Balanchine,普通名詞
 ばらんす,Balance,普通名詞
+ばらんす,Valance,普通名詞
 ばらんてぃな,Balantina,普通名詞
 ばりあんす,Valiance,普通名詞
+ばりあんとねいちゃー,"Valiant Nature",普通名詞
 ばりくしーる,Valixir,普通名詞
 ばりさだ,Balisada,普通名詞
 ばりしにこふ,Baryshnikov,普通名詞
@@ -4318,6 +4831,7 @@
 ばりら,Valyra,普通名詞
 ばりんか,Barinka,普通名詞
 ばりんがりー,Ballingarry,普通名詞
+ばりーくろっしんぐ,"Valley Crossing",普通名詞
 ばるあばり,"Bal a Bali",普通名詞
 ばるかだ,Barkada,普通名詞
 ばるずぷりんす,"Val's Prince",普通名詞
@@ -4339,6 +4853,7 @@
 ばれーあんしゃんて,"Vallee Enchantee",普通名詞
 ばれーおぶごーるど,"Valley of Gold",普通名詞
 ばれーがーる,"Valley Girl",普通名詞
+ばろっさぼーい,"Barrosa Boy",普通名詞
 ばわらくさな,Bawalaksana,普通名詞
 ばんかー,Bunker,普通名詞
 ばんくすひる,"Banks Hill",普通名詞
@@ -4358,12 +4873,16 @@
 ばーぐらす,Verglas,普通名詞
 ばーじにあうぉーたーず,"Virginia Waters",普通名詞
 ばーじにあらぴっず,"Virginia Rapids",普通名詞
+ばーじにー,Virginie,普通名詞
+ばーすと,Burst,普通名詞
+ばーすふぉーすざんぬ,"Verse For Suzanne",普通名詞
 ばーだ,Varda,普通名詞
 ばーちゅある,Virtual,普通名詞
 ばーちょ,Bacio,普通名詞
 ばーてぃかるぶるー,"Vertical Blue",普通名詞
 ばーでんおぶぷるーふ,"Burden of Proof",普通名詞
 ばーどあっとざわいやー,Birdatthewire,普通名詞
+ばーどおんざわいあー,Birdonthewire,普通名詞
 ばーどすとーん,Birdstone,普通名詞
 ばーどたうん,"Bird Town",普通名詞
 ばーどまん,Birdman,普通名詞
@@ -4391,11 +4910,15 @@
 ぱいんはーすと,Pinehurst,普通名詞
 ぱいんぶらふ,"Pine Bluff",普通名詞
 ぱおらくいーん,"Paola Queen",普通名詞
+ぱおりに,Paolini,普通名詞
+ぱからかすたー,"Pakaraka Star",普通名詞
 ぱきすたんすたー,"Pakistan Star",普通名詞
 ぱこぼーい,"Paco Boy",普通名詞
 ぱさでながーる,"Pasadena Girl",普通名詞
 ぱさどぶれ,Pasadoble,普通名詞
 ぱさどーぶる,Pasadoble,普通名詞
+ぱしふぃっくすくおーる,"Pacific Squall",普通名詞
+ぱすたぽすと,"Pasta Post",普通名詞
 ぱすとらるぱーすーつ,"Pastoral Pursuits",普通名詞
 ぱすとりうす,Pastorius,普通名詞
 ぱすふぉーく,Pathfork,普通名詞
@@ -4406,12 +4929,15 @@
 ぱっしねってぃ,Passinetti,普通名詞
 ぱっしょんふぉーごーるど,"Passion for Gold",普通名詞
 ぱっしんぐしょっと,"Passing Shot",普通名詞
+ぱっしんぐせーる,"Passing Sale",普通名詞
 ぱっせーじおぶたいむ,"Passage Of Time",普通名詞
 ぱっちあだむす,"Patch Adams",普通名詞
+ぱっちーず,Patches,普通名詞
 ぱてっつぁ,Patezza,普通名詞
 ぱでぃおぷらど,"Paddy O'Prado",普通名詞
 ぱでぃんとん,Paddington,普通名詞
 ぱとりっくえりん,"Patrick Erin",普通名詞
+ぱどすとう,Padstow,普通名詞
 ぱどれぽんす,"Pas de Reponse",普通名詞
 ぱのわ,Panova,普通名詞
 ぱのーば,Panova,普通名詞
@@ -4435,6 +4961,7 @@
 ぱれすぴあ,"Palace Pier",普通名詞
 ぱれすまりす,"Palace Malice",普通名詞
 ぱれすみゅーじっく,"Palace Music",普通名詞
+ぱれすれいん,"Palace Reign",普通名詞
 ぱれんてぃーの,Palentino,普通名詞
 ぱれーどりーだー,"Parade Leader",普通名詞
 ぱわふるぐろーりー,"Powerful Glory",普通名詞
@@ -4463,6 +4990,7 @@
 ぱーそなるえんさいん,"Personal Ensign",普通名詞
 ぱーそなるえんすん,"Personal Ensign",普通名詞
 ぱーそなるだいありー,"Personal Diary",普通名詞
+ぱーそなるびじねす,"Personal Business",普通名詞
 ぱーそなるほーぷ,"Personal Hope",普通名詞
 ぱーてぃぷらる,Partipral,普通名詞
 ぱーふぇくとありばい,"Perfect Alibi",普通名詞
@@ -4477,7 +5005,9 @@
 ぱーふぇくとぷろみす,"Perfect Promise",普通名詞
 ぱーふぇくとりふれくしょん,"Perfect Reflection",普通名詞
 ぱーふぇくとりーれでぃ,"Perfectly Ready",普通名詞
+ぱーぷる,Purple,普通名詞
 ぱーりん,Perlin,普通名詞
+ぱーりーしぇるず,"Pearly Shells",普通名詞
 ぱーるおぶらぶ,"Pearl of Love",普通名詞
 ぱーるおぶらゔ,"Pearl of Love",普通名詞
 ぱーるしてぃ,"Pearl City",普通名詞
@@ -4487,7 +5017,9 @@
 ひすてりかれでぃ,Hystericalady,普通名詞
 ひすとりあん,Historian,普通名詞
 ひっといっとあぼむ,"Hit It A Bomb",普通名詞
+ひっとざるーふ,"Hit The Roof",普通名詞
 ひっとざろーど,"Hit the Road",普通名詞
+ひっとしょー,"Hit Show",普通名詞
 ひとつ,Hitotsu,普通名詞
 ひどぅんれいく,"Hidden Lake",普通名詞
 ひどにすと,Hedonist,普通名詞
@@ -4502,6 +5034,7 @@
 ひゅーみどーる,Humidor,普通名詞
 ひるすたー,Hillstar,普通名詞
 ひるだずぱっしょん,"Hilda's Passion",普通名詞
+ひろいしてぃー,Heroicity,普通名詞
 ひろいっくばらー,"Heroic Valour",普通名詞
 ひろいっくゔぁらー,"Heroic Valour",普通名詞
 ひんじど,Hinged,普通名詞
@@ -4512,7 +5045,9 @@
 ひーずゆあまん,"He's Your Man",普通名詞
 ひーとしーかー,Heatseeker,普通名詞
 ひーとへいず,"Heat Haze",普通名詞
+ひーばーごるふろーず,"Hever Golf Rose",普通名詞
 ひーろー,Hero,普通名詞
+ひーゔぁーごるふろーず,"Hever Golf Rose",普通名詞
 びあしすてぃな,"Via Sistina",普通名詞
 びあしすてぃーな,"Via Sistina",普通名詞
 びあだーな,Viadana,普通名詞
@@ -4521,11 +5056,13 @@
 びあんかねら,"Bianca Nera",普通名詞
 びえなまど,Bienamado,普通名詞
 びえんびえん,"Bien Bien",普通名詞
+びおんでってぃ,Biondetti,普通名詞
 びがーぴくちゃー,"Bigger Picture",普通名詞
 びくいすと,Vequist,普通名詞
 びくえすと,Bequest,普通名詞
 びくたーくーりー,"Victor Cooley",普通名詞
 びくたーざうぃなー,"Victor the Winner",普通名詞
+びくたーずくらい,"Victor's Cry",普通名詞
 びくたーるどらむ,"Victor Ludorum",普通名詞
 びくたーるどるむ,"Victor Ludorum",普通名詞
 びくとりあろーど,"Victoria Road",普通名詞
@@ -4539,6 +5076,7 @@
 びくとりーべいん,"Victory Vein",普通名詞
 びくとりーらいど,"Victory Ride",普通名詞
 びくとりーゔぇいん,"Victory Vein",普通名詞
+びくとわーるぶるー,"Victoire Bleue",普通名詞
 びしょっぷこーとひる,"Bishop Court Hill",普通名詞
 びじゅーだんど,"Bijou d'Inde",普通名詞
 びじょなーれ,Visionaire,普通名詞
@@ -4551,8 +5089,11 @@
 びっぐいーぶす,"Big Evs",普通名詞
 びっぐいーゔす,"Big Evs",普通名詞
 びっぐおれんじ,"Big Orange",普通名詞
+びっぐしてぃまん,"Big City Man",普通名詞
+びっぐしてぃーまん,"Big City Man",普通名詞
 びっぐしゃっふる,"Big Shuffle",普通名詞
 びっぐすとーん,Bigstone,普通名詞
+びっぐとびん,"Big Tobin",普通名詞
 びっぐどらま,"Big Drama",普通名詞
 びっぐばっくす,"Big Buck's",普通名詞
 びっぐぱっと,"Big Pat",普通名詞
@@ -4564,6 +5105,7 @@
 びっぐわーるど,"Big World",普通名詞
 びっとおぶほいむじー,"Bit Of Whimsy",普通名詞
 びてす,Vitesse,普通名詞
+びてすでいん,"Vitesse Dane",普通名詞
 びどら,Viddora,普通名詞
 びなか,Vinaka,普通名詞
 びにーろー,"Vinnie Roe",普通名詞
@@ -4583,16 +5125,21 @@
 びゅーてぃーぱーらー,"Beauty Parlour",普通名詞
 びゅーてぃーふらっしゅ,"Beauty Flash",普通名詞
 びゅーど,Viewed,普通名詞
+びゅーろくらしー,Bureaucracy,普通名詞
 びよんどぶりりあんと,"Beyond Brilliant",普通名詞
 びらまりーな,"Villa Marina",普通名詞
 びらーじゅどぅふぉるちゅん,"Virage de Fortune",普通名詞
+びりーびんぐ,Believing,普通名詞
 びりーぶゆーきゃん,"Believe You Can",普通名詞
+びりーゔぃんぐ,Believing,普通名詞
 びりーゔゆーきゃん,"Believe You Can",普通名詞
 びるずどんぶるっく,"Billesdon Brook",普通名詞
 びろ,Bilo,普通名詞
+びんちぇんつぉ,Vincenzo,普通名詞
 びんてーじくろっぷ,"Vintage Crop",普通名詞
 びんてーじてぃっぷる,"Vintage Tipple",普通名詞
 びんでぃけーしょん,Vindication,普通名詞
+びんとまーすけい,"Bint Marscay",普通名詞
 びんやーどはいぶん,"Vineyard Haven",普通名詞
 びんやーどはいゔん,"Vineyard Haven",普通名詞
 びんやーどへいぶん,"Vineyard Haven",普通名詞
@@ -4612,6 +5159,7 @@
 びーのろっそ,"Vino Rosso",普通名詞
 びーふぁびゅらす,"Be Fabulous",普通名詞
 びーぼ,Bevo,普通名詞
+びーぼす,"Be Boss",普通名詞
 びーまいげすと,"Be My Guest",普通名詞
 びーゆあべすと,"Be Your Best",普通名詞
 びーゔぉ,Bevo,普通名詞
@@ -4630,6 +5178,7 @@
 ぴっつぁびあんか,"Pizza Bianca",普通名詞
 ぴっとかーん,Pitcairn,普通名詞
 ぴっぴー,Pippie,普通名詞
+ぴっぷすぷらいど,"Pips Pride",普通名詞
 ぴなとぅぼ,Pinatubo,普通名詞
 ぴなれろ,Pinarello,普通名詞
 ぴにゃん,Pignan,普通名詞
@@ -4649,11 +5198,14 @@
 ぴんず,Pins,普通名詞
 ぴんはいすたー,"Ping Hai Star",普通名詞
 ぴゔぉたる,Pivotal,普通名詞
+ぴーくけーにっひ,"Pik Konig",普通名詞
 ぴーくすあんどばれーず,"Peaks and Valleys",普通名詞
 ぴーくすあんどゔぁれーず,"Peaks and Valleys",普通名詞
 ぴーすあんどうぉー,"Peace and War",普通名詞
 ぴーすふる,Peaceful,普通名詞
 ぴーするーるず,"Peace Rules",普通名詞
+ぴーたーでいびーず,"Peter Davies",普通名詞
+ぴーたーでいゔぃーず,"Peter Davies",普通名詞
 ぴーてぃーずぐれいいーぐる,"Pt's Grey Eagle",普通名詞
 ぴーぴんぐ,Peeping,普通名詞
 ぴーぴんぐとむ,"Peeping Tom",普通名詞
@@ -4662,11 +5214,16 @@
 ふぁいあざぐるーむ,"Fire the Groom",普通名詞
 ふぁいあばーん,Fireburn,普通名詞
 ふぁいあぶれいく,Firebreak,普通名詞
+ふぁいあーおーく,"Fire Oak",普通名詞
+ふぁいあーこまんだー,"Fire Commander",普通名詞
 ふぁいあーぼーるみす,"Fireball Miss",普通名詞
 ふぁいざ,Faiza,普通名詞
 ふぁいてぃんぐまっど,"Fighting Mad",普通名詞
+ふぁいなるかーど,"Final Card",普通名詞
 ふぁいなるすこあ,"Final Score",普通名詞
 ふぁいなるたっち,"Final Touch",普通名詞
+ふぁいなるですてぃねーしょん,"Final Destination",普通名詞
+ふぁいなるふぁんたじー,"Final Fantasy",普通名詞
 ふぁいねすとしてぃ,"Finest City",普通名詞
 ふぁいぶあんどあはーふすたー,Fiveandahalfstar,普通名詞
 ふぁいやーぼーる,Fireball,普通名詞
@@ -4675,6 +5232,10 @@
 ふぁいゔあんどあはーふすたー,Fiveandahalfstar,普通名詞
 ふぁうんど,Found,普通名詞
 ふぁうんどりー,Foundry,普通名詞
+ふぁくとぅーるしぇばる,"Facteur Cheval",普通名詞
+ふぁくとぅーるしぇゔぁる,"Facteur Cheval",普通名詞
+ふぁくとぅーるしゅばる,"Facteur Cheval",普通名詞
+ふぁくとぅーるしゅゔぁる,"Facteur Cheval",普通名詞
 ふぁすとねす,Fastness,普通名詞
 ふぁすとねっとろっく,"Fastnet Rock",普通名詞
 ふぁすりえふ,Fasliyev,普通名詞
@@ -4695,8 +5256,10 @@
 ふぁびゅらすりーふぁすと,"Fabulously Fast",普通名詞
 ふぁぴあの,Fappiano,普通名詞
 ふぁみりーえんたーぷらいず,"Family Enterprize",普通名詞
+ふぁらお,Pharaoh,普通名詞
 ふぁらりす,Phalaris,普通名詞
 ふぁるこ,Falco,普通名詞
+ふぁるこんじぇっと,"Falcon Jet",普通名詞
 ふぁるだあみーが,"Farda Amiga",普通名詞
 ふぁるねしお,Farnesio,普通名詞
 ふぁるぶらぶ,Falbrav,普通名詞
@@ -4705,6 +5268,7 @@
 ふぁるゔぇろん,Falvelon,普通名詞
 ふぁれいん,Pharein,普通名詞
 ふぁろす,Pharos,普通名詞
+ふぁんおんざらん,"Fun On The Run",普通名詞
 ふぁんがーる,Fangirl,普通名詞
 ふぁんしーぶるー,"Fancy Blue",普通名詞
 ふぁんすたー,Funstar,普通名詞
@@ -4731,6 +5295,7 @@
 ふぁーま,Pharma,普通名詞
 ふぁーまうぇい,"Farma Way",普通名詞
 ふぁーむすたんす,"Firm Stance",普通名詞
+ふぁーらうとびーすと,"Far Out Beast",普通名詞
 ふぁーれんえんじぇる,"Fallen Angel",普通名詞
 ふぁーろー,Furlough,普通名詞
 ふぃあーすいんぱくと,"Fierce Impact",普通名詞
@@ -4745,17 +5310,20 @@
 ふぃじー,Fiji,普通名詞
 ふぃっととぅすかうと,"Fit to Scout",普通名詞
 ふぃつからるど,Fitzcarraldo,普通名詞
+ふぃでりて,Fidelite,普通名詞
 ふぃねがんずうぇいく,"Finnegans Wake",普通名詞
 ふぃふてぃーすたーず,"Fifty Stars",普通名詞
 ふぃらご,Filago,普通名詞
 ふぃらるもにあ,Filarmonia,普通名詞
 ふぃらんて,Filante,普通名詞
+ふぃるずどりーむ,"Phil's Dream",普通名詞
 ふぃるむめーかー,"Film Maker",普通名詞
 ふぃれんつぇふぁいあ,"Firenze Fire",普通名詞
 ふぃんすけーるびお,"Finsceal Beo",普通名詞
 ふぃんすしーるびお,"Finsceal Beo",普通名詞
 ふぃんりーずらっきーちゃーむ,Finley'sluckycharm,普通名詞
 ふぃーどざふれーむ,"Feed The Flame",普通名詞
+ふぃーにくすりーち,"Phoenix Reach",普通名詞
 ふぃーるざびーと,"Feel the Beat",普通名詞
 ふぃーるずおぶおまー,"Fields Of Omagh",普通名詞
 ふぃーるどおぶごーるど,"Field Of Gold",普通名詞
@@ -4771,6 +5339,7 @@
 ふぇありーぐれん,"Fairy Glen",普通名詞
 ふぇありーぶりっじ,"Fairy Bridge",普通名詞
 ふぇありーらんど,Fairyland,普通名詞
+ふぇいしんぐざみゅーじっく,"Facing The Music",普通名詞
 ふぇいばらぶるたーむず,"Favourable Terms",普通名詞
 ふぇいばりっととりっく,"Favorite Trick",普通名詞
 ふぇいばりっとふぁんたいむ,"Favorite Funtime",普通名詞
@@ -4828,9 +5397,11 @@
 ふぉーえゔぁーあんぶらいどるど,"Forever Unbridled",普通名詞
 ふぉーえゔぁーとぅぎゃざー,"Forever Together",普通名詞
 ふぉーえゔぁーとぅげざー,"Forever Together",普通名詞
+ふぉーおんざふろあ,"Four On The Floor",普通名詞
 ふぉーくおぺら,"Folk Opera",普通名詞
 ふぉーくなー,Fawkner,普通名詞
 ふぉーくろあ,Folklore,普通名詞
+ふぉーじおん,"Forge On",普通名詞
 ふぉーじどすてぃーる,"Forged Steel",普通名詞
 ふぉーすざぱす,"Force the Pass",普通名詞
 ふぉーすたーくるっく,"Fourstar Crook",普通名詞
@@ -4857,6 +5428,7 @@
 ふさいちぺがさす,"Fusaichi Pegasus",普通名詞
 ふっくどおんざふぃーりん,Hookedonthefeelin,普通名詞
 ふっとすてっぷすいんざさんど,Footstepsinthesand,普通名詞
+ふまゆーん,Houmayoun,普通名詞
 ふゅいっせ,Fuisse,普通名詞
 ふゅりあすりー,Furiously,普通名詞
 ふらあんじぇる,"Hula Angel",普通名詞
@@ -4872,10 +5444,13 @@
 ふらいんぐしぇぶろん,"Flying Chevron",普通名詞
 ふらいんぐしぇゔろん,"Flying Chevron",普通名詞
 ふらいんぐすぱー,"Flying Spur",普通名詞
+ふらいんぐらすきん,"Flying Luskin",普通名詞
+ふらたにてぃ,Fraternity,普通名詞
 ふらっぐおぶおなー,"Flag of Honour",普通名詞
 ふらっぐこぱど,"Flag Copado",普通名詞
 ふらっぐしっぷゆーばーあれす,"Flagship Uberalles",普通名詞
 ふらっぐすたっふ,Flagstaff,普通名詞
+ふらっぐばーど,Flagbird,普通名詞
 ふらっしんぐ,Flashing,普通名詞
 ふらっしーぶる,"Flashy Bull",普通名詞
 ふらったー,Flatter,普通名詞
@@ -4886,6 +5461,9 @@
 ふらんける,Frankel,普通名詞
 ふらんだーす,Flanders,普通名詞
 ふらんべるじぇ,Flamberge,普通名詞
+ふらー,Fraar,普通名詞
+ふりったー,Flitter,普通名詞
+ふりっつ,Fritz,普通名詞
 ふりっつぁんて,Frizzante,普通名詞
 ふりっつぃーぼーい,"Fritzy Boy",普通名詞
 ふりっと,Flit,普通名詞
@@ -4893,6 +5471,7 @@
 ふりーいーぐる,"Free Eagle",普通名詞
 ふりーさぶすくらいぶど,"Fully Subscribed",普通名詞
 ふりーすぴりっつじょい,"Free Spirit's Joy",普通名詞
+ふりーだむくらい,"Freedom Cry",普通名詞
 ふりーてぃんぐすぴりっと,"Fleeting Spirit",普通名詞
 ふりーといんでぃあん,"Fleet Indian",普通名詞
 ふりーとれにー,"Fleet Renee",普通名詞
@@ -4915,6 +5494,7 @@
 ふれめんすふぁーす,Flemensfirth,普通名詞
 ふれんずれいく,"Friends Lake",普通名詞
 ふれんちきんぐ,"French King",普通名詞
+ふれんちくろっく,"French Clock",普通名詞
 ふれんちぐろーりー,"French Glory",普通名詞
 ふれんちぱーく,Frenchpark,普通名詞
 ふれんちふぃふてぃーん,"French Fifteen",普通名詞
@@ -4936,10 +5516,12 @@
 ふーてなにー,Hootenanny,普通名詞
 ふーべごっとゆー,Whobegotyou,普通名詞
 ふーほわい,"Hooh Why",普通名詞
+ふーらすとらいく,Hulastrike,普通名詞
 ふーらふらいと,"Hula Flight",普通名詞
 ふーれい,Hooray,普通名詞
 ぶかねろふえるて,"Bucanero Fuerte",普通名詞
 ぶっかー,Booker,普通名詞
+ぶっくど,Booked,普通名詞
 ぶっくれっと,Booklet,普通名詞
 ぶっくれびゅー,"Book Review",普通名詞
 ぶっくれゔゅー,"Book Review",普通名詞
@@ -4950,11 +5532,13 @@
 ぶっしゅれんじゃー,Bushranger,普通名詞
 ぶっだ,Buddha,普通名詞
 ぶらいあんぼる,"Brian Boru",普通名詞
+ぶらいとじぇねれーしょん,"Bright Generation",普通名詞
 ぶらいとすかい,"Bright Sky",普通名詞
 ぶらいとふゅーちゃー,"Bright Future",普通名詞
 ぶらいとわーく,Brightwork,普通名詞
 ぶらいんどらっく,"Blind Luck",普通名詞
 ぶらうんぱんさー,"Brown Panther",普通名詞
+ぶらうんべす,"Brown Bess",普通名詞
 ぶらざーでれく,"Brother Derek",普通名詞
 ぶらじりあんぱるす,"Brazilian Pulse",普通名詞
 ぶらすはっと,"Brass Hat",普通名詞
@@ -4976,6 +5560,7 @@
 ぶらっしんぐけーでぃー,"Blushing K.D.",普通名詞
 ぶらっどせる,Bradsell,普通名詞
 ぶらむと,Brametot,普通名詞
+ぶらんずうぃっく,Brunswick,普通名詞
 ぶらんと,Brant,普通名詞
 ぶらんど,Brando,普通名詞
 ぶらんどふぉーど,Blandford,普通名詞
@@ -4994,6 +5579,8 @@
 ぶりりあんとすぴーど,"Brilliant Speed",普通名詞
 ぶりーかーすとりーと,"Bleecker Street",普通名詞
 ぶりーふとぅるーす,"Brief Truce",普通名詞
+ぶるいんざへざー,"Bull Inthe Heather",普通名詞
+ぶるうぃんくる,Bullwinkle,普通名詞
 ぶるずべい,Bullsbay,普通名詞
 ぶるた,Bulta,普通名詞
 ぶるたりーふらんく,"Brutally Frank",普通名詞
@@ -5001,6 +5588,7 @@
 ぶるーぐらすきゃっと,"Bluegrass Cat",普通名詞
 ぶるーすとっきんぐ,Bluestocking,普通名詞
 ぶるーすとらいぷ,"Blue Stripe",普通名詞
+ぶるーたいがるー,Blutigeroo,普通名詞
 ぶるーたる,Brutal,普通名詞
 ぶるーだすたー,"Blue Duster",普通名詞
 ぶるーばんてぃんぐ,"Blue Bunting",普通名詞
@@ -5010,6 +5598,7 @@
 ぶるーまんば,Bluemamba,普通名詞
 ぶるーむ,Broome,普通名詞
 ぶるーろーずせん,"Blue Rose Cen",普通名詞
+ぶれあはうす,"Blair House",普通名詞
 ぶれいじんぐすぴーど,"Blazing Speed",普通名詞
 ぶれいじんぐせぶんず,"Blazing Sevens",普通名詞
 ぶれいじんぐせゔんず,"Blazing Sevens",普通名詞
@@ -5034,9 +5623,11 @@
 ぶろんどみー,"Blond Me",普通名詞
 ぶろーくんばう,"Broken Vow",普通名詞
 ぶろーくんゔぁう,"Broken Vow",普通名詞
+ぶろーとつうまいんど,"Brought To Mind",普通名詞
 ぶろーどうぇいふらいやー,"Broadway Flyer",普通名詞
 ぶろーどさいでぃんぐ,Broadsiding,普通名詞
 ぶろーどぶらっしゅ,"Broad Brush",普通名詞
+ぶろーにーすぴりっと,"Brawny Spirit",普通名詞
 ぶーどぅーそんぐ,"Voodoo Song",普通名詞
 ぶーどぅーだんさー,"Voodoo Dancer",普通名詞
 ぶーどぅーらっど,"Voodoo Lad",普通名詞
@@ -5052,10 +5643,13 @@
 ぷっしーきゃっとどーる,"Pussycat Doll",普通名詞
 ぷっちーに,Puccini,普通名詞
 ぷっといっとばっく,"Put It Back",普通名詞
+ぷてぃるー,"Petit Loup",普通名詞
+ぷらいおりーべる,"Priory Belle",普通名詞
 ぷらいすたぐ,"Price Tag",普通名詞
 ぷらいずど,Prized,普通名詞
 ぷらいずどあいこん,"Prized Icon",普通名詞
 ぷらいずどじぇむ,"Prized Gem",普通名詞
+ぷらいずれいでぃー,"Prize Lady",普通名詞
 ぷらいど,Pride,普通名詞
 ぷらいどおぶじぇに,"Pride Of Jenni",普通名詞
 ぷらいどおぶじぇにー,"Pride Of Jenni",普通名詞
@@ -5067,6 +5661,7 @@
 ぷらいべーとぱーすえーじょん,"Private Persuasion",普通名詞
 ぷらいべーとらいふ,"Private Life",普通名詞
 ぷらいましー,Primacy,普通名詞
+ぷらいまる,Primal,普通名詞
 ぷらいゔぇーとあい,"Private Eye",普通名詞
 ぷらいゔぇーとすてぃあ,"Private Steer",普通名詞
 ぷらいゔぇーとぞーん,"Private Zone",普通名詞
@@ -5082,13 +5677,16 @@
 ぷらくてぃかるじょーく,"Practical Joke",普通名詞
 ぷらくてぃかるむーぶ,"Practical Move",普通名詞
 ぷらくてぃかるむーゔ,"Practical Move",普通名詞
+ぷらしあんぶるー,"Prussian Blue",普通名詞
 ぷらすたーど,Plastered,普通名詞
 ぷらすでゅきゃるぜる,"Place Du Carrousel",普通名詞
 ぷらちなむうぃっとねす,"Platinum Witness",普通名詞
 ぷらちなむしざーず,"Platinum Scissors",普通名詞
 ぷらっきーべる,"Plucky Belle",普通名詞
 ぷらっきーりえーじゅ,"Plucky Liege",普通名詞
+ぷらっしゅえんばしー,"Plush Embassy",普通名詞
 ぷらてぃに,Platini,普通名詞
+ぷらねっとるーらー,"Planet Ruler",普通名詞
 ぷらねっとろっく,"Planet Rock",普通名詞
 ぷらむぷりてぃ,"Plum Pretty",普通名詞
 ぷらんとぅーる,Planteur,普通名詞
@@ -5103,23 +5701,31 @@
 ぷりてぃみすちゔぁす,"Pretty Mischievous",普通名詞
 ぷりてぃみすちーばす,"Pretty Mischievous",普通名詞
 ぷりてぃみすちーゔぁす,"Pretty Mischievous",普通名詞
+ぷりてぃーしてぃーだんさー,"Pretty City Dancer",普通名詞
 ぷりなっぷ,Prenup,普通名詞
 ぷりびれっじ,Privilege,普通名詞
 ぷりふぁーめんと,Preferment,普通名詞
 ぷりむ,Purim,普通名詞
 ぷりもどみにえ,"Primo Dominie",普通名詞
+ぷりもばれんてぃの,"Primo Valentino",普通名詞
+ぷりもゔぁれんてぃの,"Primo Valentino",普通名詞
+ぷりんしぱりてぃー,Principality,普通名詞
 ぷりんすあーち,"Prince Arch",普通名詞
+ぷりんすうぃるあいあむ,"Prince Will I Am",普通名詞
+ぷりんすおぶぷれいず,"Prince Of Praise",普通名詞
 ぷりんすおぶぺんざんす,"Prince Of Penzance",普通名詞
 ぷりんすおぶもなこ,"Prince of Monaco",普通名詞
 ぷりんすかーく,"Prince Kirk",普通名詞
 ぷりんすかーぷすたっど,"Prince Kaapstad",普通名詞
 ぷりんすじぶらるたる,"Prince Gibraltar",普通名詞
 ぷりんすじょん,"Prince John",普通名詞
+ぷりんすとりありあ,"Prince Trialia",普通名詞
 ぷりんすびしょっぷ,"Prince Bishop",普通名詞
 ぷりんすふぁわず,"Prince Fawaz",普通名詞
 ぷりんすふろーり,"Prince Flori",普通名詞
 ぷりんすりーへあー,"Princely Heir",普通名詞
 ぷりんせすおぶしるまー,"Princess of Sylmar",普通名詞
+ぷりんせすくー,"Princess Coup",普通名詞
 ぷりんせすじぇにー,"Princess Jenni",普通名詞
 ぷりんせすぞーい,"Princess Zoe",普通名詞
 ぷりんせすぬーあ,"Princess Noor",普通名詞
@@ -5131,6 +5737,7 @@
 ぷりーち,Preach,普通名詞
 ぷるぴっと,Pulpit,普通名詞
 ぷるまにあ,Plumania,普通名詞
+ぷるーむ,Plume,普通名詞
 ぷれいどはーど,"Played Hard",普通名詞
 ぷれいふるあくと,"Playful Act",普通名詞
 ぷれいんぐごっど,"Playing God",普通名詞
@@ -5150,9 +5757,13 @@
 ぷれすでい,Pressday,普通名詞
 ぷれすびす,Presvis,普通名詞
 ぷれすゔぃす,Presvis,普通名詞
+ぷれずんとばらいあてぃー,"Pleasant Variety",普通名詞
+ぷれずんとゔぁらいあてぃー,"Pleasant Variety",普通名詞
 ぷれせり,Preseli,普通名詞
+ぷれっしんぐ,Pressing,普通名詞
 ぷれみあむたっぷ,"Premium Tap",普通名詞
 ぷれんてぃおぶらいと,"Plenty of Light",普通名詞
+ぷれんてぃーおぶぐれいす,"Plenty of Grace",普通名詞
 ぷれーとれっと,Platelet,普通名詞
 ぷれーりーばいゆー,"Prairie Bayou",普通名詞
 ぷろきしまであ,"Proxima Dea",普通名詞
@@ -5172,6 +5783,7 @@
 ぷろびでんす,Providence,普通名詞
 ぷろびーぞ,Proviso,普通名詞
 ぷろふぃたぶる,Profitable,普通名詞
+ぷろふぇしー,Prophecy,普通名詞
 ぷろふぉんど,Profondo,普通名詞
 ぷろぷらいえたー,Proprietor,普通名詞
 ぷろぼかてぃぶ,Provocative,普通名詞
@@ -5179,6 +5791,7 @@
 ぷろぽーしょなる,Proportional,普通名詞
 ぷろみしずふるふぃるど,"Promises Fulfilled",普通名詞
 ぷろみしんぐりーど,"Promising Lead",普通名詞
+ぷろれたりあーと,Proletariat,普通名詞
 ぷろわじーる,Proisir,普通名詞
 ぷろんぷとれすぽんす,"Prompt Response",普通名詞
 ぷろゔぁんす,Provence,普通名詞
@@ -5232,6 +5845,7 @@
 へれんぱらごん,"Helene Paragon",普通名詞
 へれーんますこっと,"Helene Mascot",普通名詞
 へろーゆむざいん,"Hello Youmzain",普通名詞
+へんだーそんべい,"Henderson Bay",普通名詞
 へんりーざなびげーたー,Henrythenavigator,普通名詞
 へんりーざなゔぃげーたー,Henrythenavigator,普通名詞
 へんりーずじょい,"Henley's Joy",普通名詞
@@ -5308,10 +5922,13 @@
 べるあんるーじゅ,"Belle En Rouge",普通名詞
 べるえすぷり,"Bel Esprit",普通名詞
 べるえせれぶる,"Belle et Celebre",普通名詞
+べるきんげとりくす,Vercingetorix,普通名詞
 べるぎゃらんてー,"Belle Gallantey",普通名詞
 べるくれあ,Belclare,普通名詞
+べるさいゆとりーてぃー,"Versailles Treaty",普通名詞
 べるしぇばる,"Belle Cheval",普通名詞
 べるしぇゔぁる,"Belle Cheval",普通名詞
+べるしゃんそん,"Belle Chanson",普通名詞
 べるしゅばる,"Belle Cheval",普通名詞
 べるしゅゔぁる,"Belle Cheval",普通名詞
 べるじぇんぬ,Vergennes,普通名詞
@@ -5326,16 +5943,19 @@
 べるめっつ,Belmez,普通名詞
 べるめーる,"Bel Mer",普通名詞
 べるろわいやる,"Belle Royale",普通名詞
+べるわとりんぐ,"Belle Watling",普通名詞
 べるゔぉわーるべい,"Belvoir Bay",普通名詞
 べれいしゃす,Veracious,普通名詞
 べれぬす,Belenus,普通名詞
 べれば,Vereva,普通名詞
 べれゔぁ,Vereva,普通名詞
 べろしてぃ,Velocity,普通名詞
+べろしてぃー,Velocitea,普通名詞
 べろしゃす,Velocious,普通名詞
 べろーちぇべら,"Veloce Bella",普通名詞
 べんじぇんすおぶれいん,"Vengeance Of Rain",普通名詞
 べんちゅら,Ventura,普通名詞
+べんちゅらすとーむ,"Ventura Storm",普通名詞
 べんでぃみあぴん,"Vendimia Pin",普通名詞
 べんとるなーと,Bentornato,普通名詞
 べんとれいびすくーつ,"Bentley Biscuit",普通名詞
@@ -5387,6 +6007,8 @@
 ほたつぇる,Hotazhell,普通名詞
 ほっぐくりーくはっする,"Hog Creek Hustle",普通名詞
 ほっときんぐぷろーん,"Hot King Prawn",普通名詞
+ほっとしっくす,"Hot Six",普通名詞
+ほっとじゅーるず,"Hot Jules",普通名詞
 ほっとすにっつぇる,"Hot Snitzel",普通名詞
 ほっとちゃちゃ,"Hot Cha Cha",普通名詞
 ほっとでぃきしーちっく,"Hot Dixie Chick",普通名詞
@@ -5402,6 +6024,7 @@
 ほわいとはーと,"White Heart",普通名詞
 ほわいとばーち,"White Birch",普通名詞
 ほわいとびーむ,Whitebeam,普通名詞
+ほわいとまずる,"White Muzzle",普通名詞
 ほわいとむーんすとーん,"White Moonstone",普通名詞
 ほわいともあずこん,"Whitmore's Conn",普通名詞
 ほわいほわいほわい,Whywhywhy,普通名詞
@@ -5416,6 +6039,7 @@
 ほーぷろーど,"Hope Road",普通名詞
 ほーほけーにっひ,Hochkonig,普通名詞
 ほーほけーにひ,Hochkonig,普通名詞
+ほーまじっく,"Hoh Magic",普通名詞
 ほーむあっとらすと,"Home at Last",普通名詞
 ほーむあふぇあーず,"Home Affairs",普通名詞
 ほーむかみんぐくいーん,"Homecoming Queen",普通名詞
@@ -5438,6 +6062,7 @@
 ぼいぽるうすてです,"Voy Por Ustedes",普通名詞
 ぼういずひーろー,"Bowies Hero",普通名詞
 ぼうえこー,"Bow Echo",普通名詞
+ぼうじーにあす,"Beau Genius",普通名詞
 ぼうでいしゃすべい,"Bodacious Bay",普通名詞
 ぼぎーずぷらいど,"Bogie's Pride",普通名詞
 ぼすとんはーばー,"Boston Harbor",普通名詞
@@ -5488,6 +6113,8 @@
 ぼんばーびる,"Bomber Bill",普通名詞
 ぼーいずあっととすこのば,"Boys At Tosconova",普通名詞
 ぼーいずあっととすこのゔぁ,"Boys At Tosconova",普通名詞
+ぼーざーる,"Beaux Art",普通名詞
+ぼーじょーじ,"Beau George",普通名詞
 ぼーだーれすこっと,Borderlescott,普通名詞
 ぼーちゃんぷきんぐ,"Beauchamp King",普通名詞
 ぼーてきゃしー,"Beaute Cachee",普通名詞
@@ -5500,9 +6127,12 @@
 ぼーなむ,Bonham,普通名詞
 ぼーぬろまね,"Vosne Romanee",普通名詞
 ぼーるだんしんぐ,"Ball Dancing",普通名詞
+ぼーるどえくすとりーむ,"Bold Extreme",普通名詞
 ぼーるどえっじ,"Bold Edge",普通名詞
 ぼーるどりーずにんぐ,"Bold Reasoning",普通名詞
 ぼーるどるーらー,"Bold Ruler",普通名詞
+ぼーるぱーく,"Ball Park",普通名詞
+ぼーるるーむべいぶ,"Ballroom Babe",普通名詞
 ぼーんおーらむ,"Bon Aurum",普通名詞
 ぼーんごーるど,"Born Gold",普通名詞
 ぽいんつおふざべんち,"Points Offthebench",普通名詞
@@ -5530,9 +6160,13 @@
 ぽちょむきん,Potemkin,普通名詞
 ぽっしぶりーぱーふぇくと,"Possibly Perfect",普通名詞
 ぽっぷとろにっく,Poptronic,普通名詞
+ぽっぷらーぶらふ,"Poplar Bluff",普通名詞
+ぽとりじょん,Potrillon,普通名詞
 ぽとりでぃー,Potridee,普通名詞
 ぽはべ,Pohave,普通名詞
 ぽはゔぇ,Pohave,普通名詞
+ぽぷしー,Popsy,普通名詞
+ぽぷじー,Popsy,普通名詞
 ぽぷとろにっく,Poptronic,普通名詞
 ぽめろい,Pomeroy,普通名詞
 ぽらいとねす,Politeness,普通名詞
@@ -5541,13 +6175,18 @@
 ぽらりぜーしょん,Polarisation,普通名詞
 ぽらんすきー,Polanski,普通名詞
 ぽりぐろーと,Poliglote,普通名詞
+ぽりっしゅさまー,"Polish Summer",普通名詞
 ぽりっしゅぱとりおっと,"Polish Patriot",普通名詞
+ぽりてぃかるふぉーす,"Political Force",普通名詞
 ぽりてん,Polytain,普通名詞
 ぽりーどりーむ,Polydream,普通名詞
 ぽるたふぉるとぅな,"Porta Fortuna",普通名詞
+ぽるとろーか,"Porto Roca",普通名詞
 ぽるにしぇ,Pornichet,普通名詞
 ぽろてねじぇむ,"Porotene Gem",普通名詞
+ぽんたるらす,"Pontal Lass",普通名詞
 ぽんだろーさみす,"Pondarosa Miss",普通名詞
+ぽんとるも,Pontormo,普通名詞
 ぽんぷあんどぐろーりー,"Pomp And Glory",普通名詞
 ぽんぺい,Pompeii,普通名詞
 ぽんぺいるーらー,"Pompeii Ruler",普通名詞
@@ -5557,15 +6196,19 @@
 ぽーとらんどしんが,"Portland Singa",普通名詞
 ぽーとらんどすかい,"Portland Sky",普通名詞
 ぽーとらんどぷれいやー,"Portland Player",普通名詞
+ぽーとるかや,"Port Lucaya",普通名詞
 ぽーとろっくろい,"Port Lockroy",普通名詞
 ぽーらずしるばーらいにんぐ,Paulassilverlining,普通名詞
 ぽーらずしるゔぁーらいにんぐ,Paulassilverlining,普通名詞
 ぽーらーさくせす,"Polar Success",普通名詞
 ぽーらーふぁるこん,"Polar Falcon",普通名詞
+ぽーらーぷりんす,"Polar Prince",普通名詞
+ぽーりっしゅさまー,"Polish Summer",普通名詞
 ぽーりんずぱーる,"Pauline's Pearl",普通名詞
 ぽーれっつぁ,Porlezza,普通名詞
 ぽーれれ,Paulele,普通名詞
 まいあみばうんど,"Miami Bound",普通名詞
+まいいーぐるあい,"My Eagle Eye",普通名詞
 まいうぃしゅ,"My Wish",普通名詞
 まいうぃっしゅ,"My Wish",普通名詞
 まいえま,"My Emma",普通名詞
@@ -5590,11 +6233,13 @@
 まいなーずまーく,"Miner's Mark",普通名詞
 まいふらっぐ,"My Flag",普通名詞
 まいぶらいてぃあ,"My Brightia",普通名詞
+まいぶりりあんとすたー,"My Brilliant Star",普通名詞
 まいべすとばれんたいん,"My Best Valentine",普通名詞
 まいべすとゔぁれんたいん,"My Best Valentine",普通名詞
 まいぼーいちゃーりー,Myboycharlie,普通名詞
 まいみすおれーりあ,"My Miss Aurelia",普通名詞
 まいみすおーれりあ,"My Miss Aurelia",普通名詞
+まいんごーるど,Minegold,普通名詞
 まいんざっとばーど,"Mine That Bird",普通名詞
 まいんしゃふと,Mineshaft,普通名詞
 まいんでぃんぐ,Minding,普通名詞
@@ -5604,14 +6249,17 @@
 まうぃんご,Mawingo,普通名詞
 まうんてんはい,"Mountain High",普通名詞
 まうんとあとらす,"Mount Atlas",普通名詞
+まうんとあぶ,"Mount Abu",普通名詞
 まうんとささふら,"Mt. Sassafras",普通名詞
 まうんとねるそん,"Mount Nelson",普通名詞
 まかいびーでぃーば,"Makybe Diva",普通名詞
 まかいびーでぃーゔぁ,"Makybe Diva",普通名詞
 まかだみあ,Macadamia,普通名詞
+まかべりみす,"Macavelli Miss",普通名詞
 まかるぷらすたー,"Makarpura Star",普通名詞
 まかろわ,Makarova,普通名詞
 まかろゔぁ,Makarova,普通名詞
+まかゔぇりみす,"Macavelli Miss",普通名詞
 まきしまむせきゅりてぃ,"Maximum Security",普通名詞
 まきしむれーと,"Maxim Rate",普通名詞
 まきゅーりっく,McKulick,普通名詞
@@ -5628,10 +6276,13 @@
 まぐにふぃじお,Magnifisio,普通名詞
 まぐにふぃせんとすたー,"Magnificent Star",普通名詞
 まぐにふぃせんとそんぐ,"Magnificent Song",普通名詞
+まぐねっとべい,"Magnet Bay",普通名詞
 まぐわいあ,Maguire,普通名詞
 まこりーりー,MacO'Reilly,普通名詞
 まさー,Masar,普通名詞
 まざーあーす,"Mother Earth",普通名詞
+ましゃーら,Mashaallah,普通名詞
+ましゃーらー,Mashaallah,普通名詞
 ましゅこー,Mashkour,普通名詞
 ましんがんとむ,"Machine Gun Tom",普通名詞
 まじぇすてぃっくうぉりあー,"Majestic Warrior",普通名詞
@@ -5644,10 +6295,13 @@
 まじかるみす,"Magical Miss",普通名詞
 まじかるめいでん,"Magical Maiden",普通名詞
 まじかるらぐーん,"Magical Lagoon",普通名詞
+まじかるろまんす,"Magical Romance",普通名詞
 まじくーる,Magicool,普通名詞
 まじしゃん,Magician,普通名詞
 まじすとれってぃ,Magistretti,普通名詞
 まじっくあてぃちゅーど,"Magic Attitude",普通名詞
+まじっくうぃなー,"Magic Winner",普通名詞
+まじっくおぶしどにー,"Magic of Sydney",普通名詞
 まじっくけーぷ,"Magic Cape",普通名詞
 まじっくたいむ,"Magic Time",普通名詞
 まじっくないと,"Magic Night",普通名詞
@@ -5657,6 +6311,7 @@
 ますうぃざーど,"Math Wizard",普通名詞
 ますかるぽーね,Mascarpone,普通名詞
 ますくどくるせいだー,"Masked Crusader",普通名詞
+ますくどぱーてぃー,"Masked Party",普通名詞
 ますくどまーべる,"Masked Marvel",普通名詞
 ますくどまーゔぇる,"Masked Marvel",普通名詞
 ますたりー,Mastery,普通名詞
@@ -5664,7 +6319,10 @@
 ますたんぐゔぁれー,"Mustang Valley",普通名詞
 ますたーおぶざしーず,"Master of the Seas",普通名詞
 ますたーおぶでざいん,"Master of Design",普通名詞
+ますたーおぶはうんず,"Master Of Hounds",普通名詞
+ますたーおらいりー,"Master O'Reilly",普通名詞
 ますたーくらふつまん,Mastercraftsman,普通名詞
+ますたーべると,"Master Belt",普通名詞
 ますたーまいんでぃっど,"Master Minded",普通名詞
 ますたーまん,"Master Man",普通名詞
 ますととらっく,"Mast Track",普通名詞
@@ -5677,13 +6335,17 @@
 まだむぽめりー,"Madame Pommery",普通名詞
 まちょうの,"Macho Uno",普通名詞
 まっきんじー,McKinzie,普通名詞
+まっくすいんぷ,"Mac's Imp",普通名詞
 まっくすうぃにー,"Mac Swiney",普通名詞
 まっくすふぃーるど,Maxfield,普通名詞
 まっくすぷれいやー,"Max Player",普通名詞
+まっくずいんぷ,"Mac's Imp",普通名詞
 まっしぶそぶりん,"Massive Sovereign",普通名詞
 まっしゅわん,"Mash One",普通名詞
 まっしゔそぶりん,"Massive Sovereign",普通名詞
 まっしゔそゔりん,"Massive Sovereign",普通名詞
+まったーほるん,Matterhorn,普通名詞
+まっちべたー,"Much Better",普通名詞
 まっちょあげいん,"Macho Again",普通名詞
 まっどきゃっぷえすけいぱーど,"Madcap Escapade",普通名詞
 まてぃあら,Matiara,普通名詞
@@ -5692,15 +6354,19 @@
 まてりありてぃ,Materiality,普通名詞
 までぃそんかうんてぃ,"Madison County",普通名詞
 まどれーぬずどりーむ,"Madeleine's Dream",普通名詞
+まなわぬい,Manawanui,普通名詞
 まなーる,Manaal,普通名詞
 まにがー,Manighar,普通名詞
 まにすてぃく,Manistique,普通名詞
 まにばーばん,"Mani Bhavan",普通名詞
 まにばーゔぁん,"Mani Bhavan",普通名詞
 まにゅえる,Manuel,普通名詞
+まにゅす,Manyuz,普通名詞
+まにゅーず,Manyuz,普通名詞
 まにんぐす,Munnings,普通名詞
 まにんぐず,Munnings,普通名詞
 まはばやさなふぃ,"Marhaba Ya Sanafi",普通名詞
+まはや,Mahaya,普通名詞
 まぶすくろす,"Mabs Cross",普通名詞
 まほがにー,Mahogany,普通名詞
 まほがにーほーる,"Mahogany Hall",普通名詞
@@ -5741,11 +6407,14 @@
 まるーふぃてぃ,Maroofity,普通名詞
 まれおーすとらりす,"Mare Australis",普通名詞
 まれく,Malek,普通名詞
+まろった,Marotta,普通名詞
 まろーな,Marhoona,普通名詞
 まんぐすてぃーぬ,Mangoustine,普通名詞
 まんぐーす,Mongoose,普通名詞
 まんごすちん,Mangoustine,普通名詞
 まんぞあいす,Manzoice,普通名詞
+まんたり,Manntari,普通名詞
+まんだえあん,Mandaean,普通名詞
 まんだるーん,Mandaloun,普通名詞
 まんだー,Manndar,普通名詞
 まんでぃーずごーるど,"Mandy's Gold",普通名詞
@@ -5753,17 +6422,21 @@
 まんでゅろ,Manduro,普通名詞
 まんとばーに,Mantovani,普通名詞
 まんとゔぁーに,Mantovani,普通名詞
+まんねりずむ,Mannerism,普通名詞
 まんはったんれいん,"Manhattan Rain",普通名詞
 まんふぁす,Manfath,普通名詞
 まんふろむうぃっくろー,"Man From Wicklow",普通名詞
 まーかすまきします,"Markus Maximus",普通名詞
 まーかぶ,Markab,普通名詞
+まーかむ,Markham,普通名詞
 まーがるーら,Margarula,普通名詞
 まーきゅりある,Mercurial,普通名詞
+まーきーず,Marquise,普通名詞
 まーきーまーく,"Marky Mark",普通名詞
 まーくおぶえすてぃーむ,"Mark Of Esteem",普通名詞
 まーくおぶでぃすてぃんくしょん,Markofdistinction,普通名詞
 まーけっとせぐめんてーしょん,Marketsegmentation,普通名詞
+まーけっとぶーすたー,"Market Booster",普通名詞
 まーけてぃんぐみっくす,"Marketing Mix",普通名詞
 まーけとりー,Marquetry,普通名詞
 まーごっとでぃど,"Margot Did",普通名詞
@@ -5772,6 +6445,9 @@
 まーじゅすにっぷ,"Marju Snip",普通名詞
 まーす,Mirth,普通名詞
 まーすけい,Marscay,普通名詞
+まーすてぃっく,Marstic,普通名詞
+まーちへあ,"March Hare",普通名詞
+まーちへあー,"March Hare",普通名詞
 まーちゃんねいびー,"Merchant Navy",普通名詞
 まーちゃんねいゔぃー,"Merchant Navy",普通名詞
 まーとぅむ,Mahtoum,普通名詞
@@ -5792,36 +6468,54 @@
 みえすくずあぷるーゔぁる,"Miesque's Approval",普通名詞
 みくすと,Mixto,普通名詞
 みしゅりふ,Mishriff,普通名詞
+みしる,Misil,普通名詞
 みじゅびりー,"Mi Jubilee",普通名詞
+みじー,Mizzy,普通名詞
+みすあいあんすもーく,"Miss Iron Smoke",普通名詞
 みすあれっじど,"Miss Alleged",普通名詞
 みすあんどれってぃ,"Miss Andretti",普通名詞
 みすいぇちゃんす,"Miss Yechance",普通名詞
+みすうぃるそん,"Miss Wilson",普通名詞
 みすえーにょ,"Mi Sueno",普通名詞
 みすかばーがーる,"Miss Cover Girl",普通名詞
 みすかゔぁーがーる,"Miss Cover Girl",普通名詞
 みすきーぷせいく,"Miss Keepsake",普通名詞
+みすくるにこば,"Miss Kournikova",普通名詞
+みすくるにこわ,"Miss Kournikova",普通名詞
+みすくるにこゔぁ,"Miss Kournikova",普通名詞
 みすけらー,"Miss Keller",普通名詞
 みすさたみくさ,"Miss Satamixa",普通名詞
+みすしょっぷ,"Miss Shop",普通名詞
+みすじょしゅ,"Miss Josh",普通名詞
 みすすこっと,"Miss Scott",普通名詞
+みすすたみな,"Miss Stanima",普通名詞
 みすせれんでぃぴてぃ,"Miss Serendipity",普通名詞
+みすたひち,"Miss Tahiti",普通名詞
+みすたーいのせんと,"Mr. Innocent",普通名詞
 みすたーくいっきー,"Mr Quickie",普通名詞
 みすたーさんどぐろーぱー,"Mr Sandgroper",普通名詞
 みすたーしどにー,"Mr. Sidney",普通名詞
 みすたーすたにんぐ,"Mr Stunning",普通名詞
 みすたーすぴーかー,"Mr Speaker",普通名詞
 みすたーせれぶりてぃ,"Mr Celebrity",普通名詞
+みすたーてぃず,"Mr Tiz",普通名詞
 みすたーでぃのす,"Mr Dinos",普通名詞
 みすたーばいたりてぃ,"Mr Vitality",普通名詞
 みすたーばいたりてぃー,"Mr Vitality",普通名詞
+みすたーばりとん,"Mr Baritone",普通名詞
 みすたーぱーぷる,"Mr Purple",普通名詞
+みすたーびゅーろーくらっと,"Mr Bureaucrat",普通名詞
 みすたーふりすきー,"Mister Frisky",普通名詞
 みすたーぶらいとさいど,"Mr Brightside",普通名詞
 みすたーぶるっくす,"Mr Brooks",普通名詞
+みすたーぷるーでんと,"Mr Prudent",普通名詞
 みすたーぷろすぺくたー,Mr.Prospector,普通名詞
 みすたーべいりーず,"Mister Baileys",普通名詞
+みすたーぺぎー,"Mr Peggy",普通名詞
 みすたーまりがん,"Mr Mulligan",普通名詞
 みすたーまーふぃー,"Mr Murphy",普通名詞
 みすたーめでぃち,"Mr Medici",普通名詞
+みすたーもえ,"Mr Moet",普通名詞
 みすたーゔぁいたりてぃ,"Mr Vitality",普通名詞
 みすたーゔぁいたりてぃー,"Mr Vitality",普通名詞
 みすちばすあれっくす,"Mischevious Alex",普通名詞
@@ -5829,20 +6523,25 @@
 みすちーふまじっく,"Mischief Magic",普通名詞
 みすてぃかるぷらん,"Mistical Plan",普通名詞
 みすてぃこ,Mystiko,普通名詞
+みすてぃっくがいど,"Mystic Guide",普通名詞
 みすてぃっくじゃーにー,"Mystic Journey",普通名詞
 みすてぃっくだん,"Mystik Dan",普通名詞
 みすてぃっくりっぷす,"Mystic Lips",普通名詞
 みすてぃふぉーみー,"Misty For Me",普通名詞
+みすてじっく,Mistegic,普通名詞
 みすてりあすないと,"Mysterious Night",普通名詞
 みすてんぷるしてぃ,"Miss Temple City",普通名詞
 みすでいんひる,"Miss Danehill",普通名詞
+みすとざすとーむ,"Missed the Storm",普通名詞
 みすふぃんらんど,"Miss Finland",普通名詞
 みすふらんす,"Miss France",普通名詞
 みすふーでぃーに,"Miss Houdini",普通名詞
+みすべあとりくす,"Miss Beatrix",普通名詞
 みすべいりー,"Miss Bailey",普通名詞
 みすぺにーまねー,"Miss Pennymoney",普通名詞
 みすぽてんしゃる,"Miss Potential",普通名詞
 みすまっち,"Miss Match",普通名詞
+みすまーがれっと,"Miss Margaret",普通名詞
 みすもすまん,"Miss Mossman",普通名詞
 みすもにか,"Miss Monica",普通名詞
 みすよーだ,"Miss Yoda",普通名詞
@@ -5856,12 +6555,17 @@
 みすわーるど,"Miss World",普通名詞
 みずでぃれくしょん,Mizdirection,普通名詞
 みずんますと,"Mizzen Mast",普通名詞
+みせすおなしす,"Mrs Onassis",普通名詞
+みせすせれっく,"Mrs Selleck",普通名詞
 みせすりんぜい,"Mrs Lindsay",普通名詞
+みせれくと,"Mi Selecto",普通名詞
 みっきーすとりーと,"Mikki Street",普通名詞
+みっきーずたうん,"Mickey's Town",普通名詞
 みっしょんあぷるーぶど,"Mission Approved",普通名詞
 みっしょんあぷるーゔど,"Mission Approved",普通名詞
 みっしょんせんとらる,"Mission Central",普通名詞
 みっしょんたいくーん,"Mission Tycoon",普通名詞
+みっしーずみらーじゅ,"Missy's Mirage",普通名詞
 みっでい,Midday,普通名詞
 みっどさまーみゅーじっく,"Mid Summer Music",普通名詞
 みっどしっぷす,Midships,普通名詞
@@ -5892,6 +6596,8 @@
 みらん,Milan,普通名詞
 みらんみる,"Milan Mill",普通名詞
 みらーじゅだんさー,"Mirage Dancer",普通名詞
+みらーまじっく,"Mirror Magic",普通名詞
+みりお,Mirio,普通名詞
 みりする,Millisle,普通名詞
 みりたらいず,Militarize,普通名詞
 みりたりー,Military,普通名詞
@@ -5904,10 +6610,13 @@
 みるこむ,Millkom,普通名詞
 みるじゅりさらす,"Mirjulisa Lass",普通名詞
 みるすとりーむ,"Mill Stream",普通名詞
+みるたっく,Miltak,普通名詞
 みるりーふ,"Mill Reef",普通名詞
 みれなりー,Millenary,普通名詞
 みれにあむうぃんど,"Millennium Wind",普通名詞
 みんざーる,Minzaal,普通名詞
+むあらぶ,Muarrab,普通名詞
+むあらーぶ,Muarrab,普通名詞
 むあわど,Mouawad,普通名詞
 むかどらむ,Mukhadram,普通名詞
 むしゃうぃしゅ,Mshawish,普通名詞
@@ -5930,16 +6639,20 @@
 むーす,Muth,普通名詞
 むーたてぃーる,Muhtathir,普通名詞
 むーたらむ,Muhtarram,普通名詞
+むーちょあんゆーじゅある,"Mucho Unusual",普通名詞
 むーちょぐすと,"Mucho Gusto",普通名詞
 むーちょまっちょまん,"Mucho Macho Man",普通名詞
 むーなっくす,Moonax,普通名詞
 むーぶいんたいむ,"Move In Time",普通名詞
 むーぶとぅすとらいく,"Move to Strike",普通名詞
 むーらやん,Mourayan,普通名詞
+むーりす,Meurice,普通名詞
 むーんしぇる,Moonshell,普通名詞
+むーんしゃいん,Moonshine,普通名詞
 むーんしゃいんまりん,"Moonshine Mullin",普通名詞
 むーんしゃいんめもりーず,"Moonshine Memories",普通名詞
 むーんすとーん,Moonstone,普通名詞
+むーんばらっど,"Moon Ballad",普通名詞
 むーんらいとくらうど,"Moonlight Cloud",普通名詞
 むーゔいんたいむ,"Move In Time",普通名詞
 むーゔとぅすとらいく,"Move to Strike",普通名詞
@@ -5969,6 +6682,7 @@
 めじゃーびーる,"Major Beel",普通名詞
 めすさーふ,Mehthaaf,普通名詞
 めぞんるい,"Maison Louis",普通名詞
+めたもるふぉーす,Metamorphose,普通名詞
 めたるべんだー,"Metal Bender",普通名詞
 めだりあどーろ,"Medaglia d'Oro",普通名詞
 めだーりー,Medaaly,普通名詞
@@ -5980,6 +6694,7 @@
 めでぃあせんせーしょん,"Media Sensation",普通名詞
 めでぃあぱずる,"Media Puzzle",普通名詞
 めでぃしあん,Medicean,普通名詞
+めでぃしんきっど,"Medicine Kid",普通名詞
 めでぃていと,Meditate,普通名詞
 めでぃてーと,Meditate,普通名詞
 めでぃーなすぴりっと,"Medina Spirit",普通名詞
@@ -5992,6 +6707,7 @@
 めりでぃあな,Meridiana,普通名詞
 めりるぼーん,Marylebone,普通名詞
 めりーと,Melito,普通名詞
+めりーめいでん,"Merry Maiden",普通名詞
 めるかる,Mercalle,普通名詞
 めろでぃべる,"Melody Belle",普通名詞
 めろでぃーべる,"Melody Belle",普通名詞
@@ -6013,6 +6729,7 @@
 もすくわふらいやー,"Moscow Flyer",普通名詞
 もすたっかー,"Moss Tucker",普通名詞
 もすたーだふ,Mostahdaf,普通名詞
+もすだうんず,"Moss Downs",普通名詞
 もすといんぷるーぶど,"Most Improved",普通名詞
 もすといんぷるーゔど,"Most Improved",普通名詞
 もすふぁん,Mossfun,普通名詞
@@ -6086,6 +6803,7 @@
 やんきーゔぃくたー,"Yankee Victor",普通名詞
 やんくすみゅーじっく,"Yanks Music",普通名詞
 やんぐすたー,Youngstar,普通名詞
+やんぐせんとー,"Young Centaur",普通名詞
 やんふぇるめーる,"Jan Vermeer",普通名詞
 やんぶりゅーげる,"Jan Brueghel",普通名詞
 やんゔぇるめーる,"Jan Vermeer",普通名詞
@@ -6095,8 +6813,10 @@
 ゆに,Uni,普通名詞
 ゆにおんすとらいく,"Union Strike",普通名詞
 ゆにおんらぐず,"Union Rags",普通名詞
+ゆにばーさるくいーん,"Universal Queen",普通名詞
 ゆにばーさるぷりんす,"Universal Prince",普通名詞
 ゆにゅーじゅあるさすぺくと,"Unusual Suspect",普通名詞
+ゆにゔぁーさるくいーん,"Universal Queen",普通名詞
 ゆにゔぁーさるぷりんす,"Universal Prince",普通名詞
 ゆにーくじゅえりー,"Unique Jewellery",普通名詞
 ゆにーくべら,"Unique Bella",普通名詞
@@ -6113,18 +6833,23 @@
 ゆーえすねいゔぃーふらっぐ,"US Navy Flag",普通名詞
 ゆーごっととぅみー,"You Got To Me",普通名詞
 ゆーざーふれんどりー,"User Friendly",普通名詞
+ゆーどびーさぷらいずど,"You'd Be Surprised",普通名詞
 ゆーのみあ,Eunomia,普通名詞
+ゆーふぉりあ,Euphoria,普通名詞
 ゆーむざいん,Youmzain,普通名詞
+ゆーりめんばー,"You Remember",普通名詞
 ゆーろいやーず,Euroears,普通名詞
 ゆーろしゃーりーん,"Euro Charline",普通名詞
 ゆーろんぷりんす,"Yulong Prince",普通名詞
 ゆーわんぐ,"You Wahng",普通名詞
 ようせい,Yosei,普通名詞
 よしだ,Yoshida,普通名詞
+よなぐすか,Yonaguska,普通名詞
 よはねす,Johannes,普通名詞
 よはねすふぇるめーる,"Johannes Vermeer",普通名詞
 よはねすぶるぐ,Johannesburg,普通名詞
 よはねすゔぇるめーる,"Johannes Vermeer",普通名詞
+よはんくあっつ,"Johann Quatz",普通名詞
 よはんくらいふ,"Johan Cruyff",普通名詞
 よんかー,Jonker,普通名詞
 らいあ,Lyre,普通名詞
@@ -6133,9 +6858,13 @@
 らいおんずろーあ,"Lion's Roar",普通名詞
 らいおんていまー,"Lion Tamer",普通名詞
 らいおんはーと,"Lion Heart",普通名詞
+らいかすまいる,"Leica Smile",普通名詞
+らいかぶるすたいる,"Likeable Style",普通名詞
+らいくら,Lycra,普通名詞
 らいじんぐろまんす,"Rising Romance",普通名詞
 らいつおぶへぶん,"Lights of Heaven",普通名詞
 らいつおぶへゔん,"Lights of Heaven",普通名詞
+らいとあぷろーち,"Right Approach",普通名詞
 らいといんふぁんとりーまん,"Light Infantry Man",普通名詞
 らいとぅんたいくーん,"Written Tycoon",普通名詞
 らいとおぶぱっせーじ,"Rite Of Passage",普通名詞
@@ -6144,8 +6873,11 @@
 らいとじぐ,"Light Jig",普通名詞
 らいとにんぐすぴあ,"Lightning Spear",普通名詞
 らいとにんぐぱーる,"Lightening Pearl",普通名詞
+らいとにんぐべんど,"Lightning Bend",普通名詞
 らいとはうす,Lighthouse,普通名詞
 らいとはうすべい,"Lighthouse Bay",普通名詞
+らいとふぁんたすてぃっく,"Light Fantastic",普通名詞
+らいとらいと,"Lite Light",普通名詞
 らいとりーそー,"Rightly So",普通名詞
 らいふ,Rayif,普通名詞
 らいふあっとてん,"Life At Ten",普通名詞
@@ -6155,6 +6887,7 @@
 らいんおぶでゅーてぃ,"Line of Duty",普通名詞
 らいんおぶでーびっど,"Line of David",普通名詞
 らいんおぶでーゔぃっど,"Line of David",普通名詞
+らいんずまん,Linesman,普通名詞
 らいんばっかー,Linebacker,普通名詞
 らいーる,Lyre,普通名詞
 らうんどてーぶる,"Round Table",普通名詞
@@ -6171,6 +6904,7 @@
 らくらんりゔぁー,"Lachlan River",普通名詞
 らくりーく,"La Crique",普通名詞
 らくれそにえーる,"La Cressonniere",普通名詞
+らぐぇりえーる,"La Gueriere",普通名詞
 らぐすとぅりっちーず,"Rags To Riches",普通名詞
 らぐずとぅりっちず,"Rags To Riches",普通名詞
 らぐまー,Ragmar,普通名詞
@@ -6185,6 +6919,7 @@
 らじーむ,Rajeem,普通名詞
 らじーん,Razeen,普通名詞
 らすけてぃすぴりっと,"Lasqueti Spirit",普通名詞
+らすてぃっくどりーむ,"Rustic Dream",普通名詞
 らすとこーる,"Last Call",普通名詞
 らすとたいくーん,"Last Tycoon",普通名詞
 らすとふるめじゃー,"Last Full Measure",普通名詞
@@ -6213,9 +6948,11 @@
 らっどおぶざまなー,"Lad Of The Manor",普通名詞
 らっぱーどらごん,"Rapper Dragon",普通名詞
 らっふるず,Ruffles,普通名詞
+らっぷあらうんど,"Wrap Around",普通名詞
 らてぃあ,"La Tia",普通名詞
 らてぃす,Latice,普通名詞
 らてらる,Lateral,普通名詞
+らてんあめりかん,"Latin American",普通名詞
 らでぃおさ,"La Diosa",普通名詞
 らとるんろーる,"Rattle N Roll",普通名詞
 らとろわんぬ,"La Troienne",普通名詞
@@ -6231,8 +6968,10 @@
 らびんぐぎゃびー,"Loving Gaby",普通名詞
 らびんぐくれいむ,"Loving Claim",普通名詞
 らびんぐどりーむ,"Loving Dream",普通名詞
+らびーにあふぉんたーな,"Lavinia Fontana",普通名詞
 らびーぶ,Labeeb,普通名詞
 らふぁ,Rafha,普通名詞
+らふあんどびーめりー,"Laugh and Be Merry",普通名詞
 らふぃんぐ,Laughing,普通名詞
 らふしょっど,"Rough Shod",普通名詞
 らふどぅーど,Lahudood,普通名詞
@@ -6242,25 +6981,35 @@
 らぶざうぇいゆーあー,"Love Theway Youare",普通名詞
 らぶざっとれっど,"Love That Red",普通名詞
 らぶしっくぶるーす,"Lovesick Blues",普通名詞
+らぶだんす,"Love Dance",普通名詞
 らぶでぃばいん,"Love Divine",普通名詞
 らぶでぃゔぁいん,"Love Divine",普通名詞
+らぶとぅーだんす,"Love To Dance",普通名詞
+らぶどとーる,"Love de Tor",普通名詞
+らぶみーらぶみーのっと,"Luv Me Luv Me Not",普通名詞
 らぶりん,Lovelyn,普通名詞
 らぶりーじゅぶりー,"Lovely Jubly",普通名詞
 らぶりーまりあ,"Lovely Maria",普通名詞
 らぶろっく,"Love Lock",普通名詞
 らぶろん,Lovellon,普通名詞
+らぶろーん,Lovelorn,普通名詞
 らぷてぃっとここ,"La Petite Coco",普通名詞
+らべらでぃおーさ,"La Bella Diosa",普通名詞
 らべりー,Lavery,普通名詞
 らぺろーざ,"La Pelosa",普通名詞
+らぼるた,"La Volta",普通名詞
 らまちゅえる,Ramatuelle,普通名詞
 らむたら,Lammtarra,普通名詞
 らむるま,Ramruma,普通名詞
+らもんたーにゃ,"La Montagna",普通名詞
 らもんてぃ,Ramonti,普通名詞
 ららあ,Laragh,普通名詞
 ららあんちぽわ,"Lara Antipova",普通名詞
 ららあんちぽゔぁ,"Lara Antipova",普通名詞
+ららみーむーん,"Laramie Moon",普通名詞
 らりす,Ralis,普通名詞
 らりーざれじぇんど,"Larry the Legend",普通名詞
+らろしゅ,Laroche,普通名詞
 らんかすたーぼんばー,"Lancaster Bomber",普通名詞
 らんかんるぴー,"Lankan Rupee",普通名詞
 らんぎぽ,Rangipo,普通名詞
@@ -6290,17 +7039,24 @@
 らゔぃんぐぎゃびー,"Loving Gaby",普通名詞
 らゔぃんぐくれいむ,"Loving Claim",普通名詞
 らゔぃんぐどりーむ,"Loving Dream",普通名詞
+らゔぃーにあふぉんたーな,"Lavinia Fontana",普通名詞
 らゔぇりー,Lavery,普通名詞
+らゔぉるた,"La Volta",普通名詞
 らゔざうぇいゆーあー,"Love Theway Youare",普通名詞
 らゔざっとれっど,"Love That Red",普通名詞
 らゔしっくぶるーす,"Lovesick Blues",普通名詞
+らゔだんす,"Love Dance",普通名詞
 らゔでぃばいん,"Love Divine",普通名詞
 らゔでぃゔぁいん,"Love Divine",普通名詞
+らゔとぅーだんす,"Love To Dance",普通名詞
+らゔどとーる,"Love de Tor",普通名詞
+らゔみーらゔみーのっと,"Luv Me Luv Me Not",普通名詞
 らゔりん,Lovelyn,普通名詞
 らゔりーじゅぶりー,"Lovely Jubly",普通名詞
 らゔりーまりあ,"Lovely Maria",普通名詞
 らゔろっく,"Love Lock",普通名詞
 らゔろん,Lovellon,普通名詞
+らゔろーん,Lovelorn,普通名詞
 らーい,Rahy,普通名詞
 らーいずあとーにー,"Rahy's Attorney",普通名詞
 らーひー,Rahy,普通名詞
@@ -6308,9 +7064,11 @@
 りあくてぃぶ,Reactive,普通名詞
 りあくてぃゔ,Reactive,普通名詞
 りあむずまっぷ,"Liam's Map",普通名詞
+りある,Rial,普通名詞
 りあるくわいえっと,"Real Quiet",普通名詞
 りあるそりゅーしょん,"Real Solution",普通名詞
 りあーずぷりんせす,"Lear's Princess",普通名詞
+りあーん,Reaan,普通名詞
 りうぉーどふぉーえふぉーと,"Reward for Effort",普通名詞
 りえぞん,Liaison,普通名詞
 りおでらぷらた,"Rio de la Plata",普通名詞
@@ -6319,6 +7077,7 @@
 りくえすとふぉーぱろーる,"Request For Parole",普通名詞
 りけてぃすぷりっと,"Lickety Split",普通名詞
 りごれった,Rigoletta,普通名詞
+りさいたる,Recital,普通名詞
 りさいと,Recite,普通名詞
 りざーずでぃざいあ,"Lizard's Desire",普通名詞
 りざーぶばんく,"Reserve Bank",普通名詞
@@ -6330,11 +7089,13 @@
 りすきーびじねす,"Risky Business",普通名詞
 りすく,Risque,普通名詞
 りすにんぐ,Listening,普通名詞
+りずみっくちゃーむ,"Rhythmic Charm",普通名詞
 りずむ,Rhythm,普通名詞
 りせっと,Reset,普通名詞
 りぜーな,Rizeena,普通名詞
 りたーんとぅこんかー,"Return To Conquer",普通名詞
 りたーんとぅこんけあ,"Return To Conquer",普通名詞
+りだうつだんさー,"Redoute's Dancer",普通名詞
 りだしーな,Ridasiyna,普通名詞
 りちゃーずきっど,"Richard's Kid",普通名詞
 りっじうっどぱーる,"Ridgewood Pearl",普通名詞
@@ -6342,14 +7103,19 @@
 りっすんあっぷしゃんす,Listenupshance,普通名詞
 りっちすとらいく,"Rich Strike",普通名詞
 りっちたぺすとりー,"Rich Tapestry",普通名詞
+りっちふぃーるどれいでぃー,"Richfield Lady",普通名詞
 りっとりお,Littorio,普通名詞
 りっぷばんうぃんくる,"Rip Van Winkle",普通名詞
 りっぷゔぁんうぃんくる,"Rip Van Winkle",普通名詞
 りてらと,Literato,普通名詞
+りでるば,Redelva,普通名詞
+りでるゔぁ,Redelva,普通名詞
 りとぅんたいくーん,"Written Tycoon",普通名詞
 りとぅんばい,"Written By",普通名詞
+りとるじぇいみー,"Little Jamie",普通名詞
 りとるぱらだいす,"Little Paradise",普通名詞
 りとるびっぐべあ,"Little Big Bear",普通名詞
+りとるぶらいあん,"Little Brianne",普通名詞
 りとるぶりっじ,"Little Bridge",普通名詞
 りとるぶろーず,"Little Brose",普通名詞
 りとるべる,"Little Belle",普通名詞
@@ -6358,13 +7124,18 @@
 りどぱれす,"Lido Palace",普通名詞
 りなみっくす,Linamix,普通名詞
 りばーきーん,"River Keen",普通名詞
+りばーすぺしゃる,"River Special",普通名詞
+りばーずぷれいあー,"River's Prayer",普通名詞
 りばーたっど,Libertad,普通名詞
 りばーたんご,Libertango,普通名詞
+りばーだぶ,"River Dove",普通名詞
 りばーだんさー,"River Dancer",普通名詞
+りばーのーす,"River North",普通名詞
 りばーばーどん,"River Verdon",普通名詞
 りばーふらいやー,"River Flyer",普通名詞
 りばーべい,"River Bay",普通名詞
 りばーべるどん,"River Verdon",普通名詞
+りばーぼいん,"River Boyne",普通名詞
 りばーまん,Riverman,普通名詞
 りばーらっど,"River Lad",普通名詞
 りばーゔぁーどん,"River Verdon",普通名詞
@@ -6372,6 +7143,7 @@
 りぱぶりっくらす,"Republic Lass",普通名詞
 りひたーすけーる,"Richter Scale",普通名詞
 りびえら,Riviera,普通名詞
+りふぁらる,Referral,普通名詞
 りふぁーる,Lyphard,普通名詞
 りふゅーずとぅべんど,"Refuse To Bend",普通名詞
 りふゅーずとぅぼびん,"Refuse To Bobbin",普通名詞
@@ -6382,6 +7154,7 @@
 りぶれてぃすと,Librettist,普通名詞
 りぶん,Ruthven,普通名詞
 りべっと,Rivet,普通名詞
+りべらいなちゃーむ,"Riverina Charm",普通名詞
 りべるたんご,Libertango,普通名詞
 りべるたー,Libertad,普通名詞
 りべれんす,Reverence,普通名詞
@@ -6395,6 +7168,7 @@
 りゅみえーる,Lumiere,普通名詞
 りらいあぶるそーす,"Reliable Source",普通名詞
 りらいあぶるまん,"Reliable Man",普通名詞
+りらくたんとげすと,"Reluctant Guest",普通名詞
 りらっくすどじぇすちゃー,"Relaxed Gesture",普通名詞
 りりかるびっど,"Lyrical Bid",普通名詞
 りりっくおぶらいと,"Lyric of Light",普通名詞
@@ -6422,11 +7196,16 @@
 りんとん,Linton,普通名詞
 りんぴっど,Limpid,普通名詞
 りゔぁーきーん,"River Keen",普通名詞
+りゔぁーすぺしゃる,"River Special",普通名詞
+りゔぁーずぷれいあー,"River's Prayer",普通名詞
 りゔぁーだんさー,"River Dancer",普通名詞
+りゔぁーだゔ,"River Dove",普通名詞
+りゔぁーのーす,"River North",普通名詞
 りゔぁーばーどん,"River Verdon",普通名詞
 りゔぁーふらいやー,"River Flyer",普通名詞
 りゔぁーべい,"River Bay",普通名詞
 りゔぁーべるどん,"River Verdon",普通名詞
+りゔぁーぼいん,"River Boyne",普通名詞
 りゔぁーまん,Riverman,普通名詞
 りゔぁーらっど,"River Lad",普通名詞
 りゔぁーゔぁーどん,"River Verdon",普通名詞
@@ -6434,6 +7213,7 @@
 りゔぃえら,Riviera,普通名詞
 りゔいんざどりーむ,"Live In The Dream",普通名詞
 りゔぇっと,Rivet,普通名詞
+りゔぇらいなちゃーむ,"Riverina Charm",普通名詞
 りゔぇれんす,Reverence,普通名詞
 りゔん,Ruthven,普通名詞
 りー,Lea,普通名詞
@@ -6453,6 +7233,7 @@
 りーでぃんぐらいと,"Leading Light",普通名詞
 りーどあーちすと,"Lead Artist",普通名詞
 りーどあーてぃすと,"Lead Artist",普通名詞
+りーばさん,"Riva San",普通名詞
 りーふすけーぷ,Reefscape,普通名詞
 りーふらんなー,"Reef Runner",普通名詞
 りーぶのーとれーす,"Leave No Trace",普通名詞
@@ -6460,6 +7241,7 @@
 りーむずおぶばーず,"Reams Of Verse",普通名詞
 りーむずおぶゔぁーず,"Reams Of Verse",普通名詞
 りーるばでぃ,"Reel Buddy",普通名詞
+りーゔぁさん,"Riva San",普通名詞
 りーゔのーとれーす,"Leave No Trace",普通名詞
 りーゔみーあろーん,"Leave Me Alone",普通名詞
 るあすらいん,"Luas Line",普通名詞
@@ -6467,6 +7249,7 @@
 るあーぶる,"Le Havre",普通名詞
 るあーゔる,"Le Havre",普通名詞
 るいかとるず,"Louis Quatorze",普通名詞
+るいさいふぁー,"Louis Cyphre",普通名詞
 るかーの,Lucarno,普通名詞
 るがー,Luger,普通名詞
 るくせんぶるく,Luxembourg,普通名詞
@@ -6483,22 +7266,28 @@
 るっくどぅべが,"Look de Vega",普通名詞
 るっくどぅゔぇが,"Look de Vega",普通名詞
 るっくひあー,"Look Here",普通名詞
+るっくふーずとーきんぐ,"Look Who's Talking",普通名詞
 るとりとん,"Le Triton",普通名詞
 るなうぇるず,"Luna Wells",普通名詞
+るなすぷーく,"Lunar Spook",普通名詞
 るなふぉっくす,"Lunar Fox",普通名詞
 るなろっさ,"Luna Rossa",普通名詞
 るなーそぶりん,"Lunar Sovereign",普通名詞
 るなーそゔりん,"Lunar Sovereign",普通名詞
 るなーふぉっくす,"Lunar Fox",普通名詞
+るばらふる,"Le Balafre",普通名詞
 るびあの,Rubiano,普通名詞
+るびせんと,Rubiscent,普通名詞
 るびたの,Rubitano,普通名詞
 るびっく,Rubick,普通名詞
 るびーろっと,Rubylot,普通名詞
 るふぁーる,Leffard,普通名詞
 るみらくる,"Le Miracle",普通名詞
+るれすてぃな,Lurestina,普通名詞
 るろめいん,"Le Romain",普通名詞
 るろわでざにもー,Leroidesanimaux,普通名詞
 るーくすあれー,"Lukes Alley",普通名詞
+るーさりあん,Rutherienne,普通名詞
 るーしゃばれんてぃーな,"Lucia Valentina",普通名詞
 るーしゃゔぁれんてぃーな,"Lucia Valentina",普通名詞
 るーすたーぶーすたー,"Rooster Booster",普通名詞
@@ -6534,20 +7323,29 @@
 れいじーろーど,"Lazy Lode",普通名詞
 れいずあねいてぃぶ,"Raise a Native",普通名詞
 れいずあねいてぃゔ,"Raise a Native",普通名詞
+れいずほーぷ,"Ray's Hope",普通名詞
 れいちぇるあれくさんどら,"Rachel Alexandra",普通名詞
 れいちぇるずばれんてぃな,"Rachel's Valentina",普通名詞
 れいちぇるずゔぁれんてぃな,"Rachel's Valentina",普通名詞
+れいてんしー,Latency,普通名詞
 れいてんとひーと,"Latent Heat",普通名詞
+れいでぃーおぶざぱいんず,"Lady Of The Pines",普通名詞
+れいでぃーまどんな,"Lady Madonna",普通名詞
+れいでぃーまりあん,"Lady Marian",普通名詞
+れいなるどざうぃざーど,Reynaldothewizard,普通名詞
 れいにんぐとぅうぃん,"Reigning To Win",普通名詞
 れいぶろっく,Laverock,普通名詞
 れいぶんずぱす,"Raven's Pass",普通名詞
+れいまぐねりお,"Rey Magnerio",普通名詞
 れいらに,Lailani,普通名詞
 れいりんぐす,Railings,普通名詞
 れいるとりっぷ,"Rail Trip",普通名詞
 れいるりんく,"Rail Link",普通名詞
+れいんいんふらんす,"Rain In France",普通名詞
 れいんとらっぷ,Raintrap,普通名詞
 れいんぼうくえすと,"Rainbow Quest",普通名詞
 れいんぼーくえすと,"Rainbow Quest",普通名詞
+れいんぼーだんさー,"Rainbow Dancer",普通名詞
 れいんぼーびゅー,"Rainbow View",普通名詞
 れいんぼーゔゅー,"Rainbow View",普通名詞
 れいゔろっく,Laverock,普通名詞
@@ -6559,6 +7357,7 @@
 れきしとにあん,Lexitonian,普通名詞
 れこれとす,Recoletos,普通名詞
 れざるく,"Les Arcs",普通名詞
+れしたる,Recital,普通名詞
 れじめんたるぎゃる,"Regimental Gal",普通名詞
 れすたー,Leicester,普通名詞
 れすとれすこん,"Restless Con",普通名詞
@@ -6586,6 +7385,8 @@
 れっどくらぶす,"Red Clubs",普通名詞
 れっどごっど,"Red God",普通名詞
 れっどじゃいあんと,"Red Giant",普通名詞
+れっどじゃぶりん,"Red Javelin",普通名詞
+れっどじゃゔりん,"Red Javelin",普通名詞
 れっどぜる,Redzel,普通名詞
 れっどだずらー,"Red Dazzler",普通名詞
 れっどとれーさー,"Red Tracer",普通名詞
@@ -6616,14 +7417,20 @@
 れでぃしぇなんどー,"Lady Shenandoah",普通名詞
 れでぃじょあん,"Lady Joanne",普通名詞
 れでぃたっく,"Lady Tak",普通名詞
+れでぃとぅいくすぷろーど,"Ready To Explode",普通名詞
 れでぃぷらんさろっと,"Lady Prancealot",普通名詞
 れでぃぼうそーぷ,"Lady Bowthorpe",普通名詞
 れでぃらぐな,"Lady Laguna",普通名詞
+れでぃんぐ,Redding,普通名詞
 れでぃーしぇなんどー,"Lady Shenandoah",普通名詞
+れでぃーしゃーる,"Lady Shirl",普通名詞
+れでぃーじぇーんでぃぐびー,"Lady Jane Digby",普通名詞
+れでぃーじゃけお,"Lady Jakeo",普通名詞
 れでぃーすぱいつぴあ,"Lady Speightspeare",普通名詞
 れでぃーすふぁーすと,"Ladies First",普通名詞
 れでぃーすまん,"Ladies Man",普通名詞
 れでぃーずでぃん,"Ladies Din",普通名詞
+れとす,"Re Toss",普通名詞
 れとりかる,Rhetorical,普通名詞
 れとるすか,Letruska,普通名詞
 れとるーすか,Letruska,普通名詞
@@ -6661,12 +7468,15 @@
 れーさーずえっじ,"Racer's Edge",普通名詞
 れーざーほーく,"Laser Hawk",普通名詞
 れーしんぐとぅうぃん,"Racing To Win",普通名詞
+れーすざわいるどういんど,"Race the Wild Wind",普通名詞
 れーぶどすかー,"Reve d'Oscar",普通名詞
 れーゔどすかー,"Reve d'Oscar",普通名詞
+ろあのーく,Roanoke,普通名詞
 ろありんぐらいおん,"Roaring Lion",普通名詞
 ろい,Roy,普通名詞
 ろいえいち,"Roy H",普通名詞
 ろいしん,Roysyn,普通名詞
+ろいずぼーい,"Roys Boy",普通名詞
 ろいやるあかでみー,"Royal Academy",普通名詞
 ろいやるあぷろーず,"Royal Applause",普通名詞
 ろいやるあんせむ,"Royal Anthem",普通名詞
@@ -6675,16 +7485,21 @@
 ろいやるすぷれましー,"Royal Supremacy",普通名詞
 ろいやるだいやもんど,"Royal Diamond",普通名詞
 ろいやるちゃりおっと,"Royal Chariot",普通名詞
+ろいやるちゃんぴおん,"Royal Champion",普通名詞
+ろいやるてぃあら,"Royal Tiara",普通名詞
 ろいやるでぃせんと,"Royal Descent",普通名詞
 ろいやるでるた,"Royal Delta",普通名詞
 ろいやるはいねす,"Royal Highness",普通名詞
 ろいやるぱとろねーじ,"Royal Patronage",普通名詞
+ろいやるぱふぉーまー,"Royal Performer",普通名詞
 ろいやるぱーらー,"Royal Purler",普通名詞
 ろいやるまうんてんいん,"Royal Mountain Inn",普通名詞
+ろいやるまじっく,"Royal Magic",普通名詞
 ろいやるまりーん,"Royal Marine",普通名詞
 ろいやるまーちゃんと,"Royal Merchant",普通名詞
 ろいやるみーてぃんぐ,"Royal Meeting",普通名詞
 ろいやるれべる,"Royal Rebel",普通名詞
+ろくがーまん,"Loch Garman",普通名詞
 ろくて,Lochte,普通名詞
 ろけっとすぺーど,"Rocket Spade",普通名詞
 ろけっとまん,"Rocket Man",普通名詞
@@ -6700,6 +7515,7 @@
 ろしあんれゔぉりゅーしょん,"Russian Revolution",普通名詞
 ろしーまうす,Lossiemouth,普通名詞
 ろじしゃん,Logician,普通名詞
+ろじゃーざっと,"Roger That",普通名詞
 ろすあんじぇるす,"Los Angeles",普通名詞
 ろすあんぜるす,"Los Angeles",普通名詞
 ろすかー,Roscar,普通名詞
@@ -6707,12 +7523,14 @@
 ろすといんざふぉぐ,"Lost in the Fog",普通名詞
 ろすとば,Rostova,普通名詞
 ろすとまうんてん,"Lost Mountain",普通名詞
+ろすとわーるど,"Lost World",普通名詞
 ろすとゔぁ,Rostova,普通名詞
 ろすふぁいあ,Rothfire,普通名詞
 ろだん,Rodin,普通名詞
 ろっかばぶる,Rockabubble,普通名詞
 ろっくえんぺらー,Rockemperor,普通名詞
 ろっくおぶじぶらるたる,"Rock of Gibraltar",普通名詞
+ろっくおんうっど,"Rock On Wood",普通名詞
 ろっくおんるびー,"Rock On Ruby",普通名詞
 ろっくきんぐだむ,"Rock Kingdom",普通名詞
 ろっくくらしっく,"Rock Classic",普通名詞
@@ -6723,6 +7541,8 @@
 ろっくはーどてん,"Rock Hard Ten",普通名詞
 ろっくふぉーる,"Rock Fall",普通名詞
 ろっくゆあわーるど,"Rock Your World",普通名詞
+ろっくんほーす,"Roch 'N' Horse",普通名詞
+ろっくんぽっぷ,"Rock 'n' Pop",普通名詞
 ろっちゃんじぇる,Lochangel,普通名詞
 ろってりあ,Lotteria,普通名詞
 ろっほんほーす,"Roch 'N' Horse",普通名詞
@@ -6746,6 +7566,7 @@
 ろまんてぃか,Romantica,普通名詞
 ろまんてぃっくびじょん,"Romantic Vision",普通名詞
 ろまんてぃっくゔぃじょん,"Romantic Vision",普通名詞
+ろまんろっそ,"Roman Rosso",普通名詞
 ろみたす,Lomitas,普通名詞
 ろりーずじぇすたー,"Rory's Jester",普通名詞
 ろわのるまんど,"Roi Normand",普通名詞
@@ -6764,32 +7585,51 @@
 ろーえんふぉーすめんと,"Law Enforcement",普通名詞
 ろーがんじょしゅ,"Rogan Josh",普通名詞
 ろーじずいんめい,"Roses In May",普通名詞
+ろーずあーちうぇい,"Rose Archway",普通名詞
 ろーずおぶいんでぃしーず,"Laws Of Indices",普通名詞
 ろーずじぷしー,"Rose Gypsy",普通名詞
+ろーぜんらいえ,Rosenreihe,普通名詞
 ろーだー,Loader,普通名詞
 ろーと,Wrote,普通名詞
 ろーど,Lode,普通名詞
 ろーどえせっくす,"Lord Essex",普通名詞
 ろーどおぶいんぐらんど,"Lord Of England",普通名詞
+ろーどおぶめん,"Lord of Men",普通名詞
 ろーどぐりったーず,"Lord Glitters",普通名詞
+ろーどぐりーじょ,"Lord Grillo",普通名詞
 ろーどしゃなきる,"Lord Shanakill",普通名詞
 ろーどすたー,Roadster,普通名詞
+ろーどてっど,"Lord Ted",普通名詞
 ろーどでんどろん,Rhododendron,普通名詞
+ろーどとぅさくせす,"Road To Success",普通名詞
+ろーどとぅぱり,"Road To Paris",普通名詞
+ろーどとぅぱりす,"Road To Paris",普通名詞
 ろーどとぅろっく,"Road To Rock",普通名詞
+ろーどとらいだん,"Lord Tridan",普通名詞
 ろーどねるそん,"Lord Nelson",普通名詞
 ろーどのーす,"Lord North",普通名詞
+ろーどまじぇすてぃっく,"Lord Majestic",普通名詞
 ろーどらすきん,"Lord Luskin",普通名詞
+ろーどるぶにーる,"Lord Revenir",普通名詞
+ろーどるゔにーる,"Lord Revenir",普通名詞
 ろーまないずど,Romanised,普通名詞
 ろーまん,Lawman,普通名詞
 ろーまんえんぺらー,"Roman Emperor",普通名詞
 ろーまんるーらー,"Roman Ruler",普通名詞
+ろーまんろっそ,"Roman Rosso",普通名詞
 ろーみんれいちぇる,"Roamin Rachel",普通名詞
 ろーやーろん,"Lawyer Ron",普通名詞
+ろーりんぐとぅえんてぃーず,"Roaring Twenties",普通名詞
 ろーりんぐふぉぐ,"Rolling Fog",普通名詞
 ろーりーずじぇすたー,"Rory's Jester",普通名詞
+ろーりーずろったりー,"Laurie's Lottery",普通名詞
 ろーりーぽりー,"Roly Poly",普通名詞
+ろーるあうとざかーぺっと,"Rollout The Carpet",普通名詞
+ろーれるりばー,"Laurel River",普通名詞
+ろーれるりゔぁー,"Laurel River",普通名詞
 ろーれんす,Laurens,普通名詞
 ろーんろっく,"Lone Rock",普通名詞
+わいきか,Waikika,普通名詞
 わいくく,Waikuku,普通名詞
 わいずあぷろーち,"Wise Approach",普通名詞
 わいずだん,"Wise Dan",普通名詞
@@ -6810,6 +7650,7 @@
 わいるどらっしゅ,"Wild Rush",普通名詞
 わいるどるーらー,"Wild Ruler",普通名詞
 わうきゃっと,"Wow Cat",普通名詞
+わきーなお,"Waky Nao",普通名詞
 わごんりみっと,"Wagon Limit",普通名詞
 わず,Was,普通名詞
 わっつだちゃんせず,Watsdachances,普通名詞
@@ -6849,6 +7690,7 @@
 ゔぁいおれんす,Violence,普通名詞
 ゔぁいかうんと,Viscount,普通名詞
 ゔぁいかー,Vicar,普通名詞
+ゔぁいきんぐるーらー,"Viking Ruler",普通名詞
 ゔぁいすりーじぇんと,"Vice Regent",普通名詞
 ゔぁいたりてぃー,Vitality,普通名詞
 ゔぁいたるきんぐ,"Vital King",普通名詞
@@ -6867,12 +7709,15 @@
 ゔぁほりみっくす,Vahorimix,普通名詞
 ゔぁらいえてぃくらぶ,"Variety Club",普通名詞
 ゔぁらぬーる,Valanour,普通名詞
+ゔぁらんす,Valance,普通名詞
 ゔぁりあんす,Valiance,普通名詞
+ゔぁりあんとねいちゃー,"Valiant Nature",普通名詞
 ゔぁりくしーる,Valixir,普通名詞
 ゔぁりっどびでお,"Valid Video",普通名詞
 ゔぁりっどぽいんと,"Valid Point",普通名詞
 ゔぁりっどゔぃでお,"Valid Video",普通名詞
 ゔぁりら,Valyra,普通名詞
+ゔぁりーくろっしんぐ,"Valley Crossing",普通名詞
 ゔぁるずぷりんす,"Val's Prince",普通名詞
 ゔぁるだ,Varda,普通名詞
 ゔぁるとがいすと,Waldgeist,普通名詞
@@ -6896,6 +7741,8 @@
 ゔぁーぐらす,Verglas,普通名詞
 ゔぁーじにあうぉーたーず,"Virginia Waters",普通名詞
 ゔぁーじにあらぴっず,"Virginia Rapids",普通名詞
+ゔぁーじにー,Virginie,普通名詞
+ゔぁーすふぉーすざんぬ,"Verse For Suzanne",普通名詞
 ゔぁーだ,Varda,普通名詞
 ゔぁーちゅある,Virtual,普通名詞
 ゔぁーてぃかるぶるー,"Vertical Blue",普通名詞
@@ -6910,6 +7757,7 @@
 ゔぃくいすと,Vequist,普通名詞
 ゔぃくたーくーりー,"Victor Cooley",普通名詞
 ゔぃくたーざうぃなー,"Victor the Winner",普通名詞
+ゔぃくたーずくらい,"Victor's Cry",普通名詞
 ゔぃくたーるどらむ,"Victor Ludorum",普通名詞
 ゔぃくたーるどるむ,"Victor Ludorum",普通名詞
 ゔぃくとりあろーど,"Victoria Road",普通名詞
@@ -6923,11 +7771,13 @@
 ゔぃくとりーべいん,"Victory Vein",普通名詞
 ゔぃくとりーらいど,"Victory Ride",普通名詞
 ゔぃくとりーゔぇいん,"Victory Vein",普通名詞
+ゔぃくとわーるぶるー,"Victoire Bleue",普通名詞
 ゔぃじょなーれ,Visionaire,普通名詞
 ゔぃじょんあんどぱわー,"Vision And Power",普通名詞
 ゔぃじょんでた,"Vision d'Etat",普通名詞
 ゔぃたまん,"Vita Man",普通名詞
 ゔぃてす,Vitesse,普通名詞
+ゔぃてすでいん,"Vitesse Dane",普通名詞
 ゔぃどら,Viddora,普通名詞
 ゔぃなか,Vinaka,普通名詞
 ゔぃにーろー,"Vinnie Roe",普通名詞
@@ -6935,6 +7785,7 @@
 ゔぃびっどえんじぇる,"Vivid Angel",普通名詞
 ゔぃらまりーな,"Villa Marina",普通名詞
 ゔぃらーじゅどぅふぉるちゅん,"Virage de Fortune",普通名詞
+ゔぃんちぇんつぉ,Vincenzo,普通名詞
 ゔぃんてーじくろっぷ,"Vintage Crop",普通名詞
 ゔぃんてーじてぃっぷる,"Vintage Tipple",普通名詞
 ゔぃんでぃけーしょん,Vindication,普通名詞
@@ -6968,16 +7819,20 @@
 ゔぇねちあんさん,"Venetian Sun",普通名詞
 ゔぇらざーの,Verrazano,普通名詞
 ゔぇりーえれがんと,"Verry Elleegant",普通名詞
+ゔぇるきんげとりくす,Vercingetorix,普通名詞
+ゔぇるさいゆとりーてぃー,"Versailles Treaty",普通名詞
 ゔぇるじぇんぬ,Vergennes,普通名詞
 ゔぇるとすたー,Weltstar,普通名詞
 ゔぇれいしゃす,Veracious,普通名詞
 ゔぇれば,Vereva,普通名詞
 ゔぇれゔぁ,Vereva,普通名詞
 ゔぇろしてぃ,Velocity,普通名詞
+ゔぇろしてぃー,Velocitea,普通名詞
 ゔぇろしゃす,Velocious,普通名詞
 ゔぇろーちぇべら,"Veloce Bella",普通名詞
 ゔぇんじぇんすおぶれいん,"Vengeance Of Rain",普通名詞
 ゔぇんちゅら,Ventura,普通名詞
+ゔぇんちゅらすとーむ,"Ventura Storm",普通名詞
 ゔぇんでぃみあぴん,"Vendimia Pin",普通名詞
 ゔぇーるたまんど,"Vert Amande",普通名詞
 ゔぇーるどぐれーす,"Vert De Grece",普通名詞
