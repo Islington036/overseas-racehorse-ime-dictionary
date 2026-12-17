@@ -1198,6 +1198,7 @@
 おねすと	Onesto	名詞
 おねすとれでぃ	Honest Lady	名詞
 おはいお	Ohio	名詞
+おばたいぇ	Obataye	名詞
 おばたえ	Obataye	名詞
 おぴにおん	Opinion	名詞
 おふぃさー	Officer	名詞
@@ -1225,12 +1226,14 @@
 おりえんたるえくすぷれす	Oriental Express	名詞
 おりえんていと	Orientate	名詞
 おりおーる	Aureole	名詞
+おりばーついすと	Oliver Twist	名詞
 おりばーとぅいすと	Oliver Twist	名詞
 おりんぴあど	Olympiad	名詞
 おりんぴあーど	Olympiad	名詞
 おりんぴお	Olympio	名詞
 おりんぴっくえくすぷれす	Olympic Express	名詞
 おりんぴっくぐろーりー	Olympic Glory	名詞
+おりゔぁーついすと	Oliver Twist	名詞
 おりゔぁーとぅいすと	Oliver Twist	名詞
 おりーずきゃんでぃ	Ollie's Candy	名詞
 おるかーく	Ole Kirk	名詞

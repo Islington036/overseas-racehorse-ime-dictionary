@@ -1198,6 +1198,7 @@
 おねすと,Onesto,普通名詞
 おねすとれでぃ,"Honest Lady",普通名詞
 おはいお,Ohio,普通名詞
+おばたいぇ,Obataye,普通名詞
 おばたえ,Obataye,普通名詞
 おぴにおん,Opinion,普通名詞
 おふぃさー,Officer,普通名詞
@@ -1225,12 +1226,14 @@
 おりえんたるえくすぷれす,"Oriental Express",普通名詞
 おりえんていと,Orientate,普通名詞
 おりおーる,Aureole,普通名詞
+おりばーついすと,"Oliver Twist",普通名詞
 おりばーとぅいすと,"Oliver Twist",普通名詞
 おりんぴあど,Olympiad,普通名詞
 おりんぴあーど,Olympiad,普通名詞
 おりんぴお,Olympio,普通名詞
 おりんぴっくえくすぷれす,"Olympic Express",普通名詞
 おりんぴっくぐろーりー,"Olympic Glory",普通名詞
+おりゔぁーついすと,"Oliver Twist",普通名詞
 おりゔぁーとぅいすと,"Oliver Twist",普通名詞
 おりーずきゃんでぃ,"Ollie's Candy",普通名詞
 おるかーく,"Ole Kirk",普通名詞
