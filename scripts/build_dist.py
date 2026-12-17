@@ -28,10 +28,14 @@ NON_BV_SOURCE_FORMS = {
     # Russian-style -ova rendered as ワ (racedb.com horse pages).
     ("Lara Antipova", "ララアンチポワ"),
     ("Makarova", "マカロワ"),
+    # Oakleigh Plate winner, 2001 (horseicon).
+    ("Miss Kournikova", "ミスクルニコワ"),
     ("Nureyev", "ヌレイエフ"),
     ("Nureyev", "ヌレーエフ"),
     ("Panova", "パノワ"),
     ("Sholokhov", "ショロコフ"),
+    # Initial V rendered as ウェ (JAIRS, 2014/0327_2).
+    ("Vercingetorix", "ウェルキンゲトリクス"),
     ("Volksraad", "フォルクスラート"),
     ("Volkstok'n'barrell", "フォルクストクンバレル"),
     ("Volkstok'n'barrell", "フォルクストックンバレル"),
